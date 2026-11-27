@@ -1,0 +1,10 @@
+
+if(getShellEnvVar("CALIBRE_HOME") then
+	calibre_env = strcat(getShellEnvVar("CALIBRE_HOME") "/shared/pkgs/icv/tools/queryskl/calibre.skl" )
+	if( isFile( calibre_env ) then
+ 		printf( "Loading... Calibre from: %s\n" getShellEnvVar("CALIBRE_HOME"))
+        loadi(calibre_env)
+	);if
+);if
+
+loadi( "./cdsLibMgr.il")

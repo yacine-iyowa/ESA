@@ -1,0 +1,22 @@
+# 
+################################################################################################
+#
+#   AMS Custom csfLookupConfig
+#
+################################################################################################
+#
+# Revision History
+# 2020.12.12	mabh 	The template was copied from <IC_install_dir>/share/cdssetup
+# 2020.12.12	mabh 	Global .cdsinit and .simrc are looked in this location requires $CDS_SEARCHDIR
+#
+
+
+INCLUDE cds.lib
+INCLUDE .cdsinit
+INCLUDE .cdsenv
+INCLUDE .oceanrc
+INCLUDE .simrc
+INCLUDE .cdsplotinit
+INCLUDE cdsSession.save
+INCLUDE display.drf
+INCLUDE data.reg

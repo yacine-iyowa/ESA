@@ -1,0 +1,3 @@
+#!/bin/sh -f
+/users/soft/opus/Linux//ASSURA231/tools.lnx86/assura/bin/assura /users/enseig/galayko/cadence_AMS35_5.10/ASSURA_DRC/inv/inv.rsf -cdslib /users/enseig/galayko/cadence_AMS35_5.10/cds.lib -restart -gui
+exit $?

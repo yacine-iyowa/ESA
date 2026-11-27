@@ -1,0 +1,56 @@
+;------------------------------------------------------------------
+; central .cdsinit to load different .cdsinit 
+; File is found by setup.loc in $CDS_SEARCHDIR
+; .cdsinit search mechanism $CDS_SEARCHDIR(this file) --> PDK --> Project --> User Home
+; Add all your customizations to User Home ~/.cdsinit_personal
+;------------------------------------------------------------------
+; Load global .cdsinit
+
+globalStartupDir=getShellEnvVar("CDS_SEARCHDIR")
+
+;------------------------------------------------------------------
+; Load pdk .cdsinit
+pdk_cdsinit = nil
+if(getShellEnvVar("AMS_DIR") then  
+  pdk_cdsinit = strcat(getShellEnvVar("AMS_DIR") "/start_up/.cdsinit")
+  if( isFile( pdk_cdsinit ) then
+ 	printf( "Loading... pdk .cdsinit from: %s\n" pdk_cdsinit)
+        loadi(pdk_cdsinit)
+  else 
+        pdk_cdsinit = nil
+  )
+)  
+
+if(pdk_cdsinit == nil then 
+   printf("WARNING: PDK .cdsinit not found. No pdk data loaded.\n" ) 
+)
+
+;------------------------------------------------------------------
+; Load project .cdsinit
+if(getShellEnvVar("lpjProjectPath") then
+	project_cdsinit = strcat(getShellEnvVar("lpjProjectPath") "/conf/project.cdsinit" )
+	if( isFile( project_cdsinit ) then
+ 		printf( "Loading... project.cdsinit from: %s\n" project_cdsinit)
+        loadi(project_cdsinit)
+	);if
+);if
+;------------------------------------------------------------------
+; Load .cdsinit from user's home
+printf("here")
+if( isFile( "~/.cdsinit_personal" ) then
+        printf( "Loading... ~/.cdsinit_personal from: %s/.cdsinit_personal\n" getShellEnvVar("HOME"))
+        loadi( "~/.cdsinit_personal" )
+);if
+
+;------------------------------------------------------------------
+
+
+if(getShellEnvVar("CALIBRE_HOME") then
+	calibre_env = strcat(getShellEnvVar("CALIBRE_HOME") "/shared/pkgs/icv/tools/queryskl/calibre.skl" )
+	if( isFile( calibre_env ) then
+ 		printf( "Loading... Calibre from: %s\n" getShellEnvVar("CALIBRE_HOME"))
+        loadi(calibre_env)
+	);if
+);if
+
+loadi( "./cdsLibMgr.il")

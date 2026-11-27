@@ -1,0 +1,10 @@
+setvar vps_pgv_setup_view dynamic
+setvar vps_pgv_setup_ext_tech {/users/soft/techno/dev/vienne/035.HK5.10.1/assura/h35b4/h35b4/RCX-typical/qrcTechFile}
+setvar vps_pgv_setup_tech_lef {/users/soft/techno/dev/vienne/035.HK5.10.1/cds/HK_H35/LEF/h35b4/h35b4.lef}
+setvar vps_pgv_setup_flow mmsim
+setvar vps_pgv_setup_lef_layer_map {/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/h35/layermaps/h35b4.lefdeflayermap}
+setvar vps_pgv_setup_pgdb_layer_map {/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/h35/layermaps/h35b4.pgdblayermap}
+setvar vps_results_EM_tech_file {}
+setvar vps_results_EM_layermap_file {/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/h35/layermaps/h35b4.ictlayermap}
+setvar vps_results_shape_layermap_file {/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/h35/layermaps/h35b4.pgdblayermap}
+setvar vps_results_shape_layermapEM_file {/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/h35/layermaps/h35b4.pgdblayermap}

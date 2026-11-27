@@ -1,0 +1,29 @@
+;
+; Default setup search locations.
+;
+; This file is only found in the following locations:
+;
+;	$CDS_SITE/cdssetup/setup.loc
+;	$CDS_INST_DIR/share/cdssetup/setup.loc
+; 
+; The CDS_SITE contents are used if defined, otherwise the CDS_INST_DIR
+; specification takes effect.
+;
+; Feel free to edit a COPY of this file in the $CDS_SITE location to
+; add additional places to search (e.g. to setup up a site specific
+; search list).
+; 
+; Format: one entry per line, everything after the first blank or
+; tab is a comment, ';' or '#' or '--' at the start of a line is a comment.
+; $envvar, ${envvar}, ~, and ~user are expanded as needed.
+;
+; If an environment variable is not defined, then that entry is ignored
+; no errors are generated.
+;
+$CDS_SEARCHDIR		this is set by various tools during tool startup
+.			cwd should always be searched first
+$CDS_WORKAREA		user workarea if defined
+$HOME			
+$CDS_PROJECT		project storage area, ignored if not defined
+$CDS_SITE		Site Setup Info - default is $CDS_INST_DIR/share/local
+$CDS_INST_DIR/share	Cadence Default Setup Info

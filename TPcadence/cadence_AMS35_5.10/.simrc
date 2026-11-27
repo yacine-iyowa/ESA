@@ -1,0 +1,28 @@
+;-------------------------------------------------------------------------------
+;				GLOBAL .simrc
+;	Execution --> global --> pdk --> user's pwd
+;-------------------------------------------------------------------------------
+;
+
+printf("Loading global .simrc from: %s \n" getShellEnvVar("CDS_SEARCHDIR"))
+;load all standard .simrc customizations here.
+
+;-------------------------------------------------------------------------------
+; Load pdk .simrc
+pdk_simrc = nil
+if(getShellEnvVar("AMS_DIR") then  
+  pdk_simrc = strcat(getShellEnvVar("AMS_DIR") "/start_up/.simrc")
+  if( isFile( pdk_simrc ) then
+ 	printf( "Loading... pdk .simrc from: %s\n" pdk_simrc)
+        load(pdk_simrc)
+  else 
+		;printf("WARNING: PDK .simrc not found. No pdk data loaded.\n" ) 
+  )
+)  
+;------------------------------------------------------------------
+; Load user .simrc(if any) 
+  user_simrc = strcat(getShellEnvVar("PWD") "/.simrc")
+  if( isFile( user_simrc ) then
+ 	printf( "Loading... user .simrc from: %s\n" user_simrc)
+        load(user_simrc) 
+  ) 

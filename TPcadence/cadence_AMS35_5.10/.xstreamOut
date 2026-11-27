@@ -1,0 +1,4 @@
+techLib "TECH_H35B4"
+userSkillFile "/users/soft/techno/dev/vienne/035.HK5.10.1/cds/HK_H35/skill/ams_sdl.il"
+case "preserve"
+maxVertices 1024

@@ -1,0 +1,18 @@
+// Data Register file for pdf (datasheet) views
+// Date: 08/21/2013
+// copied from CDS and adapted for usage at ams AG
+
+DataFormat Acroread {
+  Pattern=document.pdf; 
+  Preferred_Editor=Acroread L;
+  dfII_ViewType=document;
+  Co_Managed=document.pdf master.tag ;
+}
+
+ViewAlias { 
+  document=Acroread; 
+}
+
+Tool Acroread {}
+
+SOFTINCLUDE $(csf_search:sde.reg);

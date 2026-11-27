@@ -1,0 +1,85 @@
+#!/bin/csh
+################################################################################################
+#
+#   Virtuoso Wrapper
+#
+################################################################################################
+#	Revision History
+#  2022.02.01	MABH	Updated CDS.log single link to the new log.
+#  2020.12.23	MABH 	Created 1st version
+#  2021.2.12	PSIV 	added cdslib and pvtech lib copy function
+#  2021.03.11 	MABH 	removed conflicting CDS.log issues, and added more cases as pre-requisites to start
+#  2021.06.02	MABH 	added cds.lib.proj to include the project specific design libraries (managed)
+################################################################################################
+#
+#Create Virtuoso specific log Directories
+#if lpjSecDir not defined create logs in the PWD 
+
+if(! $?lpjSecDir) then
+	set lpjSecDir = $PWD		
+endif
+setenv logsDir $lpjSecDir/logs
+if(!(-d $logsDir)) mkdir -p $logsDir
+if(!(-d $logsDir/cdslogs)) mkdir -p $logsDir/cdslogs
+if(!(-d $logsDir/crashlogs)) mkdir -p $logsDir/crashlogs
+if(!(-d $logsDir/joblogs)) mkdir -p $logsDir/joblogs
+
+setenv CDS_ERRORLOG "SAVELOGS=ONCRASH EXTENDED=TRUE ALWAYS=NO STARTINFO_FILE=$logsDir/crashlogs/startTimes_`date +%b%Y` DIR=$logsDir/crashlogs NAME_FMT=crashReport_%DATE_%TIME_%SUBVERSION_%USER_%HOST.log USE_DEBUGGER=YES DISABLED=NO"
+
+
+# set CDS.log name properly and with a standard -- > CDS.log_atupsx0003v_mabh_210119 --> logName + machine name + userName + date + time
+set myhost = `echo $HOST | cut -d. -f1`
+set logName = "CDS.log""_""$myhost"_"$USER"_"`date +%y%m%d_%H%M%S`"
+set runVirDir = `pwd | awk -F'/' '{print $NF}'`
+
+
+# Check if the launch directory is intended(analog) OR cds.lib is present already(for RAK)
+# Also support non UPS flows
+
+if(($runVirDir == "analog") || (-e cds.lib) || $?NOUPS || $?lpjCustomVirStartDir)then
+	# copy cds.lib 
+	# mabh: Only do the set up when $AMS_DIR is set, let non PDK flow to work as well.
+	# When custom start directories are set, IPLM flow. Check if the start directory is legal
+	if($?lpjCustomVirStartDir) then
+		if($runVirDir != $lpjCustomVirStartDir) then
+			echo "Virtuoso Wrapper: ERROR --> No cds.lib exists in cwd\!\! (Either cd to $lpjCustomVirStartDir directory or check your set-up)"
+			exit 1
+		endif	
+	endif
+	
+	if($?AMS_DIR) then
+		if( -e $AMS_DIR/start_up/AMS_libSetup.csh ) then 
+			if(!(-e cds.lib)) then
+				$AMS_DIR/start_up/AMS_libSetup.csh >> /dev/null
+				echo "### use cds.lib.proj to define project specific design libraries" >> cds.lib
+				echo "SOFTINCLUDE cdslibs/cds.lib.proj" >> cds.lib
+				echo "### use cds_personal.lib to define user/personal specific design libraries" >> cds.lib
+				echo "SOFTINCLUDE ~/cds_personal.lib" >> cds.lib
+				echo "Created cds.lib"		
+			endif
+		else 
+			echo "Virtuoso Wrapper: ERROR --> PDK Not Set"
+		endif
+	endif
+	
+	if(-e $logName) set logName = {$logName}_2
+		# Only write links if the directory is write-able
+		if(-l CDS.log) then
+			if(-w .) rm -f CDS.log; ln -s $logsDir/cdslogs/$logName CDS.log
+		else
+			if(-w .) ln -s $logsDir/cdslogs/$logName CDS.log
+		endif	
+
+	# Launch Virtuoso
+	if($?CDSHOME) then
+		echo "Virtuoso Wrapper: Invoking virtuoso"	
+		$CDSHOME/bin/virtuoso -log $logsDir/cdslogs/$logName $*
+		#exit 0
+	else
+		echo "Virtuoso Wrapper: ERROR --> Virtuoso module not initialized, Check you set up \!\! )"	
+		exit 1
+	endif
+else
+	echo "Virtuoso Wrapper: ERROR --> No cds.lib exists in cwd\!\! (Either cd to analog directory or check your set-up)"
+	exit 1
+endif

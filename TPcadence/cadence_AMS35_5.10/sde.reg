@@ -1,0 +1,51 @@
+// -------------------------------------------------------------------------
+//
+//                          Artist Link & AFS-ADE
+//
+// -------------------------------------------------------------------------
+//
+// MGC common Data Registry
+// File: mgc.reg
+//
+// This file contains the Cadence Data Registry information for common mgc views
+// It defines the data model used by the Cadence tools which read or
+// generate common mgc views for Artist Link and AFS-ADE.
+//
+// Syntactic information for the DataFormat information:
+//
+//    Pattern is the name of the master file. It could be a regular
+//    expression, but DFII has hard-wired file names.
+//
+//    Default_Editor is the name of the tool used to create or modify the
+//    file.
+//
+//    dfII_ViewType the viewType string used in DFII.
+//
+//    Co_Managed is a space separated list of file names which are to be
+//    checked in or out (if they exist) when the master file is checked in
+//    or out.
+//
+
+// -------------------------------------------------------------------------
+// SDE
+// -------------------------------------------------------------------------
+
+DataFormat sdeStates {
+        Pattern = sde-state.db;
+        Default_Editor = SDE;
+        dfII_ViewType = sde;
+        Co_Managed = appsetup appsetup/* configs configs/* configs/*/* link.info master.tag project.setup project_setup_12.xml revisions_directory revisions_directory/* sde-state.db sde-state.db-journal tests tests/* tests/*/* variousprojectsettings.xml;
+}
+
+DataFormat SolidostatProject {
+   Pattern         = project.setup;
+   Default_Editor  = SDE;
+   Co_Managed      = project.setup project_setup* project-options.db link.info master.tag appsetup/*;
+}
+
+Tool SDE {
+}
+
+ViewAlias {
+        sde = sdeStates;
+}
