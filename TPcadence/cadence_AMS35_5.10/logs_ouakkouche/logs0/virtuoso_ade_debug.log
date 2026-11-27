@@ -1,0 +1,142 @@
+[ADE GUI: 517972]
+[2026-11-27 15:18:15.065 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftLoggingService0 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/LoggingService0.log"}
+[2026-11-27 15:18:15.177 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService1 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service1.log"}
+[2026-11-27 15:18:15.177 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '0'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/LoggingService0.log"}
+[2026-11-27 15:18:15.177 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '529547' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/LoggingService0.log"}
+[2026-11-27 15:18:16.290 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '1'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service1.log"}
+[2026-11-27 15:18:16.304 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '529576' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service1.log"}
+[2026-11-27 15:23:34.753 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '529576' stopped with exit code '0' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service1.log"}
+[2026-11-27 15:24:56.878 +0100] [WARN] [cadence.virtuoso.ade.gui] - Following tests do not have any outputs selected for plotting:
+cadence_tme1_tb_amplificateur_1
+ {"detailed_message": "", "message_id": "EXPLORER-1617"}
+[2026-11-27 15:26:15.881 +0100] [WARN] [cadence.virtuoso.ade.gui] - Following tests do not have any outputs selected for plotting:
+cadence_tme1_tb_amplificateur_1
+ {"detailed_message": "", "message_id": "EXPLORER-1617"}
+[2026-11-27 15:26:15.883 +0100] [ERROR] [cadence.virtuoso.ade.gui] - Cannot run simulation because no analysis has been selected. Add an analysis using one of the following ways and rerun the simulation:
+  - Click ' Click to Add an Analysis' text in Setup Assistant
+  - Click the Choose Analysis button on Run toolbar
+  - Choose 'Analyses - Choose' menu option
+  - Right-click a test in Setup assistant and choose 'Add Analysis'. Also, select the corresponding checkbox to enable the analysis. {"detailed_message": "", "message_id": "EXPLORER-9059"}
+[2026-11-27 15:27:09.966 +0100] [WARN] [cadence.virtuoso.ade.gui] - Following tests do not have any outputs selected for plotting:
+cadence_tme1_tb_amplificateur_1
+ {"detailed_message": "", "message_id": "EXPLORER-1617"}
+[2026-11-27 15:27:10.038 +0100] [EVENT] [cadence.virtuoso.ade.gui] - AddLogFile {"history": "ExplorerRun.0", "event": "AddLogFile", "EventSource": "ADE GUI", "HistoryName": "ExplorerRun.0", "Points": "", "EventLogFile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/virtuoso_ade_debug.log", "EventTool": "ADE GUI", "EventTest": ""}
+[2026-11-27 15:27:10.042 +0100] [EVENT] [cadence.virtuoso.ade.gui] - NewHistoryCreated {"event": "NewHistoryCreated", "EventSource": "ADE GUI", "history": "ExplorerRun.0", "HistoryName": "ExplorerRun.0", "WorkDir": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10", "HistorySimDir": "/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRun.0", "HistoryResultsDir": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/tb_amplificateur/maestro/results/maestro"}
+[2026-11-27 15:27:10.049 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - History Setup {"hostname": "eccard", "processid": 517972, "history": "ExplorerRun.0", "logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/virtuoso_ade_debug.log", "jobmode": "LSCS", "runmode": "Single Run, Sweeps and Corners", "lib": "cadence_tme1", "cell": "tb_amplificateur", "view": "maestro", "icversion": "sub-version  IC23.1-64b.ISR12.37 ", "runstart": "Fri Nov 27 15:27:10 2026\n", "timezonelocal": "+000", "spectreversion": "unknown", "jobpolicyname": "", "maxjobs": "unknown", "ncjobpolicyname": "", "ncmaxjobs": "unknown", "numtests": "1", "runfinished": "unknown", "runelapsed": "-1", "numcorners": "1"}
+[2026-11-27 15:27:10.576 +0100] [INFO] [cadence.virtuoso.ade.pointevaluator] - Submitted {"history": "ExplorerRun.0"}
+[2026-11-27 15:27:15.325 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService2 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service2.log"}
+[2026-11-27 15:27:15.337 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '2'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service2.log"}
+[2026-11-27 15:27:15.342 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '532455' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service2.log"}
+[2026-11-27 15:27:49.114 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '532455' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service2.log"}
+[2026-11-27 15:27:49.279 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService3 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service3.log"}
+[2026-11-27 15:27:49.412 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '3'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service3.log"}
+[2026-11-27 15:27:49.414 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '533339' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service3.log"}
+[2026-11-27 15:28:11.359 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '533339' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service3.log"}
+[2026-11-27 15:28:14.327 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService4 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service4.log"}
+[2026-11-27 15:28:14.339 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '4'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service4.log"}
+[2026-11-27 15:28:14.345 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '534161' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service4.log"}
+[2026-11-27 15:28:36.395 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '534161' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service4.log"}
+[2026-11-27 15:28:39.331 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService5 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service5.log"}
+[2026-11-27 15:28:39.343 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '5'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service5.log"}
+[2026-11-27 15:28:39.348 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '534991' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service5.log"}
+[2026-11-27 15:29:01.404 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '534991' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service5.log"}
+[2026-11-27 15:29:04.326 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService6 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service6.log"}
+[2026-11-27 15:29:04.336 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '6'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service6.log"}
+[2026-11-27 15:29:04.342 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '535817' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service6.log"}
+[2026-11-27 15:29:26.406 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '535817' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service6.log"}
+[2026-11-27 15:29:29.329 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService7 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service7.log"}
+[2026-11-27 15:29:29.339 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '7'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service7.log"}
+[2026-11-27 15:29:29.344 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '536645' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service7.log"}
+[2026-11-27 15:29:51.397 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '536645' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service7.log"}
+[2026-11-27 15:29:54.330 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService8 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service8.log"}
+[2026-11-27 15:29:54.437 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '8'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service8.log"}
+[2026-11-27 15:29:54.438 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '537478' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service8.log"}
+[2026-11-27 15:30:15.398 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '537478' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service8.log"}
+[2026-11-27 15:30:19.329 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService9 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service9.log"}
+[2026-11-27 15:30:19.341 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '9'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service9.log"}
+[2026-11-27 15:30:19.347 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '538307' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service9.log"}
+[2026-11-27 15:30:41.401 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '538307' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service9.log"}
+[2026-11-27 15:30:44.329 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService10 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service10.log"}
+[2026-11-27 15:30:44.340 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '10'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service10.log"}
+[2026-11-27 15:30:44.346 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '539132' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service10.log"}
+[2026-11-27 15:31:05.398 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '539132' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service10.log"}
+[2026-11-27 15:31:09.329 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService11 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service11.log"}
+[2026-11-27 15:31:09.341 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '11'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service11.log"}
+[2026-11-27 15:31:09.346 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '539959' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service11.log"}
+[2026-11-27 15:31:31.402 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '539959' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service11.log"}
+[2026-11-27 15:31:34.325 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService12 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service12.log"}
+[2026-11-27 15:31:34.337 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '12'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service12.log"}
+[2026-11-27 15:31:34.342 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '540786' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service12.log"}
+[2026-11-27 15:31:55.392 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '540786' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service12.log"}
+[2026-11-27 15:31:59.327 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService13 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service13.log"}
+[2026-11-27 15:31:59.433 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '13'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service13.log"}
+[2026-11-27 15:31:59.434 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '541611' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service13.log"}
+[2026-11-27 15:32:21.396 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '541611' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service13.log"}
+[2026-11-27 15:32:24.331 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService14 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service14.log"}
+[2026-11-27 15:32:24.438 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '14'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service14.log"}
+[2026-11-27 15:32:24.439 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '542439' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service14.log"}
+[2026-11-27 15:32:46.405 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '542439' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service14.log"}
+[2026-11-27 15:32:49.331 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService15 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service15.log"}
+[2026-11-27 15:32:49.344 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '15'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service15.log"}
+[2026-11-27 15:32:49.349 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '543267' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service15.log"}
+[2026-11-27 15:33:11.404 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '543267' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service15.log"}
+[2026-11-27 15:33:14.328 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService16 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service16.log"}
+[2026-11-27 15:33:14.433 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '16'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service16.log"}
+[2026-11-27 15:33:14.434 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '544101' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service16.log"}
+[2026-11-27 15:33:36.402 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '544101' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service16.log"}
+[2026-11-27 15:33:39.330 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService17 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service17.log"}
+[2026-11-27 15:33:39.343 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '17'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service17.log"}
+[2026-11-27 15:33:39.348 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '544932' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service17.log"}
+[2026-11-27 15:34:00.395 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '544932' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service17.log"}
+[2026-11-27 15:34:04.325 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService18 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service18.log"}
+[2026-11-27 15:34:04.334 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '18'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service18.log"}
+[2026-11-27 15:34:04.339 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '545870' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service18.log"}
+[2026-11-27 15:34:26.383 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '545870' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service18.log"}
+[2026-11-27 15:34:29.327 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService19 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service19.log"}
+[2026-11-27 15:34:29.340 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '19'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service19.log"}
+[2026-11-27 15:34:29.345 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '546745' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service19.log"}
+[2026-11-27 15:34:50.390 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '546745' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service19.log"}
+[2026-11-27 15:34:54.327 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService20 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service20.log"}
+[2026-11-27 15:34:54.338 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '20'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service20.log"}
+[2026-11-27 15:34:54.344 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '547711' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service20.log"}
+[2026-11-27 15:35:15.397 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '547711' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service20.log"}
+[2026-11-27 15:35:19.326 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService21 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service21.log"}
+[2026-11-27 15:35:19.336 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '21'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service21.log"}
+[2026-11-27 15:35:19.341 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '548594' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service21.log"}
+[2026-11-27 15:35:41.390 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '548594' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service21.log"}
+[2026-11-27 15:35:44.328 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService22 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service22.log"}
+[2026-11-27 15:35:44.433 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '22'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service22.log"}
+[2026-11-27 15:35:44.433 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '549423' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service22.log"}
+[2026-11-27 15:36:06.394 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '549423' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service22.log"}
+[2026-11-27 15:36:09.329 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService23 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service23.log"}
+[2026-11-27 15:36:09.436 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '23'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service23.log"}
+[2026-11-27 15:36:09.436 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '550255' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service23.log"}
+[2026-11-27 15:36:30.402 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '550255' stopped with exit code '139' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service23.log"}
+[2026-11-27 15:36:34.328 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/.tmp_ouakkouche/.cmddir0/swiftNetlistService24 is starting {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service24.log"}
+[2026-11-27 15:36:34.435 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '24'
+ {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service24.log"}
+[2026-11-27 15:36:34.436 +0100] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '551097' is starting up on host 'eccard' {"logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service24.log"}

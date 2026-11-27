@@ -156,3 +156,3369 @@
 \# INFO (PerfDiag): The private UltraSim.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
 \# (PerfDiag): Use backtrace from GLIBC.
 \# Thread usage report: 12 active threads, active load 1.40 at UTC 2026.11.27 12:42:28.318
+\o Loading oasis.cxt 
+\# Memory report: using         388 MB, process size 1,818 MB at UTC 2026.11.27 12:49:48.320
+\a hiResizeWindow(window(1) list(3003:450 3798:643))
+\# [13:50:00.152218] Periodic Lic check successful
+\# [13:50:00.152225] Feature usage summary:
+\# [13:50:00.152225] 111
+\# [13:50:00.152225] Virtuoso_Adv_Node_Framework
+\r t
+\a hiResizeWindow(window(1) list(3003:393 3945:643))
+\r t
+\a hiResizeWindow(window(1) list(1965:-250 2907:0))
+\r t
+\o  
+\o Library Manager created library "tme_cadence"
+\p  
+\a hiiSetCurrentForm('ddsTechOptionForm)
+\r t
+\a hiFormCancel(ddsTechOptionForm) 
+\r t
+\a hiResizeWindow(window(2) list(927:225 1827:925))
+\r t
+\a hiResizeWindow(window(2) list(821:0 1721:700))
+\r t
+\o  
+\o Library Manager created library "cadence_tme1"
+\p  
+\a hiFormDone(ddsTechOptionForm)
+\i tcNewLibDisplayAttachTechForm("cadence_tme1")
+\p  
+\a hiiSetCurrentForm('tcNewLibAttachTechForm)
+\r t
+\a tcNewLibAttachTechForm->tcAttachPackage->value="T"
+\r "T"
+\a tcNewLibAttachTechForm->tcAttachPackage->value="All"
+\r "All"
+\a tcNewLibAttachTechForm->attachTechLibList->value= '( "analogLib" )
+\r ("analogLib")
+\a tcNewLibAttachTechForm->attachTechLibList->value= '( "TECH_H35B4" )
+\r ("TECH_H35B4")
+\a tcNewLibAttachTechForm->attachTechLibList->value= '( "cdsDefTechLib" )
+\r ("cdsDefTechLib")
+\a tcNewLibAttachTechForm->attachTechLibList->value= '( "TECH_H35B4" )
+\r ("TECH_H35B4")
+\a hiFormDone(tcNewLibAttachTechForm)
+\o INFO (TECH-180011): Design library 'cadence_tme1' successfully attached to technology library 'TECH_H35B4'.
+\r t
+\r t
+\o  
+\o Library Manager new cellview request for library "cadence_tme1".
+\i deNew('(nil libName "cadence_tme1"))
+\p  
+\a hiiSetCurrentForm('deNewForm)
+\r t
+\a deNewForm->deCellName->value="amplificateur"
+\r "amplificateur"
+\a hiFormDone(deNewForm)
+\r t
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p  
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 2)
+\r t
+\e ERROR (LMF-02005): License call failed for feature Virtuoso_Schematic_Editor_L, version 23.100 and quantity 1. The license server search path is defined as 5280@siemens.cnfm.fr:30000@cadence.cnfm.fr. The FLEXnet error message is as follows,     FLEXnet ERROR(-5, 0, 0): No such feature exists.  Run 'lic_error LMF-02005' for more information..
+\e ERROR (ELI-00111) Failed to check out license 'Virtuoso_Schematic_Editor_L'.
+\o (DEBASE-100019): (deLicense-5) The open operation has been cancelled because a valid license for
+\o Schematics could not be checked out.
+\i ddsServOpen("cadence_tme1" "amplificateur" "" "edit" nil)
+\p  
+\o  
+\o Library Manager new cellview request for cell "cadence_tme1 amplificateur".
+\i deNew('(nil libName "cadence_tme1" cellName "amplificateur"))
+\p  
+\a deNewForm->viewType->value="schematic"
+\r "schematic"
+\a hiFormDone(deNewForm)
+\r t
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p  
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 2)
+\r t
+\e ERROR (ELI-00111) Failed to check out license 'Virtuoso_Schematic_Editor_L'.
+\o (DEBASE-100019): (deLicense-5) The open operation has been cancelled because a valid license for
+\o Schematics could not be checked out.
+\i ddsServOpen("cadence_tme1" "amplificateur" "" "edit" nil)
+\# Displaying modal dbox "deDBox", title "Open File"
+\p  
+\a hiDBoxOK(deDBox)
+\r t
+\a hiiSetCurrentForm('deOpenForm)
+\r t
+\a hiFormDone(deOpenForm)
+\# Displaying modal dbox "deDBox", title "Missing Lib Cell or View"
+\p  
+\a hiDBoxOK(deDBox)
+\r t
+\r t
+\a hiFormCancel(deOpenForm)
+\r t
+\i ddsServOpen("cadence_tme1" "amplificateur" "" "edit" nil)
+\p  
+\a hiFormCancel(deOpenForm)
+\r t
+\i ddsServOpen("cadence_tme1" "amplificateur" "" "edit" nil)
+\p  
+\a _deCellChoiceCB()
+\r "<None>"
+\a hiFormCancel(deOpenForm)
+\r t
+\i ddsServOpen("cadence_tme1" "amplificateur" "" "edit" nil)
+\p  
+\a deBrowser()
+\r t
+\i ddsServSelect("cadence_tme1" "amplificateur" "")
+\a hiFormDone(deOpenForm)
+\# Displaying modal dbox "deDBox", title "Missing Lib Cell or View"
+\p  
+\a hiDBoxOK(deDBox)
+\r t
+\r t
+\a hiFormCancel(deOpenForm) 
+\r t
+\o  
+\o Library Manager new cellview request for cell "cadence_tme1 amplificateur".
+\i deNew('(nil libName "cadence_tme1" cellName "amplificateur"))
+\p  
+\a hiiSetCurrentForm('deNewForm)
+\r t
+\a hiFormDone(deNewForm)
+\r t
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p  
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\# Current Window: window(3)
+\o Loading schematic.cxt 
+\o Loading vb.cxt 
+\o Loading nt.cxt 
+\o Loading oi.cxt 
+\o Loading see.cxt 
+\o Loading treeAssistant.cxt 
+\o Loading asst.cxt 
+\o Loading hsm.cxt 
+\o Loading hia.cxt 
+\o Loading simui.cxt 
+\o Loading dpt.cxt 
+\o Loading mpt.cxt 
+\o Loading layerProc.cxt 
+\a when(dwindow('oiAssistant1) hiMapWindow(dwindow('oiAssistant1)))
+\r t
+\a when(dwindow('treeAssistant1) hiMapWindow(dwindow('treeAssistant1)))
+\r t
+\a hiResizeWindow(swindow(1) list(315:271 1215:961))
+\r t
+\a schSingleSelectPt()
+\i nil
+\r nil
+\a hiResizeWindow(swindow(1) list(808:376 1708:1066))
+\r t
+\a hiResizeWindow(swindow(1) list(0:173 1920:1232))
+\r t
+\a schHiCreateInst()
+\p  
+\a hiiSetCurrentForm('schCreateInstForm)
+\r t
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("cadence_tme1" "amplificateur" "")
+\o Loading cdf.cxt 
+\i ddsServSelect("cadence_tme1" "amplificateur" "")
+\i ddsServSelect("PRIMLIB" "" "")
+\a hiiToggleEnterForm(schCreateInstForm) 
+\r t
+\a _deUpdateMenu('schematicTools 3)
+\# [14:19:55.441568] Periodic Lic check successful
+\# [14:19:55.965875] Feature usage summary:
+\# [14:19:55.965875] 111
+\# [14:19:55.965875] Virtuoso_Schematic_Editor_XL
+\# [14:19:55.965875] Virtuoso_Adv_Node_Framework
+\r t
+\a schHiCreateInst()
+\r t
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("PRIMLIB" "" "")
+\i ddsServSelect("PRIMLIB" "nmos4" "")
+\i ddsServSelect("PRIMLIB" "" "")
+\i ddsServSelect("PRIMLIB" "nmos4" "")
+\i ddsServSelect("PRIMLIB" "nmos4" "symbol")
+\a mouseAddPt(t)
+\i 3.5:-1.2625
+\r t
+\a hiZoomIn()
+\i 5.25:0
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 5.375:-0.0625
+\r t
+\r t
+\a hiZoomOut()
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 5.3125:0
+\r t
+\a addPoint(hiGetCommandPoint())
+\i 5.3125:0
+\r t
+\r t
+\a hiZoomOut()
+\p  
+\a hiZoomOut()
+\r nil
+\a hiZoomOut()
+\r nil
+\a hiZoomOut()
+\r nil
+\a hiZoomInAtMouse()
+\i 5.3125:0
+\r t
+\a hiZoomOutAtMouse()
+\i 5.3125:0
+\r t
+\a hiZoomOutAtMouse()
+\i 5.3125:0
+\r t
+\a hiZoomOutAtMouse()
+\i 5.3125:0
+\r t
+\a hiZoomOutAtMouse()
+\i 5.3125:0
+\r t
+\a hiZoomOutAtMouse()
+\i 5.3125:0
+\r t
+\a hiZoomOutAtMouse()
+\i 5.375:-0.0625
+\r t
+\a hiZoomOutAtMouse()
+\i 5.3125:0
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a geScroll(nil "n" nil)
+\r t
+\a geScroll(nil "n" nil)
+\r t
+\a geScroll(nil "n" nil)
+\r t
+\a hiZoomInAtMouse()
+\i 3.3125:-1.4375
+\r t
+\a hiZoomInAtMouse()
+\i 3.3125:-1.4375
+\r t
+\a hiZoomInAtMouse()
+\i 3.3125:-1.4375
+\r t
+\a hiZoomOutAtMouse()
+\i 3.3125:-1.4375
+\r t
+\a hiZoomOutAtMouse()
+\i 3.4375:-1.4375
+\r t
+\a hiZoomOutAtMouse()
+\i 3.375:-1.5
+\r t
+\a hiZoomInAtMouse()
+\i 3.0625:-0.8125
+\r t
+\a hiZoomInAtMouse()
+\i 3.125:-0.8125
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a geScroll(nil "n" nil)
+\r t
+\a geScroll(nil "n" nil)
+\r t
+\a geScroll(nil "n" nil)
+\r t
+\a geScroll(nil "n" nil)
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a hiZoomOutAtMouse()
+\i 3.5:-1.25
+\r t
+\a hiZoomOutAtMouse()
+\i 3.4375:-1.25
+\r t
+\a hiZoomInAtMouse()
+\i 3.4375:-1.25
+\r t
+\a hiZoomInAtMouse()
+\i 3.4375:-1.25
+\r t
+\a schHiMousePopUp()
+\i 3.6875:-1.25
+\r t
+\a hiPopupDown(schInstPinPopUp)
+\r t
+\a schHiObjectProperty()
+\r t
+\a hiiSetCurrentForm('schObjPropForm)
+\r t
+\a hiHelp('form 'schObjPropForm)
+\r t
+\a mouseAddPt(t)
+\i 2.70625:-0.78125
+\r t
+\a schHiCellViewProperty()
+\r t
+\a hiiSetCurrentForm('schCVPropForm)
+\r t
+\a mouseAddPt(t)
+\i 3.8375:-1.4875
+\r t
+\r t
+\a mouseAddPt(t)
+\i 2.38125:-0.5875
+\r t
+\a schHiMousePopUp()
+\i 3.3125:-0.625
+\r t
+\a hiPopupDown(schNonePopUp)
+\r t
+\a mouseAddPt(t)
+\i 2.85:-0.84375
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 3.125:-1.375
+\# Direct Edit. Area selection.
+\i 3.125:-1.375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.125:-0.3125
+\r t
+\r nil
+\a hiiSetCurrentForm('schObjPropForm)
+\r t
+\a hiFormCancel(schObjPropForm) 
+\r t
+\a schHiDelete()
+\r t
+\a schSingleSelectPt()
+\i 3.5625:-1.25
+\r t
+\a schHiObjectProperty()
+\r t
+\a schObjPropForm->l->value="1.u M"
+\r "1.u M"
+\a _hiFormApplyCB(schObjPropForm)
+\r t
+\a hiFormDone(schObjPropForm)
+\o INFO (SCH-1183): No changes were made. No objects updated.
+\r t
+\a schHiCreateInst()
+\p  
+\a hiiSetCurrentForm('schCreateInstForm)
+\r t
+\a cancelEnterFun(schCreateInstForm)
+\r t
+\r nil
+\a schHiCreateInst()
+\p  
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("PRIMLIB" "nmos4" "ads")
+\i ddsServSelect("analogLib" "" "")
+\a schCreateInstForm->viewName->value="symbol"
+\r "symbol"
+\i ddsServSelect("analogLib" "res" "")
+\i ddsServSelect("analogLib" "" "")
+\i ddsServSelect("analogLib" "res" "")
+\a schCreateInstForm->r->value="2.5K Ohms"
+\r "2.5K Ohms"
+\a mouseAddPt(t)
+\i 3.2:-2.23125
+\r t
+\a mouseAddPt(t)
+\i 3.3375:-1.78125
+\r t
+\a schHiCreateInst()
+\r t
+\i ddsServSelect("analogLib" "" "")
+\i ddsServSelect("analogLib" "res" "")
+\a mouseAddPt(t)
+\i 4.1125:-1.6625
+\r t
+\a schHiCreateInst()
+\r t
+\i ddsServSelect("analogLib" "res" "")
+\i ddsServSelect("analogLib" "" "")
+\i ddsServSelect("analogLib" "res" "")
+\i ddsServSelect("analogLib" "" "")
+\i ddsServSelect("analogLib" "res" "")
+\a mouseAddPt(t)
+\i 5.025:-0.80625
+\r t
+\a mouseAddPt(t)
+\i 5.04375:-0.79375
+\r t
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schInstPopUp)
+\r t
+\a mouseAddPt(t)
+\i 4.31875:-1.01875
+\r t
+\a mouseAddPt(t)
+\i 4.75625:-1.28125
+\r t
+\a geSingleSelectBox()
+\i 4.75:-1.5
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 4.1875:-1.75
+\r t
+\r nil
+\a geSingleSelectBox()
+\i 3.625:-1.8125
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.5:-2.0625
+\r t
+\r nil
+\a mouseAddPt(t)
+\i 2.35625:-1.6625
+\r t
+\a mouseAddPt(t)
+\i 2.29375:-0.9625
+\r t
+\a geSingleSelectBox()
+\i 2.625:-0.6875
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 4.8125:-0.6875
+\r t
+\r nil
+\a geSingleSelectBox()
+\i 4.4375:-0.25
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 3:-0.8125
+\r t
+\r nil
+\a schHiCreateInst()
+\r t
+\i ddsServSelect("avTech" "" "")
+\i ddsServSelect("analogLib" "res" "")
+\i ddsServSelect("analogLib" "" "")
+\i ddsServSelect("analogLib" "res" "")
+\i ddsServSelect("analogLib" "res" "symbol")
+\a mouseAddPt(t)
+\i 5.25625:-0.875
+\r t
+\a schHiMousePopUp()
+\i 4.3125:-0.375
+\r t
+\a hiPopupDown(schNonePopUp)
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schSingleSelectPt()
+\i 5.1875:-1.0625
+\r t
+\a schHiObjectProperty()
+\r t
+\a hiiSetCurrentForm('schObjPropForm)
+\r t
+\a schObjPropForm->r->value="2.5K Ohms"
+\r "2.5K Ohms"
+\a _hiFormApplyCB(schObjPropForm)
+\r t
+\a hiFormDone(schObjPropForm)
+\o INFO (SCH-1183): No changes were made. No objects updated.
+\r t
+\a schDirectEdit(1)
+\i 5.25:-1.0625
+\# Direct Edit instance. schHiStretch action.
+\i 5.25:-1.0625
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 3.6875:-0.5625
+\r t
+\r nil
+\a schHiCreatePin()
+\p  
+\a hiiSetCurrentForm('schCreatePinForm)
+\r t
+\a schCreatePinForm->terminalName->value="In"
+\r "In"
+\a mouseAddPt(t)
+\i 3.2125:-1.2625
+\r t
+\a mouseAddPt(t)
+\i 4.8:-0.3625
+\r t
+\a mouseAddPt(t)
+\i 4.69375:-0.3875
+\r t
+\a schHiCreatePin()
+\r t
+\a schHiCreatePin()
+\r t
+\a mouseAddPt(t)
+\i 4.83125:-0.2875
+\r t
+\a schMouseApplyOrFinish()
+\i 4.8125:-0.5
+\r t
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schInstPopUp)
+\r t
+\a schMouseApplyOrFinish()
+\i 4.75:-0.25
+\r t
+\a mouseAddPt(t)
+\i 4.76875:-0.2625
+\r t
+\a mouseAddPt(t)
+\i 4.5875:-0.28125
+\r t
+\a mouseAddPt(t)
+\i 0.89375:-0.09375
+\r t
+\a mouseAddPt(t)
+\i 1.01875:-0.025
+\r t
+\a schHiCreatePin()
+\r t
+\a mouseAddPt(t)
+\i 2.6125:-0.5375
+\r t
+\a mouseAddPt(t)
+\i 2.6125:-0.53125
+\r t
+\a mouseAddPt(t)
+\i 2.65:-0.53125
+\r t
+\a mouseAddPt(t)
+\i 2.78125:-0.6875
+\r t
+\a mouseAddPt(t)
+\i 2.775:-0.70625
+\r t
+\a mouseAddPt(t)
+\i 2.325:-0.58125
+\r t
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schInstPopUp)
+\r t
+\a mouseAddPt(t)
+\i 1.99375:-1.10625
+\r t
+\a schMouseApplyOrFinish()
+\i 3.125:-1.25
+\r t
+\a mouseAddPt(t)
+\i 3.15:-1.575
+\r t
+\a mouseAddPt(t)
+\i 3.58125:-1.74375
+\r t
+\a mouseAddPt(t)
+\i 4.9875:-1.63125
+\r t
+\a mouseAddPt(t)
+\i 5.875:-1.325
+\r t
+\a mouseAddPt(t)
+\i 5.0625:-1.175
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiCreatePin()
+\p  
+\a schCreatePinForm->terminalName->value="Out"
+\r "Out"
+\a hiiToggleEnterForm(schCreatePinForm)
+\r t
+\a mouseAddPt(t)
+\i 4.8375:-0.1125
+\r t
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schInstPopUp)
+\r t
+\a mouseAddPt(t)
+\i 5.20625:-0.79375
+\r t
+\a schMouseApplyOrFinish()
+\i 5.1875:-0.8125
+\r t
+\a mouseAddPt(t)
+\i 5.05:-0.90625
+\r t
+\a mouseAddPt(t)
+\i 5.125:-0.975
+\r t
+\a schHiCreateInst()
+\r t
+\a hiiSetCurrentForm('schCreateInstForm)
+\r t
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("analogLib" "vdd" "symbol")
+\a mouseAddPt(t)
+\i 3.2625:-0.10625
+\r t
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schInstPopUp)
+\r t
+\a mouseAddPt(t)
+\i 1.7125:-0.775
+\r t
+\a mouseAddPt(t)
+\i 2.05625:-1.35625
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 2.5625:-1.75
+\# Direct Edit. Area selection.
+\i 2.5625:-1.75
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 1.25:-0.0625
+\r t
+\r nil
+\a schHiDelete()
+\r t
+\a schHiCreateInst()
+\p  
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("analogLib" "gnd" "symbol")
+\a mouseAddPt(t)
+\i 3.5875:-1.9875
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 3.625:-2.125
+\# Direct Edit instance. schHiStretch action.
+\i 3.625:-2.125
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 3.75:-1.9375
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 3.625:-1.25
+\# Direct Edit instance. schHiStretch action.
+\i 3.625:-1.25
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 3.625:-1.4375
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 3.125:-1.3125
+\# Direct Edit pin. schHiStretch action.
+\i 3.125:-1.3125
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.875:-1.5
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 3.75:-0.625
+\# Direct Edit instance. schHiStretch action.
+\i 3.75:-0.625
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 3.75:-0.6875
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 4.75:-0.1875
+\# Direct Edit pin. schHiStretch action.
+\i 4.75:-0.1875
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 4.5625:-1.3125
+\r t
+\r nil
+\a schHiCreateWireStubs()
+\p  
+\a schHiCreateWireStubs()
+\p  
+\a schSetEnv("rotate" t)
+\r t
+\a schSetEnv("rotate" t)
+\r t
+\a schSetEnv("rotate" t)
+\r t
+\a schSetEnv("rotate" t)
+\r t
+\a mouseAddPt(t)
+\i 4.58125:-1.23125
+\r t
+\a schHiMousePopUp()
+\i 4.5625:-1.25
+\r t
+\a hiPopupDown(schPinPopUp)
+\r t
+\a schCmdOption()
+\r t
+\a schCmdOption()
+\r t
+\a schCmdOption()
+\r t
+\a schCmdOption()
+\r t
+\a geSingleSelectBox()
+\i 4.5625:-1.25
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 4.9375:-1
+\r t
+\r nil
+\a geSingleSelectBox()
+\i 4.5625:-1.25
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 5.0625:-1
+\r t
+\r nil
+\a mouseAddPt(t)
+\i 4.55:-1.25625
+\r t
+\a geSingleSelectBox()
+\i 4.5625:-1.25
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 4.5625:-1.25
+\r t
+\r nil
+\a mouseAddPt(t)
+\i 4.56875:-1.2
+\r t
+\a mouseAddPt(t)
+\i 4.54375:-1.275
+\r t
+\a mouseAddPt(t)
+\i 5.43125:-1.21875
+\r t
+\a mouseAddPt(t)
+\i 4.6125:-1.25
+\r t
+\a schHiMove()
+\r t
+\a mouseAddPt(t)
+\i 4.6:-1.23125
+\r t
+\a schCmdOption()
+\r t
+\a mouseAddPt(t)
+\i 4.45625:-1.11875
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiViewToView()
+\p  
+\a schViewToViewForm->fromViewName->value="schematic"
+\r "schematic"
+\a hiiSetCurrentForm('schViewToViewForm)
+\r t
+\a hiFormApply(schViewToViewForm)
+\p  
+\a hiiSetCurrentForm('schSgForm)
+\r t
+\a hiiSetCurrentForm('schViewToViewForm)
+\r t
+\a hiiSetCurrentForm('schSgForm)
+\r t
+\a _hiFormApplyCB(schSgForm)
+\o Symbol (amplificateur symbol) generated and saved in library:cadence_tme1.
+\# Current Window: window(3) Window cellview: cadence_tme1:amplificateur:schematic  Application: Schematics
+\# Current Window: window(4)
+\r t
+\a when(dwindow('oiAssistant2) hiMapWindow(dwindow('oiAssistant2)))
+\r t
+\a when(dwindow('treeAssistant2) hiMapWindow(dwindow('treeAssistant2)))
+\r t
+\a hiResizeWindow(swindow(2) list(186:181 1086:871))
+\r t
+\a hiiSetCurrentForm('schViewToViewForm)
+\r t
+\a hiResizeWindow(swindow(2) list(663:401 1563:1091))
+\r t
+\a schDirectEdit(1)
+\i 0.75:0
+\# Direct Edit selection box. schHiSymStretch action.
+\i 0.75:0
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 1.25:-0.375
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 1.1875:-0.4375
+\# Direct Edit selection box. schHiSymStretch action.
+\i 1.1875:-0.4375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 1.0625:0.5625
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 1.0625:0.5625
+\# Direct Edit selection box. schHiSymStretch action.
+\i 1.0625:0.5625
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 1.25:0.4375
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 1.1875:0.4375
+\# Direct Edit selection box. schHiSymStretch action.
+\i 1.1875:0.4375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 0.625:-0.0625
+\r t
+\r nil
+\a hiiSetCurrentForm('schSgForm)
+\r t
+\a hiResizeWindow(swindow(2) list(755:400 1655:1090))
+\r t
+\a schHiDefaultAction()
+\i 1.5625:0.125
+\i 1.5625:0.125
+\r t
+\p  
+\a _hiCanvasTextEditorBeginEdit()
+\r t
+\a _hiAddPointUnadj()
+\i 1.55625:0.09375
+\r t
+\a hiResizeWindow(swindow(2) list(1095:386 1995:1076))
+\r t
+\a hiFormDone(schSgForm)
+\o Symbol (amplificateur symbol) generated and saved in library:cadence_tme1.
+\# Current Window: window(4) Window cellview: cadence_tme1:amplificateur:symbol  Application: Symbol
+\r t
+\# Current Window: window(4) Window cellview: cadence_tme1:amplificateur:symbol  Application: Symbol
+\o INFO (SCH-1061): Completed generating design in library "cadence_tme1" as "amplificateur" "symbol".
+\o Adding CDF information ...
+\o     Adding base cell CDF parameter information ...
+\o     Adding base cell CDF simulation information ...
+\o     Adding base lib CDF label display information ...
+\r t
+\a hiiSetCurrentForm('schViewToViewForm)
+\r t
+\a hiFormDone(schViewToViewForm)
+\# Displaying modal dbox "schReplaceOrModifyDialog", title "Create Cellview"
+\p  
+\a hiDBoxUser(schReplaceOrModifyDialog nil 1)
+\r t
+\p  
+\a hiiSetCurrentForm('schSgForm)
+\r t
+\a hiFormDone(schSgForm)
+\o Symbol (amplificateur symbol) generated and saved in library:cadence_tme1.
+\# Current Window: window(4) Window cellview: cadence_tme1:amplificateur:symbol  Application: Symbol
+\r t
+\# Current Window: window(4) Window cellview: cadence_tme1:amplificateur:symbol  Application: Symbol
+\o INFO (SCH-1061): Completed generating design in library "cadence_tme1" as "amplificateur" "symbol".
+\o Adding CDF information ...
+\# Displaying modal dbox "cvToCvCreateCDF", title "Overwrite Base Cell CDF"
+\p  
+\a hiDBoxOK(cvToCvCreateCDF)
+\r t
+\o     Adding base cell CDF parameter information ...
+\o     Adding base cell CDF simulation information ...
+\r t
+\r t
+\a hiResizeWindow(swindow(2) list(577:248 1477:938))
+\r t
+\a hiResizeWindow(swindow(2) list(3200:0 4480:1387))
+\r t
+\a hiResizeWindow(swindow(2) list(1920:0 4480:1387))
+\r t
+\a hiResizeWindow(swindow(2) list(3685:149 4585:839))
+\r t
+\a hiResizeWindow(swindow(2) list(3436:75 4336:765))
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3) Window cellview: cadence_tme1:amplificateur:schematic  Application: Schematics
+\r t
+\a schHiCreateWire(0.0)
+\p  
+\a mouseAddPt(t)
+\i 3.23125:-0.13125
+\r t
+\a mouseAddPt(t)
+\i 3.6625:-0.41875
+\r t
+\a mouseAddPt(t)
+\i 3.7125:-0.85
+\r t
+\a mouseAddPt(t)
+\i 3.69375:-1.3125
+\r t
+\a mouseAddPt(t)
+\i 3.69375:-1.59375
+\r t
+\a mouseAddPt(t)
+\i 3.69375:-1.80625
+\r t
+\a mouseAddPt(t)
+\i 3.70625:-1.43125
+\r t
+\a mouseAddPt(t)
+\i 3.6875:-1.70625
+\r t
+\a mouseAddPt(t)
+\i 3.69375:-0.83125
+\r t
+\a mouseAddPt(t)
+\i 3.7:-0.9
+\r t
+\a mouseAddPt(t)
+\i 3.7:-1.575
+\r t
+\a mouseAddPt(t)
+\i 3.69375:-1.64375
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schSingleSelectPt()
+\i 2.9375:-1.4375
+\r t
+\a schSingleSelectPt()
+\i 3.5:-1.4375
+\r t
+\a schDirectEdit(1)
+\i 3.6875:-1.6875
+\# Direct Edit wire segment. schHiStretch action.
+\i 3.6875:-1.6875
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 3.9375:-1.8125
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 3.6875:-1.625
+\# Direct Edit wire segment. schHiStretch action.
+\i 3.6875:-1.625
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 3.5:-1.8125
+\r t
+\r nil
+\a hiZoomOut()
+\p  
+\a hiZoomOut()
+\r nil
+\a hiZoomOut()
+\r nil
+\a hiZoomOut()
+\r nil
+\a hiNextWinView(hiGetCurrentWindow())
+\r t
+\a hiNextWinView(hiGetCurrentWindow())
+\r t
+\a _schScaleMagnifier(0.80)
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a hiZoomOutAtMouse()
+\i 4.125:-1.6875
+\r t
+\a hiZoomOutAtMouse()
+\i 4:-1.75
+\r t
+\a hiZoomOutAtMouse()
+\i 3.8125:-1.8125
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a hiZoomInAtMouse()
+\i 3.6875:-2
+\r t
+\a hiZoomInAtMouse()
+\i 3.6875:-2
+\r t
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schInstPinPopUp)
+\r t
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schInstPinPopUp)
+\r t
+\a schDirectEdit(1)
+\i 2.9375:-1.4375
+\# Direct Edit pin. schHiStretch action.
+\i 2.9375:-1.4375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.875:-1.4375
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 2.8125:-1.4375
+\# Direct Edit pin. schHiStretch action.
+\i 2.8125:-1.4375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 3:-1.4375
+\r t
+\r nil
+\a hiZoomOut()
+\p  
+\a hiUndo()
+\r t
+\a hiUndo()
+\r t
+\a hiUndo()
+\r t
+\a hiUndo()
+\r t
+\a hiUndo()
+\r t
+\a hiUndo()
+\r t
+\a hiUndo()
+\r t
+\a hiUndo()
+\r t
+\a schHiMove()
+\r t
+\a geSingleSelectBox()
+\i 2.3125:-1
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 3.1875:-1.8125
+\r t
+\r t
+\a geSingleSelectBox()
+\i 2.8125:-1.4375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.5625:-1.125
+\r t
+\r nil
+\a geSingleSelectBox()
+\i 2.8125:-1.4375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.75:-1.1875
+\r t
+\r nil
+\a geSingleSelectBox()
+\i 2.875:-1.4375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.875:-1.625
+\r t
+\r nil
+\a mouseAddPt(t)
+\i 3.00625:-1.46875
+\r t
+\a schHiMove()
+\r t
+\a geSingleSelectBox()
+\i 3:-1.4375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.9375:-1.6875
+\r t
+\r nil
+\a geSingleSelectBox()
+\i 2.875:-1.5
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.625:-1.875
+\r t
+\r nil
+\a mouseAddPt(t)
+\i 2.875:-1.4625
+\r t
+\a geSingleSelectBox()
+\i 2.875:-1.4375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.875:-1.75
+\r t
+\r nil
+\a mouseAddPt(t)
+\i 2.8625:-1.4375
+\r t
+\a geSingleSelectBox()
+\i 2.9375:-1.4375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.8125:-1.3125
+\r t
+\r nil
+\a mouseAddPt(t)
+\i 2.85625:-1.44375
+\r t
+\a mouseAddPt(t)
+\i 2.9375:-1.16875
+\r t
+\a mouseAddPt(t)
+\i 2.93125:-1.20625
+\r t
+\a mouseAddPt(t)
+\i 3.08125:-1.43125
+\r t
+\a swindow(1)->hiToolbars->schSelectToolbar_1->default->checked=nil
+\r nil
+\a swindow(1)->hiToolbars->schSelectToolbar_1->default->checked=nil
+\r nil
+\a hiZoomInAtMouse()
+\i 3.0625:-1.375
+\r t
+\a schHiMousePopUp()
+\i 3.0625:-1.3125
+\r t
+\a hiPopupDown(schNonePopUp)
+\r t
+\a geSingleSelectBox()
+\i 3:-1.25
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 3.125:-1.3125
+\r t
+\r nil
+\a schZoomFit(1.0 0.9)
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiMove()
+\p  
+\a schHiMove()
+\r t
+\a schHiMove()
+\r t
+\a schHiZoomToSelSet()
+\p  
+\a hiZoomRelativeScale(getCurrentWindow() 0.8)
+\r t
+\a schZoomFit(1.0 0.9)
+\r t
+\a schHiMousePopUp()
+\i 5.125:-0.6875
+\r t
+\a hiPopupDown(schNonePopUp)
+\r t
+\a schHiCreateWire(0.0)
+\r t
+\a hiZoomOutAtMouse()
+\i 2.5:-0.3125
+\r t
+\a hiZoomInAtMouse()
+\i 3.125:-0.25
+\r t
+\a hiZoomInAtMouse()
+\i 3.125:-0.25
+\r t
+\a mouseAddPt(t)
+\i 3.6875:-0.8125
+\r t
+\a mouseAddPt(t)
+\i 3.69375:-0.88125
+\r t
+\a hiZoomInAtMouse()
+\i 3.3125:-0.75
+\r t
+\a hiZoomOutAtMouse()
+\i 3.3125:-0.75
+\r t
+\a hiZoomOutAtMouse()
+\i 3.3125:-0.75
+\r t
+\a schHiCreateWire(schGetEnv("defWideWireWidth"))
+\r t
+\a schHiCreateWire(0.0)
+\r t
+\a mouseAddPt(t)
+\i 3.0375:-1.45625
+\r t
+\a mouseAddPt(t)
+\i 3.49375:-1.43125
+\r t
+\a schHiCreateWire(0.0)
+\r t
+\a mouseAddPt(t)
+\i 4.475:-1.11875
+\r t
+\a mouseAddPt(t)
+\i 3.68125:-0.8125
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a geScroll(nil "s" nil)
+\r t
+\a mouseAddPt(t)
+\i 3.65625:-1.54375
+\r t
+\a mouseAddPt(t)
+\i 3.675:-1.79375
+\r t
+\a mouseAddPt(t)
+\i 3.675:-1.43125
+\r t
+\a mouseAddPt(t)
+\i 3.7:-1.80625
+\r t
+\a mouseAddPt(t)
+\i 3.675:-1.41875
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a mouseAddPt(t)
+\i 3.68125:-1.78125
+\r t
+\a hiZoomOutAtMouse()
+\i 2.8125:-1.375
+\r t
+\a hiZoomInAtMouse()
+\i 2.8125:-1.3125
+\r t
+\a hiZoomInAtMouse()
+\i 2.875:-1.3125
+\r t
+\a hiZoomOutAtMouse()
+\i 2.875:-1.3125
+\r t
+\a hiZoomOutAtMouse()
+\i 2.875:-1.3125
+\r t
+\a geSingleSelectBox()
+\i 2.125:-0.375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.625:-0.625
+\r t
+\r nil
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiZoomToSelSet()
+\p  
+\a schHiZoomToSelSet()
+\p  
+\a schHiMousePopUp()
+\i 1.875:-0.875
+\r t
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\a hiPopupDown(schNonePopUp)
+\r t
+\a hiZoomIn()
+\p  
+\a schHiMove()
+\r t
+\a geSingleSelectBox()
+\i 1.5625:-1.3125
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.375:-2
+\r t
+\r nil
+\a geSingleSelectBox()
+\i 2.375:-2
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 2.3125:-1.5
+\r t
+\r nil
+\a hiNextWinView(hiGetCurrentWindow())
+\r t
+\a hiZoomOutAtMouse()
+\i 3.6875:-0.6875
+\r t
+\a hiZoomOutAtMouse()
+\i 3.75:-0.625
+\r t
+\a hiZoomOutAtMouse()
+\i 3.75:-0.625
+\r t
+\a hiZoomOutAtMouse()
+\i 3.875:-0.6875
+\r t
+\a hiZoomOutAtMouse()
+\i 3.875:-0.6875
+\r t
+\a hiZoomInAtMouse()
+\i 11.9375:-4.625
+\r t
+\a hiZoomInAtMouse()
+\i 11.9375:-4.625
+\r t
+\a hiZoomInAtMouse()
+\i 11.9375:-4.625
+\r t
+\a hiZoomOutAtMouse()
+\i 9.8125:-4.125
+\r t
+\a hiZoomOutAtMouse()
+\i 9.4375:-3.9375
+\r t
+\a hiZoomInAtMouse()
+\i 2.8125:-1
+\r t
+\a hiZoomInAtMouse()
+\i 2.9375:-1
+\r t
+\a hiZoomOutAtMouse()
+\i 3.1875:-1.1875
+\r t
+\a hiZoomOutAtMouse()
+\i 4.8125:-2.25
+\r t
+\a hiZoomOutAtMouse()
+\i 4.8125:-2.25
+\r t
+\a hiZoomOutAtMouse()
+\i 5.0625:-2.375
+\r t
+\a hiZoomInAtMouse()
+\i 4.1875:-1.5625
+\r t
+\a hiZoomInAtMouse()
+\i 3.8125:-1.625
+\r t
+\a hiZoomInAtMouse()
+\i 3.8125:-1.625
+\r t
+\a hiZoomInAtMouse()
+\i 3.25:-0.875
+\r t
+\a hiZoomInAtMouse()
+\i 3.25:-0.875
+\r t
+\a hiZoomOutAtMouse()
+\i 3.4375:-1.1875
+\r t
+\a hiZoomOutAtMouse()
+\i 3.375:-1.1875
+\r t
+\a hiResizeWindow(swindow(2) list(623:368 1523:1058))
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4) Window cellview: cadence_tme1:amplificateur:symbol  Application: Symbol
+\r t
+\a _deUpdateWindowMenu('schWindowMenu4 4)
+\r t
+\a hiResizeWindow(swindow(2) list(801:370 1701:1060))
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3) Window cellview: cadence_tme1:amplificateur:schematic  Application: Schematics
+\r t
+\a _deUpdateMenu('schematicTools 3)
+\r t
+\a schHiCheckAndSave()
+\o INFO (SCH-1170): Extracting "amplificateur schematic"
+\o INFO (SCH-1426): Schematic check completed with no errors.
+\# Current Window: window(3) Window cellview: cadence_tme1:amplificateur:schematic  Application: Schematics
+\o INFO (SCH-1181): "cadence_tme1 amplificateur schematic" saved.
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4) Window cellview: cadence_tme1:amplificateur:symbol  Application: Symbol
+\r t
+\a _deUpdateMenu('schematicSymbolTools 4)
+\r t
+\a schHiCheckAndSave()
+\o INFO (SCH-1171): Cross View Check completed with no errors.
+\o INFO (SCH-1181): "cadence_tme1 amplificateur symbol" saved.
+\r t
+\a schSymSingleSelectPt()
+\i 1.1875:-0.5625
+\r nil
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3) Window cellview: cadence_tme1:amplificateur:schematic  Application: Schematics
+\r t
+\a _deUpdateMenu('schematicTools 3)
+\r t
+\a schHiNewCellView()
+\p  
+\a hiiSetCurrentForm('deNewForm)
+\r t
+\a hiFormCancel(deNewForm) 
+\r t
+\r nil
+\a _deUpdateMenu('schematicTools 3)
+\r t
+\o  
+\o Library Manager new cellview request for cell "cadence_tme1 amplificateur".
+\i deNew('(nil libName "cadence_tme1" cellName "amplificateur"))
+\p  
+\a deNewForm->deCellName->value="amplificateur_tb"
+\r "amplificateur_tb"
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4) Window cellview: cadence_tme1:amplificateur:symbol  Application: Symbol
+\r t
+\a schSymSingleSelectPt()
+\i 1:-0.0625
+\r t
+\a schSymSingleSelectPt()
+\i 0.875:-0.0625
+\r t
+\a schSymSingleSelectPt()
+\i 0.875:-0.0625
+\r t
+\a schSymSingleSelectPt()
+\i 1:-0.0625
+\r t
+\a schSymSingleSelectPt()
+\i 1:-0.0625
+\r t
+\a schSymSingleSelectPt()
+\i 1:-0.0625
+\r t
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schSymbolShapePopUp)
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3) Window cellview: cadence_tme1:amplificateur:schematic  Application: Schematics
+\r t
+\a mouseAddPt(t)
+\i 4.53125:-1.1125
+\r t
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schPinPopUp)
+\r t
+\a schHiObjectProperty()
+\r t
+\a hiiSetCurrentForm('schObjPropForm)
+\r t
+\a schObjPropForm->pinDir->value="output"
+\r "output"
+\a schModProp()
+\w *WARNING* (SCH-1235): Cannot Modify properties as the current object has no user properties.
+\r nil
+\a _hiFormApplyCB(schObjPropForm)
+\r t
+\a hiFormDone(schObjPropForm)
+\o INFO (SCH-1183): No changes were made. No objects updated.
+\r t
+\a cancelEnterFun()
+\r t
+\a cancelEnterFun()
+\r t
+\a addPoint(hiGetCommandPoint())
+\i 4.375:-1.125
+\r t
+\a addPoint(hiGetCommandPoint())
+\i 4.9375:-1.0625
+\r t
+\a schDirectEdit(1)
+\i 4.4375:-1.125
+\# Direct Edit pin. schHiStretch action.
+\i 4.4375:-1.125
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 4.3125:-1.3125
+\r t
+\r nil
+\a schSingleSelectPt()
+\i 4.375:-1.1875
+\r t
+\a schHiCheckAndSave()
+\o INFO (SCH-1170): Extracting "amplificateur schematic"
+\o Warning: Floating net "Out" at (4.3750, -1.3125).
+\o Warning: Terminal "Out" in view schematic is (output) but is (input) in "amplificateur symbol".
+\o INFO (SCH-1172): There were 0 errors and 2 warnings found in "cadence_tme1 amplificateur schematic".
+\# Displaying modal dbox "_schCheckDBox", title "Schematic Check"
+\p  
+\a hiDBoxOK(_schCheckDBox)
+\r t
+\# Current Window: window(3) Window cellview: cadence_tme1:amplificateur:schematic  Application: Schematics
+\o INFO (SCH-1181): "cadence_tme1 amplificateur schematic" saved.
+\r t
+\a hiResizeWindow(window(1) list(1985:482 2927:732))
+\r t
+\a schHiMove()
+\p  
+\a geSingleSelectBox()
+\i 4.25:-1.25
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 4.4375:-1.4375
+\r t
+\r t
+\a schHiDelete()
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schViewMenu->AutoZoomPan->checked=nil
+\r nil
+\a schViewMenu->IgnoredInstances->checked=nil
+\r nil
+\a schHiMousePopUp()
+\i 4.0625:-0.375
+\r t
+\a hiPopupDown(schNonePopUp)
+\r t
+\a schHiCheckAndSave()
+\o INFO (SCH-1170): Extracting "amplificateur schematic"
+\o Warning: Floating net "Out" at (4.3750, -1.3125).
+\o Warning: Terminal "Out" in view schematic is (output) but is (input) in "amplificateur symbol".
+\o INFO (SCH-1172): There were 0 errors and 2 warnings found in "cadence_tme1 amplificateur schematic".
+\# Displaying modal dbox "_schCheckDBox", title "Schematic Check"
+\p  
+\a hiDBoxOK(_schCheckDBox)
+\r t
+\# Current Window: window(3) Window cellview: cadence_tme1:amplificateur:schematic  Application: Schematics
+\o INFO (SCH-1181): "cadence_tme1 amplificateur schematic" saved.
+\r t
+\a hiCloseWindow(swindow(1))
+\# Current Window: window(2)
+\r t
+\a _hiSetCurrentWinNum(2)
+\r t
+\a hiResizeWindow(swindow(2) list(238:439 1138:1129))
+\r t
+\a hiiSetCurrentForm('deNewForm)
+\r t
+\a hiFormCancel(deNewForm)
+\r t
+\r nil
+\r nil
+\r nil
+\i ddsServOpen("cadence_tme1" "amplificateur" "schematic" "edit" nil)
+\# Current Window: window(5)
+\a when(dwindow('oiAssistant3) hiMapWindow(dwindow('oiAssistant3)))
+\r t
+\a when(dwindow('treeAssistant3) hiMapWindow(dwindow('treeAssistant3)))
+\r t
+\a hiResizeWindow(swindow(3) list(121:207 1021:897))
+\r t
+\a schSingleSelectPt()
+\i 4:-0.375
+\r nil
+\a hiResizeWindow(swindow(3) list(0:173 1920:1232))
+\r t
+\a schSingleSelectPt()
+\i 4.625:-1.25
+\r nil
+\a schDirectEdit(1)
+\i 4.375:-1.1875
+\# Direct Edit unknown. schHiStretch action.
+\i 4.375:-1.1875
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 5.1875:-0.9375
+\r t
+\r nil
+\a schSingleSelectPt()
+\i 4.375:-1.125
+\r t
+\a schSingleSelectPt()
+\i 4.4375:-1.125
+\r t
+\a schHiObjectProperty()
+\r t
+\a hiiSetCurrentForm('schObjPropForm)
+\r t
+\a hiFormCancel(schObjPropForm) 
+\r t
+\a hiResizeWindow(swindow(3) list(1020:260 1920:950))
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4) Window cellview: cadence_tme1:amplificateur:symbol  Application: Symbol
+\r t
+\a schSymSingleSelectPt()
+\i 1.25:0.625
+\r nil
+\a schSymSingleSelectPt()
+\i 0:-0.1875
+\r t
+\a schSymSingleSelectPt()
+\i 0:-0.125
+\r t
+\a schHiObjectProperty()
+\r t
+\a schObjPropForm->pinDir->value="output"
+\r "output"
+\a hiFormDone(schObjPropForm)
+\r t
+\a schSymSingleSelectPt()
+\i 1.4375:0.625
+\r nil
+\a schHiCheckAndSave()
+\o INFO (SCH-1171): Cross View Check completed with no errors.
+\# Current Window: window(4) Window cellview: cadence_tme1:amplificateur:symbol  Application: Symbol
+\o INFO (SCH-1181): "cadence_tme1 amplificateur symbol" saved.
+\r t
+\a hiResizeWindow(swindow(2) list(108:494 1008:1184))
+\r t
+\a hiResizeWindow(swindow(3) list(634:418 1534:1108))
+\r t
+\a hiSetCurrentWindow(window(5))
+\# Current Window: window(5) Window cellview: cadence_tme1:amplificateur:schematic  Application: Schematics
+\r t
+\a schSingleSelectPt()
+\i 4.5625:-0.6875
+\r nil
+\a schDirectEdit(1)
+\i 4.5:-0.75
+\# Direct Edit. Area selection.
+\i 4.5:-0.75
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 3.75:-0.125
+\r t
+\r nil
+\a schHiCheckAndSave()
+\o INFO (SCH-1170): Extracting "amplificateur schematic"
+\o Warning: Floating net "Out" at (4.3750, -1.3125).
+\o INFO (SCH-1172): There were 0 errors and 1 warning found in "cadence_tme1 amplificateur schematic".
+\# Displaying modal dbox "_schCheckDBox", title "Schematic Check"
+\p  
+\a hiDBoxOK(_schCheckDBox)
+\r t
+\# Current Window: window(5) Window cellview: cadence_tme1:amplificateur:schematic  Application: Schematics
+\o INFO (SCH-1181): "cadence_tme1 amplificateur schematic" saved.
+\r t
+\a schDirectEdit(1)
+\i 4.5:-1.5625
+\# Direct Edit. Area selection.
+\i 4.5:-1.5625
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 4.25:-1.125
+\r t
+\r nil
+\a schHiDelete()
+\r t
+\a schDirectEdit(1)
+\i 4.375:-1.1875
+\# Direct Edit pin. schHiStretch action.
+\i 4.375:-1.1875
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 4.3125:-1.1875
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 4.6875:-1.375
+\# Direct Edit. Area selection.
+\i 4.6875:-1.375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 4.6875:-1.375
+\r t
+\r nil
+\a schHiCheckAndSave()
+\o INFO (SCH-1170): Extracting "amplificateur schematic"
+\o INFO (SCH-1426): Schematic check completed with no errors.
+\# Current Window: window(5) Window cellview: cadence_tme1:amplificateur:schematic  Application: Schematics
+\o INFO (SCH-1181): "cadence_tme1 amplificateur schematic" saved.
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4) Window cellview: cadence_tme1:amplificateur:symbol  Application: Symbol
+\r t
+\a schSymSingleSelectPt()
+\i 0.625:0.5
+\r nil
+\a schSymSingleSelectPt()
+\i 1.125:0.125
+\r t
+\a schDirectEdit(1)
+\i 0.6875:0.0625
+\# Direct Edit symbol shape. schHiSymStretch action.
+\i 0.6875:0.0625
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 0.5:-0.0625
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 0.625:0
+\# Direct Edit symbol shape. schHiSymStretch action.
+\i 0.625:0
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 0.625:0.125
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 1.25:0.125
+\# Direct Edit selection box. schHiSymStretch action.
+\i 1.25:0.125
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 1.25:0.0625
+\r t
+\r nil
+\a schDirectEdit(1)
+\i 1.25:-0.0625
+\# Direct Edit selection box. schHiSymStretch action.
+\i 1.25:-0.0625
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 1.375:0
+\r t
+\r nil
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schSymbolShapePopUp)
+\r t
+\a schHiCreateSymbolShape("arc" "outline")
+\p  
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schSymbolShapePopUp)
+\r t
+\a schHiCreateSymbolShape("line" "outline")
+\p  
+\a geSingleSelectBox()
+\i 0.5625:0.1875
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 1.125:-0.3125
+\r t
+\r nil
+\a mouseAddPt(t)
+\i 1.075:-0.25
+\r t
+\a schHiDelete()
+\p  
+\a mouseAddPt(t)
+\i 0.7375:-0.25
+\r t
+\a mouseAddPt(t)
+\i 0.7:0.1125
+\r t
+\a hiZoomOut()
+\p  
+\a schHiCreateSymbolShape("line" "outline")
+\p  
+\a geSingleSelectBox()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a addPoint(hiGetCommandPoint())
+\i 1.125:-0.0625
+\r t
+\a geSingleSelectBox()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a addPoint(hiGetCommandPoint())
+\i 0.6875:0.1875
+\r t
+\a mouseAddPt(t)
+\i 0.3375:0.375
+\r t
+\a mouseAddPt(t)
+\i 0.31875:-0.43125
+\r t
+\a mouseAddPt(t)
+\i 1.1375:-0.06875
+\r t
+\a geSingleSelectBox()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a addPoint(hiGetCommandPoint())
+\i 0.3125:0
+\r t
+\a geSingleSelectBox()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a addPoint(hiGetCommandPoint())
+\i 0.4375:0
+\r t
+\a mouseAddPt(t)
+\i -0.0125:0.01875
+\r t
+\a mouseAddPt(t)
+\i -0.0125:-0.00625
+\r t
+\a geSingleSelectBox()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a addPoint(hiGetCommandPoint())
+\i 0.0625:-0.125
+\r t
+\a mouseAddPt(t)
+\i 0.34375:-0.13125
+\r t
+\a mouseAddPt(t)
+\i -0.0125:-0.1375
+\r t
+\a mouseAddPt(t)
+\i 0.00625:-0.125
+\r t
+\a schHiCreateSymbolShape("circle" "outline")
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a geSingleSelectBox()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a addPoint(hiGetCommandPoint())
+\i 0.5:0.4375
+\r t
+\a mouseAddPt(t)
+\i 0.4625:0.53125
+\r t
+\a mouseAddPt(t)
+\i 0.825:0.5
+\r t
+\a mouseAddPt(t)
+\i 0.9125:0.4
+\r t
+\a schHiCreateSymbolShape("line" "outline")
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a mouseAddPt(t)
+\i 1.1:0.3375
+\r t
+\a mouseAddPt(t)
+\i 0.85625:0.1375
+\r t
+\a mouseAddPt(t)
+\i 0.54375:0.10625
+\r t
+\a mouseAddPt(t)
+\i 0.4375:0.175
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiCreateSymbolShape("line" "outline")
+\p  
+\a mouseAddPt(t)
+\i 1.08125:0.2875
+\r t
+\a mouseAddPt(t)
+\i 0.8625:0.14375
+\r t
+\a mouseAddPt(t)
+\i 0.61875:0.1125
+\r t
+\a mouseAddPt(t)
+\i 0.43125:0.20625
+\r t
+\a mouseAddPt(t)
+\i 0.44375:0.175
+\r t
+\a schHiCreateSymbolShape("line" "outline")
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a mouseAddPt(t)
+\i 0.70625:0.26875
+\r t
+\a mouseAddPt(t)
+\i 0.81875:0.20625
+\r t
+\a mouseAddPt(t)
+\i 0.70625:0.1875
+\r t
+\a mouseAddPt(t)
+\i 0.70625:0.1875
+\r t
+\a schHiCreateSymbolShape("line" "outline")
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a mouseAddPt(t)
+\i 0.8625:0.7625
+\r t
+\a mouseAddPt(t)
+\i 0.65:0.68125
+\r t
+\a mouseAddPt(t)
+\i 0.625:0.68125
+\r t
+\a mouseAddPt(t)
+\i 0.38125:0.675
+\r t
+\a mouseAddPt(t)
+\i 0.55625:0.64375
+\r t
+\a mouseAddPt(t)
+\i 0.55625:0.64375
+\r t
+\a schHiCreateSymbolShape("rectangle" "outline")
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a addPoint(hiGetCommandPoint())
+\i -0.0625:-0.0625
+\r t
+\a addPoint(hiGetCommandPoint())
+\i 0.25:-0.1875
+\r t
+\a addPoint(hiGetCommandPoint())
+\i 0.125:-0.125
+\r t
+\a addPoint(hiGetCommandPoint())
+\i 0.25:-0.25
+\r t
+\a schHiSymStretch()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a schHiDelete()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a mouseAddPt(t)
+\i 0.11875:-0.2
+\r t
+\a addPoint(hiGetCommandPoint())
+\i 0.1875:-0.3125
+\r t
+\a addPoint(hiGetCommandPoint())
+\i 0.25:-0.25
+\r t
+\a schHiDelete()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a schHiDelete()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a schHiDelete()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiMove()
+\p  
+\a geSingleSelectBox()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a addPoint(hiGetCommandPoint())
+\i 0.1875:-0.125
+\r t
+\a schHiDelete()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a schHiDelete()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a schHiDelete()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a schHiDelete()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiDelete()
+\p  
+\a mouseAddPt(t)
+\i 0.175:-0.1875
+\r t
+\a mouseAddPt(t)
+\i 0.19375:-0.15625
+\r t
+\a mouseAddPt(t)
+\i 0.11875:-0.18125
+\r t
+\a schHiMove()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a schHiMove()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a schHiMove()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiMove()
+\p  
+\a schHiMove()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a schHiMove()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a schHiMove()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a schHiMove()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a schHiMove()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a geSingleSelectBox()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a addPoint(hiGetCommandPoint())
+\i 0:-0.0625
+\r t
+\a geSingleSelectBox()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a addPoint(hiGetCommandPoint())
+\i 1.3125:-0.125
+\r t
+\a mouseAddPt(t)
+\i 0.16875:-0.125
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiCheckAndSave()
+\o INFO (SCH-1171): Cross View Check completed with no errors.
+\# Current Window: window(4) Window cellview: cadence_tme1:amplificateur:symbol  Application: Symbol
+\o INFO (SCH-1181): "cadence_tme1 amplificateur symbol" saved.
+\r t
+\a schHiCheckAndSave()
+\o INFO (SCH-1171): Cross View Check completed with no errors.
+\o INFO (SCH-1181): "cadence_tme1 amplificateur symbol" saved.
+\r t
+\a hiResizeWindow(swindow(2) list(3580:298 4480:988))
+\r t
+\a hiResizeWindow(swindow(3) list(2753:352 3653:1042))
+\r t
+\a hiResizeWindow(swindow(3) list(1033:288 1933:978))
+\r t
+\o  
+\o Library Manager new cellview request for library "cadence_tme1".
+\i deNew('(nil libName "cadence_tme1"))
+\p  
+\a hiiSetCurrentForm('deNewForm)
+\r t
+\a deNewForm->deCellName->value="tb_amplificateur"
+\r "tb_amplificateur"
+\a hiFormDone(deNewForm)
+\r t
+\# Current Window: window(6)
+\a when(dwindow('oiAssistant4) hiMapWindow(dwindow('oiAssistant4)))
+\r t
+\a when(dwindow('treeAssistant4) hiMapWindow(dwindow('treeAssistant4)))
+\r t
+\a hiResizeWindow(swindow(4) list(856:412 1756:1102))
+\r t
+\a schHiCreateInst()
+\p  
+\a hiiSetCurrentForm('schCreateInstForm)
+\r t
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("analogLib" "gnd" "symbol")
+\i ddsServSelect("cadence_tme1" "" "")
+\a hiResizeWindow(swindow(2) list(3580:298 4480:993))
+\r t
+\a hiSetCurrentWindow(window(4))
+\# Current Window: window(4) Window cellview: cadence_tme1:amplificateur:symbol  Application: Symbol
+\r t
+\a mouseAddPt(t)
+\i 0.65:-0.08125
+\r t
+\a cancelEnterFun()
+\r t
+\a schHiCheckAndSave()
+\o INFO (SCH-1171): Cross View Check completed with no errors.
+\o INFO (SCH-1181): "cadence_tme1 amplificateur symbol" saved.
+\r t
+\a schHiCheckAndSave()
+\o INFO (SCH-1171): Cross View Check completed with no errors.
+\o INFO (SCH-1181): "cadence_tme1 amplificateur symbol" saved.
+\r t
+\a schHiCheckAndSave()
+\o INFO (SCH-1171): Cross View Check completed with no errors.
+\o INFO (SCH-1181): "cadence_tme1 amplificateur symbol" saved.
+\r t
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\a schCreateInstForm->cellName->value="amplificateur"
+\r "amplificateur"
+\a hiSetCurrentWindow(window(6))
+\# Current Window: window(6) Window cellview: cadence_tme1:tb_amplificateur:schematic  Application: Schematics
+\r t
+\a mouseAddPt(t)
+\i 1.4125:0.01875
+\r t
+\a mouseAddPt(t)
+\i 1.25:0.025
+\r t
+\a geSingleSelectBox()
+\w *WARNING* Cancelling function, exceeds nestability limit of 5
+\r nil
+\a addPoint(hiGetCommandPoint())
+\i -2:-0.0625
+\r t
+\a schHiCreateInst()
+\r t
+\i ddsServSelect("cadence_tme1" "" "")
+\i ddsServSelect("cadence_tme1" "amplificateur" "symbol")
+\a mouseAddPt(t)
+\i -0.55625:0.21875
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\r nil
+\a schHiCreateInst()
+\p  
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("cadence_tme1" "" "")
+\a hiiToggleEnterForm(schCreateInstForm) 
+\r t
+\a schHiCreateInst()
+\r t
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("cadence_tme1" "amplificateur" "symbol")
+\a mouseAddPt(t)
+\i -1.725:-0.35625
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schSingleSelectPt()
+\i -0.875:-0.5
+\r t
+\a schHiDelete()
+\r t
+\a schHiCreateInst()
+\p  
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("analogLib" "" "")
+\i ddsServSelect("analogLib" "vdc" "symbol")
+\i ddsServSelect("analogLib" "vdc" "symbol_xform")
+\a mouseAddPt(t)
+\i -1.35:0.51875
+\r t
+\a mouseAddPt(t)
+\i -0.88125:-0.53125
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schSingleSelectPt()
+\i -1.375:0.3125
+\r t
+\a hiResizeWindow(swindow(4) list(0:173 1920:1232))
+\r t
+\a schDirectEdit(1)
+\i -1.4375:0.3125
+\# Direct Edit instance. schHiStretch action.
+\i -1.4375:0.3125
+\p  
+\a addPoint(hiGetCommandPoint())
+\i -1.375:-0.875
+\r t
+\r nil
+\a schDirectEdit(1)
+\i -0.875:-0.75
+\# Direct Edit instance. schHiStretch action.
+\i -0.875:-0.75
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 1.1875:-2.0625
+\r t
+\r nil
+\a schHiDefaultAction()
+\i -1.25:-0.875
+\i -1.25:-0.875
+\p  
+\a hiiSetCurrentForm('schDescendForm)
+\r t
+\a hiFormCancel(schDescendForm) 
+\r t
+\r t
+\a schHiMove()
+\p  
+\a schHiMove()
+\r t
+\a mouseAddPt(t)
+\i -1.25:-0.74375
+\r t
+\a mouseAddPt(t)
+\i -1.2375:-0.7375
+\r t
+\r t
+\a schHiDefaultAction()
+\i -1.25:-0.75
+\i -1.25:-0.75
+\r t
+\a schSingleSelectPt()
+\i -1.1875:-0.6875
+\r t
+\a schSingleSelectPt()
+\i -1.25:-0.75
+\r t
+\a hiZoomInAtMouse()
+\i -1.25:-0.8125
+\r t
+\a hiZoomInAtMouse()
+\i -1.25:-0.8125
+\r t
+\a hiZoomInAtMouse()
+\i -1.25:-0.8125
+\r t
+\a schSingleSelectPt()
+\i -1.25:-0.75
+\r t
+\a schHiDefaultAction()
+\i -1.25:-0.75
+\i -1.25:-0.75
+\p  
+\a hiFormCancel(schDescendForm)
+\r t
+\r t
+\a hiZoomOutAtMouse()
+\i -1.3125:-0.8125
+\r t
+\a hiZoomOutAtMouse()
+\i -1.25:-0.875
+\r t
+\a hiZoomOutAtMouse()
+\i -0.6875:-0.8125
+\r t
+\a schHiCreateInst()
+\p  
+\a hiiSetCurrentForm('schCreateInstForm)
+\r t
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("analogLib" "" "")
+\i ddsServSelect("analogLib" "gnd" "symbol_xform")
+\i ddsServSelect("analogLib" "" "")
+\i ddsServSelect("analogLib" "gnd" "symbol_xform")
+\i ddsServSelect("analogLib" "gnd" "symbol")
+\a mouseAddPt(t)
+\i -1.34375:-1.59375
+\r t
+\a mouseAddPt(t)
+\i 3.70625:-1.28125
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiMove()
+\p  
+\a schHiMove()
+\r t
+\a schHiMove()
+\r t
+\a schHiMove()
+\r t
+\a schHiMove()
+\r t
+\a geSingleSelectBox()
+\i -1.125:-2.125
+\p  
+\a addPoint(hiGetCommandPoint())
+\i -1.5625:-1.375
+\r t
+\r t
+\a geSingleSelectBox()
+\i -1.375:-1.75
+\p  
+\a addPoint(hiGetCommandPoint())
+\i -1.3125:-1.6875
+\r t
+\r nil
+\a mouseAddPt(t)
+\i -1.3625:-1.7125
+\r t
+\a geSingleSelectBox()
+\i -1.375:-1.8125
+\p  
+\a addPoint(hiGetCommandPoint())
+\i -1.25:-1.875
+\r t
+\r nil
+\a mouseAddPt(t)
+\i -1.33125:-1.84375
+\r t
+\a mouseAddPt(t)
+\i -1.30625:-1.65
+\r t
+\a mouseAddPt(t)
+\i -1.2875:-0.95
+\r t
+\a mouseAddPt(t)
+\i -1.3625:-0.84375
+\r t
+\a schMouseApplyOrFinish()
+\i -1.375:-0.8125
+\r t
+\a mouseAddPt(t)
+\i -1.44375:-0.75
+\r t
+\a schMouseApplyOrFinish()
+\i -1.4375:-0.8125
+\r t
+\a _oiSelectItem(dwindow('oiAssistant4) "12" 1)
+\r t
+\a schMouseApplyOrFinish()
+\i nil
+\r t
+\a _oiSetItem(dwindow('oiAssistant4) "12" 1 "VDD")
+\r t
+\a schHiObjectProperty()
+\r t
+\a hiiSetCurrentForm('schObjPropForm)
+\r t
+\a schObjPropForm->vdc->value="3.3"
+\r "3.3"
+\a hiFormDone(schObjPropForm)
+\r t
+\a mouseAddPt(t)
+\i 1.25:-2.0875
+\r t
+\a schHiMove()
+\r t
+\a schHiMove()
+\r t
+\a schHiMove()
+\r t
+\a mouseAddPt(t)
+\i 1.375:-2.0375
+\r t
+\a schHiDelete()
+\r t
+\a schHiDelete()
+\r t
+\a mouseAddPt(t)
+\i 1.35625:-1.99375
+\r t
+\a schHiDelete()
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schSingleSelectPt()
+\i 1.1875:-2.0625
+\r t
+\a schHiObjectProperty()
+\r t
+\a schObjPropForm->instanceName->value="Vindc"
+\r "Vindc"
+\a schObjPropForm->vdc->value="Vindc"
+\r "Vindc"
+\a _hiFormApplyCB(schObjPropForm)
+\r t
+\a hiFormDone(schObjPropForm)
+\o INFO (SCH-1183): No changes were made. No objects updated.
+\r t
+\a schDirectEdit(1)
+\i 1.1875:-2.125
+\# Direct Edit instance. schHiStretch action.
+\i 1.1875:-2.125
+\p  
+\a addPoint(hiGetCommandPoint())
+\i -1.75:0
+\r t
+\r nil
+\a schDirectEdit(1)
+\i -1.75:0.0625
+\# Direct Edit instance. schHiStretch action.
+\i -1.75:0.0625
+\p  
+\a addPoint(hiGetCommandPoint())
+\i -1.9375:-0.25
+\r t
+\r nil
+\a schSingleSelectPt()
+\i -0.8125:-1.4375
+\r nil
+\a schHiCreateInst()
+\p  
+\a hiiSetCurrentForm('schCreateInstForm)
+\r t
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("analogLib" "vdc" "symbol")
+\a mouseAddPt(t)
+\i 0.16875:-1.14375
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schSingleSelectPt()
+\i 0.1875:-1.375
+\r t
+\a schHiObjectProperty()
+\r t
+\a hiiSetCurrentForm('schObjPropForm)
+\r t
+\a schObjPropForm->instanceName->value="VDD"
+\r "VDD"
+\a schObjPropForm->vdc->value="3.3"
+\r "3.3"
+\a hiFormDone(schObjPropForm)
+\r t
+\a schHiMove()
+\p  
+\a schHiMove()
+\r t
+\a mouseAddPt(t)
+\i -1.93125:-0.275
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schSingleSelectPt()
+\i -1.9375:-0.1875
+\r t
+\a schSingleSelectPt()
+\i -1.3125:-0.75
+\r nil
+\a schDirectEdit(1)
+\i -1.875:-0.3125
+\# Direct Edit instance. schHiStretch action.
+\i -1.875:-0.3125
+\p  
+\a addPoint(hiGetCommandPoint())
+\i -1.3125:-1
+\r t
+\r nil
+\a schHiCreateWire(0.0)
+\p  
+\a mouseAddPt(t)
+\i -1.3625:-1.35
+\r t
+\a mouseAddPt(t)
+\i -1.375:-1.1375
+\r t
+\a mouseAddPt(t)
+\i -1.36875:-0.74375
+\r t
+\a mouseAddPt(t)
+\i -0.55625:0.24375
+\r t
+\a schHiMove()
+\r t
+\a schHiMove()
+\r t
+\a mouseAddPt(t)
+\i 3.725:-1.5375
+\r t
+\a mouseAddPt(t)
+\i 0.2375:-1.7625
+\r t
+\a schHiCreateInst()
+\r t
+\a hiiSetCurrentForm('schCreateInstForm)
+\r t
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("analogLib" "vdd" "symbol")
+\a mouseAddPt(t)
+\i 0.1625:-1.1125
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiCreateInst()
+\p  
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("analogLib" "" "")
+\i ddsServSelect("analogLib" "vdd" "symbol")
+\a mouseAddPt(t)
+\i 4.34375:-0.09375
+\r t
+\a mouseAddPt(t)
+\i 5.94375:-0.075
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiMove()
+\p  
+\a geSingleSelectBox()
+\i 3.375:-1.0625
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 7.1875:0.5
+\r t
+\r t
+\a schHiDelete()
+\r t
+\a mouseAddPt(t)
+\i 5.9625:0.0125
+\r t
+\a mouseAddPt(t)
+\i 5.9625:0.0125
+\r t
+\a mouseAddPt(t)
+\i 5.9375:0.1625
+\r t
+\a mouseAddPt(t)
+\i 4.3875:0.075
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiCreateInst()
+\p  
+\a schiCreateInstBrowseButtonCB(schCreateInstForm)
+\r t
+\i ddsServSelect("analogLib" "" "")
+\i ddsServSelect("analogLib" "cap" "symbol")
+\a mouseAddPt(t)
+\i 3.89375:0.1875
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a hiZoomInAtMouse()
+\i 3.9375:0
+\r t
+\a hiZoomInAtMouse()
+\i 3.9375:0
+\r t
+\a hiZoomInAtMouse()
+\i 3.9375:0
+\r t
+\a hiZoomInAtMouse()
+\i 3.9375:0
+\r t
+\a hiZoomOutAtMouse()
+\i 3.9375:0
+\r t
+\a schHiObjectProperty()
+\r t
+\a hiiSetCurrentForm('schObjPropForm)
+\r t
+\a schSingleSelectPt()
+\i 3.9375:0.0625
+\r t
+\a schObjPropForm->c->value="1f F"
+\r "1f F"
+\a schObjPropForm->instanceName->value="Capacit\351 de sortie"
+\w *WARNING* 1 unprintable character passed as a field string value was changed to a space
+\r "Capacit\351 de sortie"
+\a _hiFormApplyCB(schObjPropForm)
+\r t
+\a hiFormDone(schObjPropForm)
+\o INFO (SCH-1183): No changes were made. No objects updated.
+\r t
+\a hiZoomOutAtMouse()
+\i 4.0625:0
+\r t
+\a hiZoomOutAtMouse()
+\i 4.0625:0
+\r t
+\a hiZoomOutAtMouse()
+\i 3.875:-0.0625
+\r t
+\a hiZoomOutAtMouse()
+\i 3.875:-0.0625
+\r t
+\a schDirectEdit(1)
+\i 3.9375:-0.0625
+\# Direct Edit instance. schHiStretch action.
+\i 3.9375:-0.0625
+\p  
+\a addPoint(hiGetCommandPoint())
+\i 0.75:-0.5
+\r t
+\r nil
+\a hiZoomInAtMouse()
+\i 2.125:-0.5625
+\r t
+\a hiZoomInAtMouse()
+\i 2.125:-0.5625
+\r t
+\a hiZoomInAtMouse()
+\i 2.125:-0.5625
+\r t
+\a hiZoomOutAtMouse()
+\i 1.8125:-0.5625
+\r t
+\a hiZoomOutAtMouse()
+\i 1.5625:-0.5
+\r t
+\a hiZoomInAtMouse()
+\i 1.625:-0.625
+\r t
+\a hiZoomOutAtMouse()
+\i 1.5625:-1.5625
+\r t
+\a hiZoomInAtMouse()
+\i -0.75:-0.75
+\r t
+\a _deUpdateWindowMenu('schWindowMenu6 6)
+\r t
+\a hiResizeWindow(swindow(2) list(2989:159 3889:854))
+\r t
+\a hiZoomOutAtMouse()
+\i -0.25:-1.9375
+\r t
+\a hiZoomInAtMouse()
+\i -1.9375:-1.375
+\r t
+\a hiZoomInAtMouse()
+\i -1.9375:-1.375
+\r t
+\a hiZoomInAtMouse()
+\i -1.9375:-1.375
+\r t
+\a hiZoomOutAtMouse()
+\i -1.3125:-1.5
+\r t
+\a hiZoomOutAtMouse()
+\i -0.875:-1.5
+\r t
+\a hiZoomOutAtMouse()
+\i 0.875:-1.5625
+\r t
+\a hiZoomInAtMouse()
+\i 1.1875:-1.8125
+\r t
+\a hiZoomInAtMouse()
+\i 1.125:-1.8125
+\r t
+\a hiZoomOutAtMouse()
+\i 1.125:-1.6875
+\r t
+\a hiZoomInAtMouse()
+\i 1.1875:-1
+\r t
+\a hiZoomOutAtMouse()
+\i 0.25:-0.875
+\r t
+\a schHiCreateWire(0.0)
+\p  
+\a mouseAddPt(t)
+\i -0.5625:0.1125
+\r t
+\a mouseAddPt(t)
+\i 0.68125:-0.2375
+\r t
+\a mouseAddPt(t)
+\i 0.7:-0.64375
+\r t
+\a mouseAddPt(t)
+\i -1.36875:-1.26875
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schHiCheckAndSave()
+\o INFO (SCH-1170): Extracting "tb_amplificateur schematic"
+\o INFO (SCH-1426): Schematic check completed with no errors.
+\# Current Window: window(6) Window cellview: cadence_tme1:tb_amplificateur:schematic  Application: Schematics
+\o INFO (SCH-1181): "cadence_tme1 tb_amplificateur schematic" saved.
+\r t
+\a schHiCheckAndSave()
+\o INFO (SCH-1170): Extracting "tb_amplificateur schematic"
+\o INFO (SCH-1426): Schematic check completed with no errors.
+\# Current Window: window(6) Window cellview: cadence_tme1:tb_amplificateur:schematic  Application: Schematics
+\o INFO (SCH-1181): "cadence_tme1 tb_amplificateur schematic" saved.
+\r t
+\a _deUpdateMenu('schematicTools 6)
+\r t
+\a _axlInstallMainAndSubApps("explorer")
+\o Loading socket.cxt 
+\o Loading analog.cxt 
+\o Loading par.cxt 
+\o Loading asimenv.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\o Loading vdsil.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\p  
+\a hiiSetCurrentForm('axlIntroForm)
+\r t
+\a axlIntroForm->radioField->value="Create New View"
+\r "Create New View"
+\a hiFormDone(axlIntroForm)
+\r t
+\p  
+\a hiiSetCurrentForm('deNewForm)
+\r t
+\a hiFormCancel(deNewForm) 
+\r t
+\r nil
+\a _deUpdateMenu('schematicTools 6)
+\r t
+\a _axlInstallMainAndSubApps("explorer")
+\p  
+\a hiiSetCurrentForm('axlIntroForm)
+\r t
+\a axlIntroForm->radioField->value="Create New View"
+\r "Create New View"
+\a hiFormDone(axlIntroForm)
+\r t
+\p  
+\a hiiSetCurrentForm('deNewForm)
+\r t
+\a hiFormDone(deNewForm)
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p  
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\# Memory report: using         521 MB, process size 2,403 MB at UTC 2026.11.27 14:18:13.989
+\o ERROR (ADE-12512): Failed to connect to maeBroker at 'eccard:42927': failed to connect to all addresses
+\o ERROR (ADE-12511): Distributed Plot service is disabled. Failed to connect to maeBroker.
+\o Loading elec.cxt 
+\o Loading vqp.cxt 
+\# ADE Explorer session 'fnxSession0' started on Fri Nov 27 15:18:14 2026 
+\o Loading spectrei.cxt 
+\o WARNING (EXPLORER-11301): The values of following environment variables conflict with each other:
+\o 
+\o     spectre.envOpts controlMode 'batch'
+\o     maestro.simulation interactiveE t
+\o 
+\o Simulation will now be run in the interactive mode. To run the simulation in batch mode, set the 'maestro.simulation interactiveE' variable to nil.
+\# Current Window: window(7)
+\o INFO (EXPLORER-1584): History data for cellview 'cadence_tme1/tb_amplificateur/maestro' has been converted using the separate history management feature.
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\a _parRptSet(dwindow('parReport1) "report" "Estimated")
+\r t
+\a _parRptSet(dwindow('parReport1) "showColumn/Type" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "showColumn/Instance" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "showColumn/Value" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "showColumn/From" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "showColumn/To" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "viewBy/Type" "bool:f")
+\r t
+\a _parRptSet(dwindow('parReport1) "viewBy/From" "bool:f")
+\r t
+\a _parRptSet(dwindow('parReport1) "viewBy/To" "bool:f")
+\r t
+\a _parRptSet(dwindow('parReport1) "sortBy/Type" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "sortBy/Instance" "bool:f")
+\r t
+\a _parRptSet(dwindow('parReport1) "sortBy/Value" "bool:f")
+\r t
+\a _parRptSet(dwindow('parReport1) "sortBy/From" "bool:f")
+\r t
+\a _parRptSet(dwindow('parReport1) "sortBy/To" "bool:f")
+\r t
+\a _parRptSet(dwindow('parReport1) "HeaderSize/Type" "57")
+\r t
+\a _parRptSet(dwindow('parReport1) "HeaderSize/Instance" "82")
+\r t
+\a _parRptSet(dwindow('parReport1) "HeaderSize/Value" "62")
+\r t
+\a _parRptSet(dwindow('parReport1) "HeaderSize/From" "60")
+\r t
+\a _parRptSet(dwindow('parReport1) "HeaderSize/To" "50")
+\r t
+\a _parRptSet(dwindow('parReport1) "showToolbarButton/Export parasitic report..." "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "showToolbarButton/Select Report Type" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "showToolbarButton/Setup ~R reporting" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "showToolbarButton/Show/Hide parasitic summary on schematic" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "showToolbarButton/Open extracted view" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "showToolbarButton/Show Columns" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "showToolbarButton/Search" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "showToolbarButton/ReportTitle" "bool:t")
+\r t
+\a _parRptSet(dwindow('parReport1) "showToolbarButton/ReportSummary" "bool:t")
+\r t
+\o INFO (EXPLORER-8154):  Due to an internal processing, changes have been done in the setup database of this cellview. This is indicated by an asterisk (*) in the title bar of the ADE window. 
+\o WARNING (EXPLORER-11301): The values of following environment variables conflict with each other:
+\o 
+\o     spectre.envOpts controlMode 'batch'
+\o     maestro.simulation interactiveE t
+\o 
+\o Simulation will now be run in the interactive mode. To run the simulation in batch mode, set the 'maestro.simulation interactiveE' variable to nil.
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlTestFilterChanged(axlOutputsForm0->axlOutputsWidget0 "'(\"cadence_tme1_tb_amplificateur_1\")")
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\# Current Window: window(8)
+\# Current Window: window(7)
+\# Memory report: using         622 MB, process size 2,698 MB at UTC 2026.11.27 14:18:16.027
+\r t
+\o Loading pe.cxt 
+\o Loading ncl.cxt 
+\o Loading cfde.cxt 
+\r t
+\a hiRaiseWindow(7 t)
+\r t
+\# Thread usage report: 14 active threads, active load 1.40 at UTC 2026.11.27 14:18:24.320
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(1 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a sevChooseSimulator('sevSession2)
+\p  
+\a hiiSetCurrentForm('sevXLSimulatorForm2)
+\r t
+\a sevXLSimulatorForm2->simulator->value="spectre"
+\r "spectre"
+\a hiFormDone(sevXLSimulatorForm2)
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(1 )" 1)
+\r t
+\r t
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(1 )" 0)
+\# [15:19:24.368593] Periodic Lic check successful
+\# [15:19:24.892897] Feature usage summary:
+\# [15:19:24.892897] 111
+\# [15:19:24.892898] Virtuoso_ADE_Assembler
+\# [15:19:24.892898] Virtuoso_Schematic_Editor_XL
+\# [15:19:24.892899] Virtuoso_Adv_Node_Framework
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(1 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a sevEditModels('sevSession2)
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 0 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 0 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 1 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 1 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 2 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 2 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 3 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 3 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 4 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 4 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 5 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 5 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 6 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 6 0 "true")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "'( (0 7))")
+\r t
+\r t
+\a hiiSetCurrentForm('editModelsForm)
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 0 "false")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 1 "<Click here to add model file>")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 1 "<Click here to add model file>")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 1 "<Click here to add model file>")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 1 "<Click here to add model file>")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 1 "<Click here to add model file>")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "'( (0 7))")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 1 "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/cdsinfo.tag")
+\r t
+\a sevModelInsertPath(editModelsForm->modelLibraryNative "Global Model Files" 8 1 "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/data.dm")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 9 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 9 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "'( (0 9))")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 9 1 "<Click here to add model file>")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 9 1 "<Click here to add model file>")
+\r t
+\a hiFormCancel(editModelsForm)
+\r t
+\a _axlSortOutputsSetupColumn(axlOutputsForm0->axlOutputsWidget0 1)
+\r t
+\a hiRaiseWindow(6 t)
+\a _ciAssistantReplay_newAssistantByName(dwindow('ciProspector1) "Rapid Analog Prototype")
+\r t
+\# Current Window: window(6) Window cellview: cadence_tme1:tb_amplificateur:schematic  Application: explorer-schematic
+\r t
+\a hiRaiseWindow(7 t)
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(1 )" 1)
+\r t
+\# Current Window: window(7)
+\r t
+\a sevEditModels('sevSession2)
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 0 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 0 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 1 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 1 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 2 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 2 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 3 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 3 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 4 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 4 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 5 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 5 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 6 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 6 0 "true")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "'( (0 7))")
+\r t
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 1 "<Click here to add model file>")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "'( (0 7))")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 1 "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/data.dm")
+\r t
+\a _hiFormApplyCB(editModelsForm)
+\r t
+\a hiFormDone(editModelsForm)
+\r t
+\a sevEditModels('sevSession2)
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 0 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 0 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 1 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 1 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 2 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 2 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 3 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 3 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 4 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 4 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 5 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 5 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 6 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 6 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 0 "true")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "'( (0 8))")
+\r t
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 8 1 "<Click here to add model file>")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 8 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "'( (0 8))")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 8 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 8 1 "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/cdsinfo.tag")
+\r t
+\a _hiFormApplyCB(editModelsForm)
+\r t
+\a hiFormDone(editModelsForm)
+\r t
+\a sevNetlistAndRun('sevSession2)
+\o Loading paraplot.cxt 
+\o WARNING (EXPLORER-1617): Following tests do not have any outputs selected for plotting:
+\o cadence_tme1_tb_amplificateur_1
+\o 
+\# "QUESTION (EXPLORER-1610): In the following tests, variables were found which are not set.
+\# cadence_tme1_tb_amplificateur_1    { Vindc }
+\# 
+\# Do you still want to continue?
+\# "
+\# Displaying modal dbox "adexlMessageDialog", title "ADE Explorer Message 1610"
+\p  
+\a hiDBoxCancel(adexlMessageDialog)
+\r t
+\r nil
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerItemDoubleClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSetDataString(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0 "Vindc" 2)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSetDataString(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0 "Vindc" 2)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerItemDoubleClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSetDataString(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0 "Vindc" 2)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 1 )" 1)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 1 )" 0)
+\r t
+\a axlToolEditVariables("fnxSession0" "cadence_tme1_tb_amplificateur_1")
+\p  
+\a hiiSetCurrentForm('sevVariablesForm2)
+\r t
+\a hiFormCancel(sevVariablesForm2)
+\r t
+\r nil
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 1 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerItemDoubleClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSetDataString(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0 "Vindc" 2)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemDoubleClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerSetDataString(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1 "{Inclusion List}1 2 3 4{Inclusion List}" 2)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 0 )" 1)
+\r t
+\a sevNetlistAndRun('sevSession2)
+\o WARNING (EXPLORER-1617): Following tests do not have any outputs selected for plotting:
+\o cadence_tme1_tb_amplificateur_1
+\o 
+\o ERROR (EXPLORER-9059): Cannot run simulation because no analysis has been selected. Add an analysis using one of the following ways and rerun the simulation:
+\o   - Click ' Click to Add an Analysis' text in Setup Assistant
+\o   - Click the Choose Analysis button on Run toolbar
+\o   - Choose 'Analyses - Choose' menu option
+\o   - Right-click a test in Setup assistant and choose 'Add Analysis'. Also, select the corresponding checkbox to enable the analysis.
+\# Displaying modal dbox "adexlMessageDialog", title "ADE Explorer Message 9059"
+\p  
+\a hiDBoxOK(adexlMessageDialog)
+\r t
+\r nil
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(2 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(2 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(2 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(2 0 )" 0)
+\r t
+\p  
+\a _asii_spectre1_analysis_form->asiiAnalysisRadioField->value="dc"
+\r "dc"
+\a _asii_spectre1_analysis_form->dc_saveOppoint->value= t
+\r t
+\a _asii_spectre1_analysis_form->dc_hysteresis->value= t
+\r t
+\a hiFormApply(_asii_spectre1_analysis_form)
+\# Displaying modal dbox "asiAnalysisErrorMessageDialog", title "Choosing Analyses Form Error - spectre1"
+\p  
+\a hiDBoxOK(asiAnalysisErrorMessageDialog)
+\r t
+\r t
+\a _asii_spectre1_analysis_form->dc_hysteresis->value= nil
+\r nil
+\a hiFormApply(_asii_spectre1_analysis_form)
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading msgHandler.cxt 
+\o Loading UltraSim.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(2 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(2 0 )" 1)
+\r t
+\r t
+\a hiFormDone(_asii_spectre1_analysis_form)
+\r t
+\a sevNetlistAndRun('sevSession2)
+\o WARNING (EXPLORER-1617): Following tests do not have any outputs selected for plotting:
+\o cadence_tme1_tb_amplificateur_1
+\o 
+\o Loading adpServer.cxt 
+\# Unzipping All /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRun.0.zip::/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/.tmpADEDir_ouakkouche/simulation/ExplorerRun.0
+\o Loading hdlPkg.cxt 
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlSelectResultsTab(axlOutputsForm0->axlOutputsWidget0 0)
+\r t
+\a _axlTestFilterChanged(axlOutputsForm0->axlOutputsWidget0 "'(\"cadence_tme1_tb_amplificateur_1\")")
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\# Unzipping history /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRun.0.zip::historyData.state
+\r 0
+\# Thread usage report: 16 active threads, active load 1.40 at UTC 2026.11.27 14:27:14.319
+\a _axlSelectResultItem(axlOutputsForm0->axlOutputsWidget0 "'( (1 2))")
+\r t
+\a _axlSelectResultItem(axlOutputsForm0->axlOutputsWidget0 "'( (1 0))")
+\r t
+\a _axlSelectResultItem(axlOutputsForm0->axlOutputsWidget0 "'( (3 0))")
+\r t
+\a _axlSelectResultItem(axlOutputsForm0->axlOutputsWidget0 "'( (5 0))")
+\r t
+\a _axlSelectResultItem(axlOutputsForm0->axlOutputsWidget0 "'( (6 0))")
+\r t
+\a sevNetlistFile('sevSession2 'create)
+\o generate netlist...
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o Loading hnlInit.cxt 
+\o Loading seCore.cxt 
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\o Initializing the control file using cp:
+\o     cp /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/etc/si/control.spectre /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/.tmpADEDir_ouakkouche/cadence_tme1_tb_amplificateur_1/cadence_tme1_tb_amplificateur_schematic_spectre/netlist/control
+\o Copying Spectre source file 'spectre.inp'
+\o Copying Spectre command file 'spectre.sim'
+\o Begin Incremental Netlisting Nov 27 15:27:37 2026
+\o Loading json.cxt 
+\o End netlisting Nov 27 15:27:49 2026
+\o Loading monte.cxt 
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:    6
+\o 
+\o 	Elapsed time:         13.0s (0.46/s)
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\# Current Window: window(9)
+\r t
+\a hiResizeWindow(window(9) list(702:377 1602:1077))
+\r t
+\a hiResizeWindow(window(9) list(1920:0 4480:1387))
+\r t
+\a hiResizeWindow(window(9) list(3227:384 4127:1084))
+\r t
+\a hiResizeWindow(window(9) list(3733:212 4633:912))
+\r t
+\a hiSetCurrentWindow(window(7))
+\# Current Window: window(7)
+\r t
+\a hiResizeWindow(window(9) list(2546:194 3446:894))
+\r t
+\a hiResizeWindow(window(9) list(1920:0 4480:1387))
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemDoubleClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerSetDataString(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1 "{Inclusion List}1{Inclusion List}{Inclusion List}2{Inclusion List}{Inclusion List}3{Inclusion List}{Inclusion List}4{Inclusion List}" 2)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 0 )" 1)
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9)
+\r t
+\a hiResizeWindow(window(9) list(2546:194 3446:894))
+\r t
+\a hiResizeWindow(window(9) list(809:234 1709:934))
+\r t
+\a hiResizeWindow(window(9) list(843:238 1743:938))
+\r t
+\a hiResizeWindow(window(9) list(844:238 1744:938))
+\r t
+\a hiResizeWindow(window(9) list(863:346 1763:1046))
+\r t
+\a hiResizeWindow(window(9) list(838:307 1738:1007))
+\r t
+\a hiResizeWindow(window(9) list(2600:261 3500:961))
+\r t
+\a hiSetCurrentWindow(window(7))
+\# Current Window: window(7)
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9)
+\r t
+\a hiSetCurrentWindow(window(7))
+\# Current Window: window(7)
+\r t
+\a hiResizeWindow(swindow(3) list(639:415 1539:1105))
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a hiRaiseWindow(6 t)
+\# Current Window: window(6) Window cellview: cadence_tme1:tb_amplificateur:schematic  Application: explorer-schematic
+\r t
+\a hiRaiseWindow(7 t)
+\# Current Window: window(7)
+\r t

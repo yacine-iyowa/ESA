@@ -32,3 +32,5 @@ SOFTINCLUDE cdslibs/cds.lib.proj
 ### use cds_personal.lib to define user/personal specific design libraries
 SOFTINCLUDE ~/cds_personal.lib
 DEFINE avTech /users/soft/opus/Linux//ASSURA231//tools.lnx86/assura/etc/avtech/avTech
+DEFINE tme_cadence /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/tme_cadence
+DEFINE cadence_tme1 /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1

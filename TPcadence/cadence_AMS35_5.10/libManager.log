@@ -15,3 +15,456 @@
 \o Session hidden cells enabled.
 \o MPS service: map window
 \o Library Manager customization server connected.
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrResizeWindow(cdsLibManager list(754 362 602 491))
+\a nrResizeWindow(cdsLibManager list(0 187 1920 1059))
+\a cdsLibManager->libListBox->value = "ESDLIB"
+\a cdsLibManager->libLineEdit->value = "ESDLIB"
+\a cdsLibManager->libListBox->value = "GATES"
+\a cdsLibManager->libLineEdit->value = "GATES"
+\a cdsLibManager->libListBox->value = "GATES_HV"
+\a cdsLibManager->libLineEdit->value = "GATES_HV"
+\a cdsLibManager->libListBox->value = "TECH_H35B4"
+\a cdsLibManager->libLineEdit->value = "TECH_H35B4"
+\a cdsLibManager->libListBox->value = "ahdlLib"
+\a cdsLibManager->libLineEdit->value = "ahdlLib"
+\a cdsLibManager->libListBox->value = "basic"
+\a cdsLibManager->libLineEdit->value = "basic"
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->libListBox->value = "cds_amsfunctions"
+\a cdsLibManager->libLineEdit->value = "cds_amsfunctions"
+\a cdsLibManager->cellListBox->value = "cds_get_analog_value"
+\a cdsLibManager->cellLineEdit->value = "cds_get_analog_value"
+\a cdsLibManager->viewListBox->value = "package"
+\a cdsLibManager->viewLineEdit->value = "package"
+\a cdsLibManager->libListBox->value = "basic"
+\a cdsLibManager->libLineEdit->value = "basic"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->FileNewLibButton->value = t
+\a nrSetWindowVisibility(NewLibShell "show")
+\a nrSetCurrentWindow(NewLibShell)
+\a nrSetCurrentWindow(NewLibShell->subDialog)
+\a nrResizeWindow(NewLibShell list(697 397 507 559))
+\a nrResizeWindow(NewLibShell->subDialog list(9 9 441 275))
+\a nrResizeWindow(NewLibShell list(697 414 507 542))
+\a nrResizeWindow(NewLibShell->subDialog list(9 9 441 274))
+\a nrResizeWindow(NewLibShell list(697 415 507 541))
+\a NewLibShell->newLibNameText->value = "tme cadence"
+\a nrDialogAccept(NewLibShell)
+\a NewLibShell->newLibOKButton->value = t
+\o ERROR (CLM-285): "tme cadence" \nis an invalid name for the current namespace <CDBA>.
+\a nrSetWindowVisibility(errorDialog "show")
+\a nrSetCurrentWindow(errorDialog)
+\a nrResizeWindow(errorDialog list(784 656 352 122))
+\a errorDialog->errorOkButton->value = t
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrResizeWindow(errorDialog list(784 635 352 122))
+\a nrSetCurrentWindow(NewLibShell)
+\a nrSetCurrentWindow(NewLibShell->subDialog)
+\a NewLibShell->newLibNameText->value = "tme_cadence"
+\a nrDialogAccept(NewLibShell)
+\a NewLibShell->newLibOKButton->value = t
+\a nrSetWindowVisibility(workingDialogForm "show")
+\a nrSetCurrentWindow(workingDialogForm)
+\o changeWorkingDir("/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10") unnecessary.
+\o Created new library "tme_cadence" at /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/tme_cadence.
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "basic"
+\a cdsLibManager->libLineEdit->value = "basic"
+\a nrResizeWindow(workingDialogForm list(794 589 313 133))
+\a nrResizeWindow(NewLibShell list(697 394 507 541))
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "basic"
+\a cdsLibManager->libLineEdit->value = "basic"
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->libListBox->value = "cdsDefTechLib"
+\a cdsLibManager->libLineEdit->value = "cdsDefTechLib"
+\a cdsLibManager->libListBox->value = "cds_assertions"
+\a cdsLibManager->libLineEdit->value = "cds_assertions"
+\a cdsLibManager->cellListBox->value = "cds_assertion_stubs"
+\a cdsLibManager->cellLineEdit->value = "cds_assertion_stubs"
+\a cdsLibManager->viewListBox->value = "package"
+\a cdsLibManager->viewLineEdit->value = "package"
+\a cdsLibManager->libListBox->value = "cds_spicelib"
+\a cdsLibManager->libLineEdit->value = "cds_spicelib"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellListBox->value = "cds_spiceskeleton_lib"
+\a cdsLibManager->cellLineEdit->value = "cds_spiceskeleton_lib"
+\a cdsLibManager->viewListBox->value = "package"
+\a cdsLibManager->viewLineEdit->value = "package"
+\a cdsLibManager->libListBox->value = "functional"
+\a cdsLibManager->libLineEdit->value = "functional"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->libListBox->value = "ESDLIB"
+\a cdsLibManager->libLineEdit->value = "ESDLIB"
+\a cdsLibManager->libListBox->value = "GATES"
+\a cdsLibManager->libLineEdit->value = "GATES"
+\a cdsLibManager->libListBox->value = "GATES_HV"
+\a cdsLibManager->libLineEdit->value = "GATES_HV"
+\a cdsLibManager->libListBox->value = "PRIMLIB"
+\a cdsLibManager->libLineEdit->value = "PRIMLIB"
+\a cdsLibManager->libListBox->value = "TECH_H35B4"
+\a cdsLibManager->libLineEdit->value = "TECH_H35B4"
+\a cdsLibManager->libListBox->value = "ahdlLib"
+\a cdsLibManager->libLineEdit->value = "ahdlLib"
+\a cdsLibManager->FileNewLibButton->value = t
+\a NewLibShell->newLibNameText->value = ""
+\a NewLibShell->QLineEdit1->value = ""
+\a NewLibShell->QLineEdit1->value = "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10"
+\a nrSetWindowVisibility(NewLibShell->subDialog "show")
+\a nrSetCurrentWindow(NewLibShell)
+\a nrSetCurrentWindow(NewLibShell->subDialog)
+\a nrResizeWindow(NewLibShell list(697 427 507 541))
+\a NewLibShell->newLibNameText->value = "cadence_tme1"
+\a NewLibShell->newLibOKButton->value = t
+\a nrSetCurrentWindow(workingDialogForm)
+\o Created new library "cadence_tme1" at /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1.
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "ahdlLib"
+\a cdsLibManager->libLineEdit->value = "ahdlLib"
+\a nrResizeWindow(workingDialogForm list(794 610 320 133))
+\a nrResizeWindow(NewLibShell list(697 406 507 541))
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "ahdlLib"
+\a cdsLibManager->libLineEdit->value = "ahdlLib"
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a _lmSetFilter( 'library "CADE")
+\a _lmSetFilter( 'library "CADENCE")
+\a _lmSetFilter( 'library "ca")
+\a _lmSetFilter( 'library "cadence")
+\w Warning: Cannot write to directory /users/enseig/ouakkouche/TPcadence/cadence_AMS35_5.10/.cadence/ouakkouche/libManager.  Filter and search settings will not be saved or restored.
+\a _lmSetFilter( 'library "")
+\a cdsLibManager->libComboFilter->value = ""
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a lmgrLogShowPopup("mainListPopup0" 33 210 2 "cadence_tme1")
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = nil
+\a nrListItemAction(cdsLibManager->libListBox "cadence_tme1" 0)
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = nil
+\a nrListItemAction(cdsLibManager->libListBox "cadence_tme1" 0)
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a lmgrLogShowPopup("mainListPopup0" 51 211 2 "cadence_tme1")
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a nrListItemAction(cdsLibManager->libListBox "cadence_tme1" 0)
+\a lmgrLogShowPopup("mainListPopup1" 82 20 2 "")
+\a cdsLibManager->cellFilterAdvancedButton->value = t
+\a cdsLibManager->cellSearchOptionsButton->value = t
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = nil
+\a nrListItemAction(cdsLibManager->libListBox "cadence_tme1" 0)
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->FileNewCVButton->value = t
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libListBox->value = "cdsDefTechLib"
+\a cdsLibManager->libLineEdit->value = "cdsDefTechLib"
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\o MPS request: edit design
+\a nrListItemAction(cdsLibManager->cellListBox 0 0)
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->FileNewCVButton->value = t
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a lmgrLogShowPopup("mainListPopup1" 769 9 2 "amplificateur")
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\o MPS request: edit design
+\a nrListItemAction(cdsLibManager->cellListBox 0 0)
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\o MPS request: edit design
+\a nrListItemAction(cdsLibManager->cellListBox 0 0)
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\o MPS request: edit design
+\a nrListItemAction(cdsLibManager->cellListBox 0 0)
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\o MPS request: edit design
+\a nrListItemAction(cdsLibManager->cellListBox 0 0)
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a lmgrLogShowPopup("mainListPopup1" 273 3 2 "amplificateur")
+\a cdsLibManager->FileNewCVButton->value = t
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->FileNewCVButton->value = t
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrResizeWindow(cdsLibManager list(115 579 602 491))
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\o MPS request: edit design
+\a nrListItemAction(cdsLibManager->gdmXTView 0 1)
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrResizeWindow(cdsLibManager list(0 187 1920 1059))
+\a cdsLibManager->libListBox->value = "bmslib"
+\a cdsLibManager->libLineEdit->value = "bmslib"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->FileNewCVButton->value = t
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "cadence_tme1"
+\a cdsLibManager->libLineEdit->value = "cadence_tme1"
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellListBox->value = "amplificateur"
+\a cdsLibManager->cellLineEdit->value = "amplificateur"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a nrSetCurrentWindow(cdsLibManager)
