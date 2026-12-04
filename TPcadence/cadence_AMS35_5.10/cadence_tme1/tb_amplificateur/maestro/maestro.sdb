@@ -32,7 +32,7 @@
 				</tooloptions>
 				<vars>
 					<var>Vindc
-						<value>{Inclusion List}1 2 3 4{Inclusion List}</value>
+						<value>1.65</value>
 					</var>
 				</vars>
 			</test>

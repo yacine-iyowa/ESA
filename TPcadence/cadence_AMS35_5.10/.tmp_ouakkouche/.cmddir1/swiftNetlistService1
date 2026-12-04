@@ -1,17 +1,17 @@
 #!/bin/bash
 
-startup_timeout=30
-heartbeat_timeout=10
-terminate_timeout=10
-check_service_file=1
-service_file=`dirname /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/LoggingService${COLLECTION_JOB_ID}.log`
-service_file=$service_file/.DaVinciService_517972_1795789093
+startup_timeout=300
+heartbeat_timeout=300
+terminate_timeout=30
+check_service_file=0
+service_file=`dirname /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs1/Service${COLLECTION_JOB_ID}.log`
+service_file=$service_file/.DaVinciService_1192969_1796033132
 
 cd /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10
 
 
 
-source /users/soft/opus/Linux/IC-23.10.120/share/cdssetup/adexl/job_collection_setup.sh 0
+source /users/soft/opus/Linux/IC-23.10.120/share/cdssetup/adexl/job_collection_setup.sh 1
 
 
 
@@ -32,8 +32,10 @@ handle_sigchld() {
   if [ -n "$JOB_PID" -a ! -d "/proc/$JOB_PID" ]; then
     wait $JOB_PID
     EXIT_CODE=$?
-    printf "Logging Service '$JOB_PID' stopped with exit code '$EXIT_CODE'"
-
+    printf "Netlist Service '$JOB_PID' stopped with exit code '$EXIT_CODE'"
+    if [ $EXIT_CODE -eq 0 ]; then  
+      test -f /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs1/Service${COLLECTION_JOB_ID}.log.err && rm -f /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs1/Service${COLLECTION_JOB_ID}.log.err 
+    fi
     unset JOB_PID
     exit $EXIT_CODE
   fi
@@ -69,12 +71,12 @@ trap "handle_exit" EXIT
 heartbeat=`mktemp /dev/shm/swift-heartbeat.XXXXXXXXXX`
 last_heartbeat=`stat -c %y "$heartbeat"`
 
-/users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/bin/maeLoggingservice -beanhost "eccard" -beanport 11347 -beanbinlog "" -mpssession "virtuoso517972" -mpshost "eccard" -davinciService DaVinciService_517972_1795789093 -scopedPid 517972 -axlSession fnxSession0 -axlServiceIdFlag $COLLECTION_JOB_ID -uuid "${COLLECTION_JOB_UUID}" -heartbeat "$heartbeat" -log /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/LoggingService${COLLECTION_JOB_ID}.log   -dbBasePath "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/tb_amplificateur/maestro/results/maestro"   1>/dev/null  2>/dev/null  &
+virtuoso -beanhost "pjiper" -beanport 11470 -beanbinlog "" -beanLogFile "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs1/amps_Service${COLLECTION_JOB_ID}.log"  -mpssession "virtuoso1192969" -mpshost "pjiper" -davinciService DaVinciService_1192969_1796033132 -scopedPid 1192969 -axlSession fnxSession0 -axlServiceIdFlag $COLLECTION_JOB_ID -uuid "${COLLECTION_JOB_UUID}" -heartbeat "$heartbeat" -log /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs1/Service${COLLECTION_JOB_ID}.log   -noautostart -nograph -lscs 000175E1894CBE06FF0966E38F1FFC06BC4D6CE795098965D7226AE1FF75FC06D93F5CD18F1FFC06867F66E38F1FFC06BC4D66E38F1FFC06BC4D0DEEC571B668D74000001E6C -interactive -offlineExprEval -upfrontMode -fenixMode explorer -heartbeatTimeout "" -lingerTimeout 300 -pointlifetime -1   <<< '_axlRunServices()'  1>/dev/null  2>/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs1/Service${COLLECTION_JOB_ID}.log.err  &
 
 JOB_PID=$!
 HOST_NAME=$(hostname)
 
-printf "Logging Service '$JOB_PID' is starting up on host '$HOST_NAME'"
+printf "Netlist Service '$JOB_PID' is starting up on host '$HOST_NAME'"
 status="starting"
 
 # Use a separate startup timeout because it can take a significant amount of time to
@@ -101,7 +103,7 @@ while [ -d "/proc/$JOB_PID" ]; do
   ## does not require vars to be in quotes to handle empty values and spaces.
   if [[ ! `stat -c %y $heartbeat` > $last_heartbeat && ($check_service_file == 0 || ($check_service_file != 0 && ! -e $service_file)) ]]; then
     if [[ $status == "starting" ]]; then
-      cdsmps -c 'mpsSend(mpsMakePattern("ADE-service-status-DaVinciService_517972_1795789093-fnxSession0" "{\"jobId\":0,\"status\":\"starttimeout\"}"))'
+      cdsmps -c 'mpsSend(mpsMakePattern("ADE-service-status-DaVinciService_1192969_1796033132-fnxSession0" "{\"jobId\":1,\"status\":\"starttimeout\"}"))'
     fi
     # No new heartbeat since last check implies an unresponsive process
     # Non-empty file means that the heartbeat check is temporarily disabled

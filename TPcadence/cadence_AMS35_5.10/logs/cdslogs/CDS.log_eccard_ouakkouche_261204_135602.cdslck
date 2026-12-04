@@ -6,11 +6,11 @@
 LockStakeVersion               1.1
 LoginName                      ouakkouche
 HostName                       eccard
-ProcessIdentifier              536725
-ProcessCreationTime_UTC        1795789770
-ProcessCreationTime_Readable   Fri Nov 27 15:29:30 2026 CET
+ProcessIdentifier              154862
+ProcessCreationTime_UTC        1796388972
+ProcessCreationTime_Readable   Fri Dec  4 13:56:12 2026 CET
 AppIdentifier                  /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/bin/64bit/virtuoso
 OSType                         lnx86
 ReasonForPlacingEditLock       Set lock by hiiLockFile
-FilePathUsedToEditLock         /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service7.log
-TimeEditLocked                 Fri Nov 27 15:29:30 2026 CET
+FilePathUsedToEditLock         /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs/cdslogs/CDS.log_eccard_ouakkouche_261204_135602
+TimeEditLocked                 Fri Dec  4 13:56:12 2026 CET

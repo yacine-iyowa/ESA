@@ -1,0 +1,321 @@
+\# Program start time:     UTC 2026.11.30 13:57:50.108
+\# Local time: GMT+01:00 (UTC+01:00) 2026.11.30 14:57:50.108
+\o Program:		@(#)$CDS: Virtuoso Studio version IC23.1-64b 01/14/2025 22:42 (cpgbld16) $
+\o Hierarchy:		/users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC23.1-64b.ISR12.37  (64-bit addresses)
+\# Command line:	/users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/bin/64bit/virtuoso -log /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs/cdslogs/CDS.log_eccard_ouakkouche_261130_145749
+\# Host name (type):	eccard (x86_64)
+\# Operating system:	Linux 5.14.0-687.66.2.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Fri Nov 6 16:20:31 EST 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:0 (4480x1440)
+\# Available geometry:			TL(1920:0) BR(4479:1439)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12401009)
+\# X resource pool:	base 0xa00000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        741 MB
+\# Available memory:	    151,280 MB
+\# System memory:	    160,397 MB
+\# Maximum memory size:	    159,834 MB
+\# Max mem available:	    151,458 MB
+\# Initial memory used:	        178 MB
+\#        process size:	      1,536 MB
+\# Thread usage limits (effective/default):	maxthreads 510231/510231 maxload 20.00/20.00
+\# Qt version:		5.15.9
+\# Window Manager:	GNOME Shell
+\# User Name:		ouakkouche
+\o Working Directory:	eccard:/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10
+\# Process Id:		62251
+\o 
+\o COPYRIGHT (C) 1992-2025  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2025  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading im.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading pvsui.cxt
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading layers.cxt 
+\o Loading drv.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\o Loading sipLayout.cxt 
+\o Loading viva.cxt 
+\o Loading diagCenter.cxt 
+\o INFO (ELI-00333) License program mode is Virtuoso.
+\# [14:57:50.207794] Configured Lic search path (23.02-s006): 5280@siemens.cnfm.fr:30000@cadence.cnfm.fr
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 10.15s.
+\w WARNING License '111' took more than 5.00 seconds (actual time was 10.15 seconds) to check out.
+\# Memory report: using         308 MB, process size 1,736 MB at UTC 2026.11.30 13:58:23.562
+\o Loading... pdk .cdsinit from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.cdsinit
+\o ......................................................................................
+\o            
+\o          #    #     #  #####      #####   #####  ######     #    #     # 
+\o         # #   ##   ## #     #    #     # #     # #     #   # #   ##   ## 
+\o        #   #  # # # # #          #     # #       #     #  #   #  # # # # 
+\o       #     # #  #  #  #####     #     #  #####  ######  #     # #  #  # 
+\o       ####### #     #       #    #     #       # #   #   ####### #     # 
+\o       #     # #     # #     #    #     # #     # #    #  #     # #     # 
+\o       #     # #     #  #####      #####   #####  #     # #     # #     # 
+\o            
+\o ......................................................................................
+\o COPYRIGHT (c) 2025 EDA @ ams AG.  ALL RIGHTS RESERVED
+\o This pdk and attached documentation are confidential information and may 
+\o only be used as authorized by the pdk license agreement.
+\o ......................................................................................
+\o Loading generic ams-OSRAM PDK  skill context.
+\o Loading the environment file.
+\o Defining Technology Settings
+\o Defining Simulator Settings
+\o Checking what's new
+\# Current Window: window(2)
+\o Setting Special variables for Open Access
+\o Setting SOAC processes
+\o Setting the process option list
+\o Setting the default HIT-Kit options
+\o Loading simulator default settings.
+\o Loading Voltus Setup Files - "/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/voltusfi.cdsinit"
+\o Loading Voltus Setup Files - "/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/voltusfi/adexl2pgv.il"
+\o Using GDSII mapping file - "/users/soft/techno/dev/vienne/035.HK5.10.1/cds/HK_H35/TECH_H35B4/strmInOut.layertable"
+\o END OF DEFAULTS
+\o Loading process specific call-back routines.
+\o Loading all available p-cell functions.
+\o No mx check
+\o ROD pcell code loaded
+\o Loading default bindkeys.
+\o Setting the prompt.
+\o Loading simulator default settings.
+\o Loading Voltus Setup Files - "/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/voltusfi.cdsinit"
+\o Selected Process Option: H35B4D3
+\o INFO: AMS_IP_POOL=/user/ip_release
+\o END OF SITE CUSTOMIZATION.
+\o Looking for the project's .cdsinit .
+\o Loading... .cdsinit from: ./.cdsinit
+\o Loading... Calibre from: /users/soft/mentor/Calibre2025.3_34/aok_cal_2025.3_34.23/
+\o //
+\o //  Calibre Skill Interface * (v2025.3_34.23) *
+\o //
+\o //                         Copyright Siemens 1996-2020     
+\o //                             All Rights Reserved.
+\o //         THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+\o //            WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION
+\o //              OR ITS LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+\o //
+\o //
+\p pdk: 035.HK5.10.1  Tech: h35b4d3  User: ouakkouche 
+\o Loading le.cxt 
+\o Loading tilp.cxt 
+\o Loading validator.cxt 
+\o Loading vrf.cxt 
+\o Loading multiTechPlugin.cxt 
+\o Loading exportDie.cxt 
+\o INFO: TECH_H35B4 mapped to /users/soft/techno/dev/vienne/035.HK5.10.1/cds/HK_H35/TECH_H35B4_VS 
+\# Loading perfDiag...
+\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
+\o The Health Monitor tool is installed. You can access it from CIW - Tools - Diagnostic Center or use the shell command 'cdsPerfDiag -p 62251' to open it when Virtuoso freezes.
+\# INFO (PerfDiag): The private spectreVerilog.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# INFO (PerfDiag): The private spectre.opts environment variable 'compatible' is set to value '"spice2"' different than default value '""'.
+\# INFO (PerfDiag): The private spectre.envOpts environment variable 'useAltergroup' is set to value 'nil' different than default value 't'.
+\# INFO (PerfDiag): The private spectre.envOpts environment variable 'controlMode' is set to value '"batch"' different than default value '"interactive"'.
+\# INFO (PerfDiag): The private spectre.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# INFO (PerfDiag): The private hspiceD.envOpts environment variable 'modelFiles' is set to value '" "' different than default value '""'.
+\# INFO (PerfDiag): The private ams.opts environment variable 'compatible' is set to value '"spice2"' different than default value '""'.
+\# INFO (PerfDiag): The private ams.netlisterOpts environment variable 'useRunDirNetlistsOnly' is set to value 'nil' different than default value 't'.
+\# INFO (PerfDiag): The private ams.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# INFO (PerfDiag): The private adle environment variable 'initIOPinLayer' is set to value '"MET1 pin"' different than default value '""'.
+\# INFO (PerfDiag): The private adle environment variable 'mfactorSplit' is set to value 'nil' different than default value 't'.
+\# INFO (PerfDiag): The private UltraSimVerilog.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# INFO (PerfDiag): The private UltraSim.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# (PerfDiag): Use backtrace from GLIBC.
+\# Available memory:        151,027 MB at UTC 2026.11.30 13:58:30.233
+\# Memory report: Maximum memory size now 151,405 MB at UTC 2026.11.30 13:58:30.233
+\# Thread usage report: 12 active threads, active load 1.40 at UTC 2026.11.30 13:58:30.234
+\o Loading oasis.cxt 
+\i ddsServOpen("cadence_tme1" "tb_amplificateur" "" "edit" nil)
+\# [14:58:42.144394] Periodic Lic check successful
+\# [14:58:42.668699] Feature usage summary:
+\# [14:58:42.668699] 111
+\# [14:58:42.668699] Virtuoso_Adv_Node_Framework
+\p  
+\a hiiSetCurrentForm('deOpenForm)
+\r t
+\a hiFormCancel(deOpenForm)
+\r t
+\i ddsServOpen("cadence_tme1" "tb_amplificateur" "schematic" "edit" nil)
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p  
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\# Current Window: window(3)
+\o Loading schematic.cxt 
+\o Loading vb.cxt 
+\o Loading nt.cxt 
+\o Loading oi.cxt 
+\o Loading see.cxt 
+\o Loading treeAssistant.cxt 
+\o Loading asst.cxt 
+\o Loading hsm.cxt 
+\o Loading hia.cxt 
+\o Loading simui.cxt 
+\o Loading dpt.cxt 
+\o Loading mpt.cxt 
+\o Loading layerProc.cxt 
+\# Memory report: using         410 MB, process size 1,843 MB at UTC 2026.11.30 13:59:19.046
+\a when(dwindow('oiAssistant1) hiMapWindow(dwindow('oiAssistant1)))
+\r t
+\a when(dwindow('treeAssistant1) hiMapWindow(dwindow('treeAssistant1)))
+\r t
+\w Qt Warning: QXcbConnection: XCB error: 3 (BadWindow), sequence: 13289, resource id: 10486156, major code: 20 (GetProperty), minor code: 0
+\w Qt Warning: QXcbConnection: XCB error: 3 (BadWindow), sequence: 13291, resource id: 10486783, major code: 20 (GetProperty), minor code: 0
+\w Qt Warning: QXcbConnection: XCB error: 3 (BadWindow), sequence: 13293, resource id: 10485779, major code: 20 (GetProperty), minor code: 0
+\w Qt Warning: The X11 connection broke (error 1). Did the X11 server die?
+\e IO Error 11 (Resource temporarily unavailable) on Display ":0" at UTC 2026.11.30 13:59:55.098
+\e Aborting due to fatal X IO error.
+\w *WARNING* Process was terminated with SIGABRT signal
+\o Local time (crash) Monday 30 November 2026, 02:59:55 PM
+\# Memory report: Maximum memory size now 155,030 MB at UTC 2026.11.30 14:00:02.931
+\# Memory report: using         613 MB, process size 2,046 MB at UTC 2026.11.30 14:00:02.931
+\o Connection to the X server severed on Monday 30 November 2026 at 02:59:55 PM (CET)
+\o <<< C Stack Trace (begin) >>>
+\o libvirtuos_sh.so:voSigExitX11Handler+79()
+\o virtuoso:gliXIOErrorHandler+485()
+\o virtuoso:_hiEmulateXIOError+27()
+\o virtuoso:_ZL14hiqtMsgHandler9QtMsgTypeRK18QMessageLogContextRK7QString+1359()
+\o libcdsQt5Core.so.5:libshdb_verilog.so/PLT+1334772()
+\o libcdsQt5Core.so.5:libshdb_verilog.so/PLT+1335009()
+\o libcdsQt5Core.so.5:_ZNK14QMessageLogger7warningEPKcz+161()
+\o libcdsQt5XcbQpa.so.5:+22057494()
+\o libcdsQt5XcbQpa.so.5:+22259087()
+\o virtuoso:hiiFillCIWInPortCB+1571()
+\o libil_sh.so:iliBGetc+84()
+\o libil_sh.so:ilGetCharPort+106()
+\o libil_sh.so:_Z12ilFillBufferPcPmiPv+196()
+\o libil_sh.so:_Z7ilyylexP9ILYYSTYPEP9ILYYLTYPEPv+18224()
+\o libil_sh.so:_Z9ilyyparsePvP18iltLocalParserData+2580()
+\o libil_sh.so:ilParserReent+48()
+\o libil_sh.so:ilReadport+556()
+\o libil_sh.so:iliTopLevel+329()
+\o virtuoso:hiMainLoop+895()
+\o virtuoso:_ZN3rde15startHiMainLoopEv+7550()
+\o virtuoso:Tcl_MainEx+1332()
+\o virtuoso:_ZN17TclCommandAdaptor8mainLoopEiPPcPKcRKSt6vectorI9ctuStringSaIS5_EEPFvvE+1665()
+\o virtuoso:_Z11finaleEntryiPPcPKcbP16finaleAppHarness+5449()
+\o virtuoso:_Z12rdeStartMainiPPc+43()
+\o virtuoso:main+983()
+\o libc.so.6:__libc_start_call_main+128()
+\o libc.so.6:__libc_start_main+128()
+\o virtuoso:_start+41()
+\o <<< C Stack Trace (end) >>>
+\o <<< Stack Trace >>>
+\o 	_insideilparser = t
+\o <<< SKILL Stack Trace (end) >>>
+\o 
+\o Running command: /usr/bin/top -b -n 1 -c
+\o top - 14:59:57 up  4:22,  0 users,  load average: 0.37, 0.44, 0.31
+\o 
+\o Running command: /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/bin/cdsPstack 62251
+\o Thread 5 (Thread 0x7fc8553e2640 (LWP 62283) "QDBusConnection"):
+\o #0  0x00007fc8683035be in ppoll () from /lib64/libc.so.6
+\o #1  0x00007fc8716b98a9 in qt_safe_poll(pollfd*, unsigned long, timespec const*) () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/Qt/v5/64bit/lib/libcdsQt5Core.so.5
+\o #2  0x00007fc8716bad33 in QEventDispatcherUNIX::processEvents(QFlags<QEventLoop::ProcessEventsFlag>) () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/Qt/v5/64bit/lib/libcdsQt5Core.so.5
+\o #3  0x00007fc871665f5b in QEventLoop::exec(QFlags<QEventLoop::ProcessEventsFlag>) () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/Qt/v5/64bit/lib/libcdsQt5Core.so.5
+\o #4  0x00007fc87147af1e in QThread::exec() () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/Qt/v5/64bit/lib/libcdsQt5Core.so.5
+\o #5  0x00007fc855cbf2c7 in ?? () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/Qt/v5/64bit/lib/libcdsQt5DBus.so.5
+\o #6  0x00007fc87147bf6f in ?? () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/Qt/v5/64bit/lib/libcdsQt5Core.so.5
+\o #7  0x00007fc86828b529 in start_thread () from /lib64/libc.so.6
+\o #8  0x00007fc868310710 in clone3 () from /lib64/libc.so.6
+\o Thread 4 (Thread 0x7fc84d95a640 (LWP 63049) "virtuoso(HM)"):
+\o #0  0x00007fc8682d5ae5 in clock_nanosleep@GLIBC_2.2.5 () from /lib64/libc.so.6
+\o #1  0x00007fc8682da597 in nanosleep () from /lib64/libc.so.6
+\o #2  0x00007fc8683065d9 in usleep () from /lib64/libc.so.6
+\o #3  0x00007fc854878d3a in perfUtil::stackUtilClass::threadExtFun(void*) () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/samples/perfUtil/data/DebugData
+\o #4  0x00007fc86828b529 in start_thread () from /lib64/libc.so.6
+\o #5  0x00007fc868310710 in clone3 () from /lib64/libc.so.6
+\o Thread 3 (Thread 0x7fc84d159640 (LWP 63052) "virtuoso"):
+\o #0  0x00007fc868305cdd in select () from /lib64/libc.so.6
+\o #1  0x000000000ca351c7 in NotifierThreadProc ()
+\o #2  0x00007fc86828b529 in start_thread () from /lib64/libc.so.6
+\o #3  0x00007fc868310710 in clone3 () from /lib64/libc.so.6
+\o Thread 2 (Thread 0x7fc843fff640 (LWP 63090) "virtuoso(ELI)"):
+\o #0  0x00007fc8682d5ae5 in clock_nanosleep@GLIBC_2.2.5 () from /lib64/libc.so.6
+\o #1  0x00007fc8682da597 in nanosleep () from /lib64/libc.so.6
+\o #2  0x000000001ab762d6 in eli::eliRecheckControl::recheckWorker() ()
+\o #3  0x00007fc868602e43 in ?? () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/TPtools/libstdc++6/lib/64bit/libstdc++.so.6
+\o #4  0x00007fc86828b529 in start_thread () from /lib64/libc.so.6
+\o #5  0x00007fc868310710 in clone3 () from /lib64/libc.so.6
+\o Thread 1 (Thread 0x7fc857457540 (LWP 62251) "virtuoso"):
+\o #0  0x00007fc8682ff4ac in read () from /lib64/libc.so.6
+\o #1  0x00007fc868284424 in __GI__IO_file_underflow () from /lib64/libc.so.6
+\o #2  0x00007fc868285496 in _IO_default_uflow () from /lib64/libc.so.6
+\o #3  0x00007fc86827881c in _IO_getline_info () from /lib64/libc.so.6
+\o #4  0x00007fc868277830 in fgets () from /lib64/libc.so.6
+\o #5  0x00007fc872c1025e in votSigExitInfoStream::printChildOutput(std::basic_ostream<char, std::char_traits<char> >&) () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/lib/64bit/libvirtuos_sh.so
+\o #6  0x00007fc872c10a19 in votSigExitInfoStream::print(std::basic_ostream<char, std::char_traits<char> >&) () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/lib/64bit/libvirtuos_sh.so
+\o #7  0x000000001dcef17a in _hiPrintSigExitInfo ()
+\o #8  0x000000001dcf32ed in hiPrintToSysLogFile ()
+\o #9  0x000000001dcfd864 in gliXIOErrorHandler ()
+\o #10 0x000000001dcfdc6b in _hiEmulateXIOError ()
+\o #11 0x000000001dcdc70f in hiqtMsgHandler(QtMsgType, QMessageLogContext const&, QString const&) ()
+\o #12 0x00007fc871474248 in ?? () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/Qt/v5/64bit/lib/libcdsQt5Core.so.5
+\o #13 0x00007fc871474335 in ?? () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/Qt/v5/64bit/lib/libcdsQt5Core.so.5
+\o #14 0x00007fc87143fbbf in QMessageLogger::warning(char const*, ...) const () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/Qt/v5/64bit/lib/libcdsQt5Core.so.5
+\o #15 0x00007fc855d9e133 in ?? () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/Qt/v5/64bit/lib/libcdsQt5XcbQpa.so.5
+\o #16 0x00007fc855dcf4ac in ?? () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/Qt/v5/64bit/lib/libcdsQt5XcbQpa.so.5
+\o #17 0x000000001dcfab83 in hiiFillCIWInPortCB ()
+\o #18 0x00007fc870f02a44 in iliBGetc () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/lib/64bit/libil_sh.so
+\o #19 0x00007fc870f0448a in ilGetCharPort () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/lib/64bit/libil_sh.so
+\o #20 0x00007fc870e7f454 in ilFillBuffer(char*, unsigned long*, int, void*) () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/lib/64bit/libil_sh.so
+\o #21 0x00007fc870e840d0 in ilyylex(ILYYSTYPE*, ILYYLTYPE*, void*) () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/lib/64bit/libil_sh.so
+\o #22 0x00007fc870e77234 in ilyyparse(void*, iltLocalParserData*) () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/lib/64bit/libil_sh.so
+\o #23 0x00007fc870ec7390 in ilParserReent () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/lib/64bit/libil_sh.so
+\o #24 0x00007fc870ed27fc in ilReadport () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/lib/64bit/libil_sh.so
+\o #25 0x00007fc870ee5589 in iliTopLevel () from /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/lib/64bit/libil_sh.so
+\o #26 0x000000001dcde13f in hiMainLoop ()
+\o #27 0x000000000c7fc0ee in rde::startHiMainLoop() ()
+\o #28 0x000000000c9f1194 in Tcl_MainEx ()
+\o #29 0x0000000017d12f81 in TclCommandAdaptor::mainLoop(int, char**, char const*, std::vector<ctuString, std::allocator<ctuString> > const&, void (*)()) ()
+\o #30 0x00000000142d2b69 in finaleEntry(int, char**, char const*, bool, finaleAppHarness*) ()
+\o #31 0x000000000c6bc8db in rdeStartMain(int, char**) ()
+\o #32 0x00000000073067a7 in main ()
+\o 
+\o Memory usage on exit: 613 MB, process size: 2046 MB
+\# 0 lines crushed from the buffer
+\# 0 lines crushed from the buffer
+\o INFO (DB-120006): 'virtuoso' exited unexpectedly. Panic files have been created for the cellviews that 
+\o were opened in edit mode. For the list of these panic files, see the panic log:
+\o /users/enseig/ouakkouche/panic.log.eccard.62251
+\o To restore a cellview using its panic file:
+\o 1. Open the cellview with the recovered data using 'dbOpenPanicCellView'.
+\o    Example: 'cellview = dbOpenPanicCellView("lib" "cell" "view")'.
+\o    The cellview opens in read-only mode.
+\o 2. Reopen the cellview in append mode using 'dbReopen(cellview "a")'.
+\o 3. Restore the recovered data to the cellview using 'dbSave(cellview)'.
+\o    To save the recovered data to a different cellview, use
+\o    'dbSave(cellview "otherlib" "cell" "view")' with the desired
+\o    library, cell, and view information.
+\o 4. Remove the cellview from virtual memory using 'dbPurge(cellview)'.
+\o    You can now open the restored cellview.

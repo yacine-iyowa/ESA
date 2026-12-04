@@ -1,0 +1,32 @@
+#!/bin/sh
+
+cd "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10"
+
+JOB_ID=11
+if [ "$CDS_NON_ARRAY_JOB" ] && [ "$1" ]; then
+    JOB_ID=${1}
+fi
+source /users/soft/opus/Linux/IC-23.10.120/share/cdssetup/adexl/job_collection_setup.sh ${JOB_ID}
+
+export CDS_USE_XVFB=1
+export CDS_XVFB_MONITOR=0
+export CDS_PROMPT_CKOUT=none
+export CDS_PROMPT_CKIN=none
+export CDS_SIM_MONITOR_LOG_FILE="/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Job${COLLECTION_JOB_ID}.log"
+
+export AXL_JOB_DETAIL_COLS=""
+
+export AXL_JOB_DETAIL_COLS=""
+
+/users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/bin/spectreMonitor  --davinciService DaVinciService_161276_1796390623 --axlsession fnxSession1 -lscs 000175E1894CBE06FF0966E38F1FFC06BC4D6CE795098965D72277E6EA7CFC06CE295CD38F1FFC06867D66E38F1FFC06BC4D66E38F1FFC06BC4D0DF161E412FDD75F00001E78 -beanhost "eccard" -beanport 11571 -beanLogFile "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/amps_Job${COLLECTION_JOB_ID}.log"  -beanbinlog "" --domain 0 --interactive yes --netlistOpt no --useMultiPointEvaluation yes --exprEvalShowJobStderr yes --evalSimParallel no --maxSims 0 --historyName "ExplorerRun.0" --historyUUID ""  --exprEvaluator "vds" --mcMapping mc1.mapping --checkLogStatusInterval 0  --checkSimulatorLogTimeout 1200  --exprEvalMaxTries 3  --maxNFSSyncWait 60  --fromADE true --virtuosoBinary "virtuoso" --guiDisplay eccard:0 --globalStatus 60  --evaluateMultiMC yes --evalOnSimFail SkipFailedAnalyses --numRetriesOnError 1 --fenixMode explorer --lingertimeout 300 -ahdlLockTimeout 60 --sdbLib cadence_tme1 --sdbCell tb_amplificateur --sdbView maestro --heartBeatFileDir /dev/shm --id ${COLLECTION_JOB_ID} --uuid "${COLLECTION_JOB_UUID}" --log "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Job${COLLECTION_JOB_ID}.log" &
+
+JOB_PID=$!
+HOST_NAME=$(hostname)
+printf "Simulation Monitor process '$JOB_PID' is starting up on host '$HOST_NAME'"
+wait $JOB_PID
+status=$?
+if [ $status != 0 ]; then
+  /users/soft/opus/Linux/IC-23.10.120/tools.lnx86/bin/checkSysConf IC23.1 > /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Job${COLLECTION_JOB_ID}.log.checkSysConf
+fi
+exit $status
+

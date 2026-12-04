@@ -1,3 +1,13 @@
 Starting Single Run, Sweeps and Corners...
 
-Current time: Fri Nov 27 15:27:10 2026 
+Current time: Fri Dec  4 17:48:54 2026 
+Best design point: 1
+Design specs: 
+	cadence_tme1_tb_amplificateur_1	corner	Nominal - 
+Design parameters: 
+
+ExplorerRun.0
+Number of points completed: 1
+Number of simulation errors: 0
+ExplorerRun.0 completed. 
+Current time: Fri Dec  4 17:49:33 2026 

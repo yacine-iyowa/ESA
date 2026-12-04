@@ -1,14 +1,14 @@
-\# Program start time:     UTC 2026.11.27 14:18:16.799
-\# Local time: GMT+01:00 (UTC+01:00) 2026.11.27 15:18:16.799
+\# Program start time:     UTC 2026.12.04 13:23:46.191
+\# Local time: GMT+01:00 (UTC+01:00) 2026.12.04 14:23:46.191
 \o Program:		@(#)$CDS: Virtuoso Studio version IC23.1-64b 01/14/2025 22:42 (cpgbld16) $
 \o Hierarchy:		/users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/
 \o Sub version:		sub-version  IC23.1-64b.ISR12.37  (64-bit addresses)
-\# Command line:	/users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/bin/64bit/virtuoso -beanhost eccard -beanport 11347 -beanbinlog  -beanLogFile /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/amps_Service1.log -mpssession virtuoso517972 -mpshost eccard -davinciService DaVinciService_517972_1795789093 -scopedPid 517972 -axlSession fnxSession0 -axlServiceIdFlag 1 -uuid 5d8b29ca-a588-4631-9908-6cf5781d10cb -heartbeat /dev/shm/swift-heartbeat.cd7tSlpB9F -log /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service1.log -noautostart -nographE -lscs 000175E1894CBE06FF0966E38F1FFC06BC4D6CE795098965D72277E6EA7CFC06CE295CD38F1FFC06867D66E38F1FFC06BC4D66E38F1FFC06BC4D0DEA1E386D21D74400001E65 -interactive -offlineExprEval -upfrontMode -fenixMode explorer -heartbeatTimeout  -lingerTimeout 300 -pointlifetime -1
+\# Command line:	/users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/bin/64bit/virtuoso -beanhost eccard -beanport 11571 -beanbinlog  -beanLogFile /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/amps_Service1.log -mpssession virtuoso161276 -mpshost eccard -davinciService DaVinciService_161276_1796390623 -scopedPid 161276 -axlSession fnxSession0 -axlServiceIdFlag 1 -uuid 8d77aeba-01f3-4e43-a170-0bafed242764 -heartbeat /dev/shm/swift-heartbeat.MqHNBS8Kyb -log /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service1.log -noautostart -nographE -lscs 000175E1894CBE06FF0966E38F1FFC06BC4D6CE795098965D72277E6EA7CFC06CE295CD38F1FFC06867D66E38F1FFC06BC4D66E38F1FFC06BC4D0DF131FF42E6D75F00001E7C -interactive -offlineExprEval -upfrontMode -fenixMode explorer -heartbeatTimeout  -lingerTimeout 300 -pointlifetime -1
 \# Host name (type):	eccard (x86_64)
-\# Operating system:	Linux 5.14.0-687.61.1.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Oct 26 20:10:21 EDT 2026
+\# Operating system:	Linux 5.14.0-687.66.2.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Fri Nov 6 16:20:31 EST 2026
 \# Linux /etc/issue:	\S
 \# Linux /etc/issue:	Kernel \r on an \m
-\# X display name (WxH):	:4462 (1024x868)
+\# X display name (WxH):	:1107 (1024x868)
 \# Available geometry:			TL(0:0) BR(1023:867)
 \# X server:			The X.Org Foundation
 \# Depth of Visual (Root):	24 (24)
@@ -18,11 +18,11 @@
 \# 			current id 0x0, current max 0x1ffffa (2097146)
 \# Max data seg size:	     unlimited
 \# Max process size:	     unlimited
-\# Initial sbrk value:	        753 MB
-\# Available memory:	    152,283 MB
+\# Initial sbrk value:	        762 MB
+\# Available memory:	    150,950 MB
 \# System memory:	    160,397 MB
-\# Maximum memory size:	    159,820 MB
-\# Max mem available:	    152,459 MB
+\# Maximum memory size:	    159,811 MB
+\# Max mem available:	    151,125 MB
 \# Initial memory used:	        176 MB
 \#        process size:	      1,533 MB
 \# Thread usage limits (effective/default):	maxthreads 510231/510231 maxload 20.00/20.00
@@ -30,7 +30,7 @@
 \# Window Manager:	other
 \# User Name:		ouakkouche
 \o Working Directory:	eccard:/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10
-\# Process Id:		529655
+\# Process Id:		162289
 \o 
 \o COPYRIGHT (C) 1992-2025  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
 \o           (C) 1992-2025  UNIX SYSTEMS Laboratories INC.,
@@ -60,7 +60,6 @@
 \o Loading drv.cxt 
 \o Loading ams.cxt 
 \o Loading oasis.cxt 
-\# Memory report: using         276 MB, process size 1,637 MB at UTC 2026.11.27 14:18:18.026
 \o Loading dal.cxt 
 \o Loading awv.cxt 
 \o Loading socket.cxt 
@@ -72,9 +71,10 @@
 \o Loading amps.cxt 
 \o Loading adexlCore.cxt 
 \o Loading adexl.cxt 
-\# Available memory:        152,324 MB at UTC 2026.11.27 14:18:28.447
-\# Memory report: Maximum memory size now 152,638 MB at UTC 2026.11.27 14:18:28.447
-\# Thread usage report: 11 active threads, active load 1.40 at UTC 2026.11.27 14:18:28.447
+\# Available memory:        150,828 MB at UTC 2026.12.04 13:23:57.799
+\# Memory report: Maximum memory size now 151,142 MB at UTC 2026.12.04 13:23:57.799
+\# Thread usage report: 11 active threads, active load 1.40 at UTC 2026.12.04 13:23:57.799
+\# Memory report: using         314 MB, process size 1,717 MB at UTC 2026.12.04 13:23:57.799
 \o *Info*    Exporting services from client ... 
 \o 
 \o Loading adexlDM.cxt 
@@ -85,10 +85,10 @@
 \o Loading viva.cxt 
 \o Loading diagCenter.cxt 
 \o INFO (ELI-00333) License program mode is LSCS.
-\# [15:18:16.207794] Configured Lic search path (23.02-s006): 5280@siemens.cnfm.fr:30000@cadence.cnfm.fr
-\o INFO (ELI-00302) Connecting to parent process (session=virtuoso517972, host=eccard). Connection mode is LSCS. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\# [14:23:46.207778] Configured Lic search path (23.02-s006): 5280@siemens.cnfm.fr:30000@cadence.cnfm.fr
+\o INFO (ELI-00302) Connecting to parent process (session=virtuoso161276, host=eccard). Connection mode is LSCS. Total timeout is 180 seconds. Connection timeout is 90 seconds.
 \o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
-\o INFO (ELI-00304) The registration of the child 529655 within 90 seconds is being processed...
+\o INFO (ELI-00304) The registration of the child 162289 within 90 seconds is being processed...
 \o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
 \o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
 \o Loading... pdk .cdsinit from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.cdsinit
@@ -156,7 +156,7 @@
 \o INFO: TECH_H35B4 mapped to /users/soft/techno/dev/vienne/035.HK5.10.1/cds/HK_H35/TECH_H35B4_VS 
 \# Loading perfDiag...
 \# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
-\# The Health Monitor tool is installed. You can access it from CIW - Tools - Diagnostic Center or use the shell command 'cdsPerfDiag -p 529655' to open it when Virtuoso freezes.
+\# The Health Monitor tool is installed. You can access it from CIW - Tools - Diagnostic Center or use the shell command 'cdsPerfDiag -p 162289' to open it when Virtuoso freezes.
 \# INFO (PerfDiag): The private spectreVerilog.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
 \# INFO (PerfDiag): The private spectre.opts environment variable 'compatible' is set to value '"spice2"' different than default value '""'.
 \# INFO (PerfDiag): The private spectre.envOpts environment variable 'useAltergroup' is set to value 'nil' different than default value 't'.
@@ -173,13 +173,13 @@
 \# (PerfDiag): Use backtrace from GLIBC.
 \i _axlRunServices()
 \o Loading simui.cxt 
-\o [2026-11-27 15:18:31.863 +0100] [PROCESS] [cadence.virtuoso.ade.services] - Netlist Service has successfully started. Waiting for incoming messages ... {"jobid": "1", "hostname": "eccard", "processid": 529655, "logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service1.log"}
-\# Memory report: using         418 MB, process size 1,891 MB at UTC 2026.11.27 14:18:33.906
-\# Thread usage report: 12 active threads, active load 1.40 at UTC 2026.11.27 14:18:41.918
-\o [2026-11-27 15:23:32.425 +0100] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Netlist Service process exits. {"jobid": "1", "hostname": "eccard", "processid": 529655, "logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service1.log"}
+\o [2026-12-04 14:24:00.566 +0100] [PROCESS] [cadence.virtuoso.ade.services] - Netlist Service has successfully started. Waiting for incoming messages ... {"jobid": "1", "hostname": "eccard", "processid": 162289, "logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service1.log"}
+\# Memory report: using         418 MB, process size 1,891 MB at UTC 2026.12.04 13:24:02.616
+\# Thread usage report: 12 active threads, active load 1.40 at UTC 2026.12.04 13:24:10.651
+\o [2026-12-04 14:29:02.981 +0100] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Netlist Service process exits. {"jobid": "1", "hostname": "eccard", "processid": 162289, "logfile": "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs_ouakkouche/logs0/Service1.log"}
 \o Loading vdsil.cxt 
 \# Lic Summary:
-\# [15:23:33.483731] Cdslmd servers:5280@siemens.cnfm.fr:30000@cadence.cnfm.fr
-\# [15:23:33.483738] Feature usage summary:
-\# Memory report: on exit            418 MB, process size 1,888 MB at UTC 2026.11.27 14:23:33.483
+\# [14:29:04.008457] Cdslmd servers:5280@siemens.cnfm.fr:30000@cadence.cnfm.fr
+\# [14:29:04.008467] Feature usage summary:
+\# Memory report: on exit            418 MB, process size 1,888 MB at UTC 2026.12.04 13:29:04.008
 \# Memory report: peak usage         418 MB, process size 1,891 MB

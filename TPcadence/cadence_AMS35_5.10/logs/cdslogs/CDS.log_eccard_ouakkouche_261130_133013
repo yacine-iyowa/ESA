@@ -1,0 +1,404 @@
+\# Program start time:     UTC 2026.11.30 12:30:24.782
+\# Local time: GMT+01:00 (UTC+01:00) 2026.11.30 13:30:24.782
+\o Program:		@(#)$CDS: Virtuoso Studio version IC23.1-64b 01/14/2025 22:42 (cpgbld16) $
+\o Hierarchy:		/users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC23.1-64b.ISR12.37  (64-bit addresses)
+\# Command line:	/users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/bin/64bit/virtuoso -log /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs/cdslogs/CDS.log_eccard_ouakkouche_261130_133013
+\# Host name (type):	eccard (x86_64)
+\# Operating system:	Linux 5.14.0-687.66.2.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Fri Nov 6 16:20:31 EST 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:0 (4480x1440)
+\# Available geometry:			TL(1920:0) BR(4479:1439)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12401009)
+\# X resource pool:	base 0xa00000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        746 MB
+\# Available memory:	    154,542 MB
+\# System memory:	    160,397 MB
+\# Maximum memory size:	    159,830 MB
+\# Max mem available:	    154,720 MB
+\# Initial memory used:	        178 MB
+\#        process size:	      1,536 MB
+\# Thread usage limits (effective/default):	maxthreads 510231/510231 maxload 20.00/20.00
+\# Qt version:		5.15.9
+\# Window Manager:	GNOME Shell
+\# User Name:		ouakkouche
+\o Working Directory:	eccard:/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10
+\# Process Id:		42172
+\o 
+\o COPYRIGHT (C) 1992-2025  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2025  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading im.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading pvsui.cxt
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading layers.cxt 
+\o Loading drv.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\o Loading sipLayout.cxt 
+\o Loading viva.cxt 
+\o Loading diagCenter.cxt 
+\o INFO (ELI-00333) License program mode is Virtuoso.
+\# [13:30:25.207730] Configured Lic search path (23.02-s006): 5280@siemens.cnfm.fr:30000@cadence.cnfm.fr
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 10.16s.
+\w WARNING License '111' took more than 5.00 seconds (actual time was 10.16 seconds) to check out.
+\# Memory report: using         308 MB, process size 1,736 MB at UTC 2026.11.30 12:31:01.320
+\o Loading... pdk .cdsinit from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.cdsinit
+\o ......................................................................................
+\o            
+\o          #    #     #  #####      #####   #####  ######     #    #     # 
+\o         # #   ##   ## #     #    #     # #     # #     #   # #   ##   ## 
+\o        #   #  # # # # #          #     # #       #     #  #   #  # # # # 
+\o       #     # #  #  #  #####     #     #  #####  ######  #     # #  #  # 
+\o       ####### #     #       #    #     #       # #   #   ####### #     # 
+\o       #     # #     # #     #    #     # #     # #    #  #     # #     # 
+\o       #     # #     #  #####      #####   #####  #     # #     # #     # 
+\o            
+\o ......................................................................................
+\o COPYRIGHT (c) 2025 EDA @ ams AG.  ALL RIGHTS RESERVED
+\o This pdk and attached documentation are confidential information and may 
+\o only be used as authorized by the pdk license agreement.
+\o ......................................................................................
+\o Loading generic ams-OSRAM PDK  skill context.
+\o Loading the environment file.
+\o Defining Technology Settings
+\o Defining Simulator Settings
+\o Checking what's new
+\# Current Window: window(2)
+\o Setting Special variables for Open Access
+\o Setting SOAC processes
+\o Setting the process option list
+\o Setting the default HIT-Kit options
+\o Loading simulator default settings.
+\o Loading Voltus Setup Files - "/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/voltusfi.cdsinit"
+\o Loading Voltus Setup Files - "/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/voltusfi/adexl2pgv.il"
+\o Using GDSII mapping file - "/users/soft/techno/dev/vienne/035.HK5.10.1/cds/HK_H35/TECH_H35B4/strmInOut.layertable"
+\o END OF DEFAULTS
+\o Loading process specific call-back routines.
+\o Loading all available p-cell functions.
+\o No mx check
+\o ROD pcell code loaded
+\o Loading default bindkeys.
+\o Setting the prompt.
+\o Loading simulator default settings.
+\o Loading Voltus Setup Files - "/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/voltusfi.cdsinit"
+\o Selected Process Option: H35B4D3
+\o INFO: AMS_IP_POOL=/user/ip_release
+\o END OF SITE CUSTOMIZATION.
+\o Looking for the project's .cdsinit .
+\o Loading... .cdsinit from: ./.cdsinit
+\o Loading... Calibre from: /users/soft/mentor/Calibre2025.3_34/aok_cal_2025.3_34.23/
+\o //
+\o //  Calibre Skill Interface * (v2025.3_34.23) *
+\o //
+\o //                         Copyright Siemens 1996-2020     
+\o //                             All Rights Reserved.
+\o //         THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+\o //            WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION
+\o //              OR ITS LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+\o //
+\o //
+\p pdk: 035.HK5.10.1  Tech: h35b4d3  User: ouakkouche 
+\o Loading le.cxt 
+\# Available memory:        154,161 MB at UTC 2026.11.30 12:31:05.035
+\# Memory report: Maximum memory size now 154,509 MB at UTC 2026.11.30 12:31:05.035
+\# Thread usage report: 11 active threads, active load 1.40 at UTC 2026.11.30 12:31:05.035
+\o Loading tilp.cxt 
+\o Loading validator.cxt 
+\o Loading vrf.cxt 
+\o Loading multiTechPlugin.cxt 
+\o Loading exportDie.cxt 
+\o INFO: TECH_H35B4 mapped to /users/soft/techno/dev/vienne/035.HK5.10.1/cds/HK_H35/TECH_H35B4_VS 
+\# Loading perfDiag...
+\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
+\o The Health Monitor tool is installed. You can access it from CIW - Tools - Diagnostic Center or use the shell command 'cdsPerfDiag -p 42172' to open it when Virtuoso freezes.
+\# INFO (PerfDiag): The private spectreVerilog.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# INFO (PerfDiag): The private spectre.opts environment variable 'compatible' is set to value '"spice2"' different than default value '""'.
+\# INFO (PerfDiag): The private spectre.envOpts environment variable 'useAltergroup' is set to value 'nil' different than default value 't'.
+\# INFO (PerfDiag): The private spectre.envOpts environment variable 'controlMode' is set to value '"batch"' different than default value '"interactive"'.
+\# INFO (PerfDiag): The private spectre.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# INFO (PerfDiag): The private hspiceD.envOpts environment variable 'modelFiles' is set to value '" "' different than default value '""'.
+\# INFO (PerfDiag): The private ams.opts environment variable 'compatible' is set to value '"spice2"' different than default value '""'.
+\# INFO (PerfDiag): The private ams.netlisterOpts environment variable 'useRunDirNetlistsOnly' is set to value 'nil' different than default value 't'.
+\# INFO (PerfDiag): The private ams.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# INFO (PerfDiag): The private adle environment variable 'initIOPinLayer' is set to value '"MET1 pin"' different than default value '""'.
+\# INFO (PerfDiag): The private adle environment variable 'mfactorSplit' is set to value 'nil' different than default value 't'.
+\# INFO (PerfDiag): The private UltraSimVerilog.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# INFO (PerfDiag): The private UltraSim.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# (PerfDiag): Use backtrace from GLIBC.
+\# Thread usage report: 12 active threads, active load 1.40 at UTC 2026.11.30 12:31:15.233
+\a hiCloseWindow(window(2))
+\# [13:31:21.436826] Periodic Lic check successful
+\# [13:31:21.436832] Feature usage summary:
+\# [13:31:21.436832] 111
+\# [13:31:21.436832] Virtuoso_Adv_Node_Framework
+\r t
+\o Loading oasis.cxt 
+\i ddsServOpen("cadence_tme1" "tb_amplificateur" "" "edit" nil)
+\p  
+\i ddsServOpen("cadence_tme1" "tb_amplificateur" "maestro" "edit" nil)
+\# Displaying modal dbox "deDBox", title "Open File"
+\p  
+\a hiDBoxOK(deDBox)
+\r t
+\a hiiSetCurrentForm('deOpenForm)
+\r t
+\a hiFormDone(deOpenForm)
+\r t
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading analog.cxt 
+\o Loading par.cxt 
+\o Loading asimenv.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\# Memory report: using         416 MB, process size 1,888 MB at UTC 2026.11.30 12:31:52.182
+\o Loading adexl.cxt 
+\o Loading vdsil.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p  
+\a hiResizeWindow(window(1) list(1984:33 2779:226))
+\r t
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\o ERROR (ADE-12512): Failed to connect to maeBroker at 'eccard:38043': failed to connect to all addresses
+\o ERROR (ADE-12511): Distributed Plot service is disabled. Failed to connect to maeBroker.
+\o Loading elec.cxt 
+\o Loading vqp.cxt 
+\# ADE Explorer session 'fnxSession0' started on Mon Nov 30 13:32:24 2026 
+\o Loading simui.cxt 
+\o Loading spectrei.cxt 
+\o WARNING (EXPLORER-11301): The values of following environment variables conflict with each other:
+\o 
+\o     spectre.envOpts controlMode 'batch'
+\o     maestro.simulation interactiveE t
+\o 
+\o Simulation will now be run in the interactive mode. To run the simulation in batch mode, set the 'maestro.simulation interactiveE' variable to nil.
+\# Current Window: window(3)
+\# Memory report: using         536 MB, process size 2,456 MB at UTC 2026.11.30 12:32:25.131
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading msgHandler.cxt 
+\o Loading UltraSim.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\o WARNING (EXPLORER-11301): The values of following environment variables conflict with each other:
+\o 
+\o     spectre.envOpts controlMode 'batch'
+\o     maestro.simulation interactiveE t
+\o 
+\o Simulation will now be run in the interactive mode. To run the simulation in batch mode, set the 'maestro.simulation interactiveE' variable to nil.
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlTestFilterChanged(axlOutputsForm0->axlOutputsWidget0 "'(\"cadence_tme1_tb_amplificateur_1\")")
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\o Loading cdf.cxt 
+\# Current Window: window(4)
+\# Current Window: window(3)
+\# Unzipping history /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRun.0.zip::historyData.sdb
+\a when(dwindow('axlExplorerRunSummaryessWindow0) hiMapWindow(dwindow('axlExplorerRunSummaryessWindow0)))
+\r t
+\a when(dwindow('axlExplorerSetupessWindow0) hiMapWindow(dwindow('axlExplorerSetupessWindow0)))
+\r t
+\# Thread usage report: 14 active threads, active load 1.40 at UTC 2026.11.30 12:32:34.232
+\i ddsServOpen("cadence_tme1" "tb_amplificateur" "schematic" "edit" nil)
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p  
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\# Current Window: window(5)
+\o INFO (DB-120011): Lock file /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/tb_amplificateur/schematic/sch.oa.cdslck: Unable to connect to OA Lock File Daemon(oaFSLockD) on host 'gounod'. Check if oaFSLockD is running on the host. If the host is invalid, remove the .cdslck lock file.
+\o The connect timeout length can be set as 'setenv CLS_CLSBD_CONNECT_TIMEOUT <an integer>' on the environment variable for using 'oaDMFileSys' file system.
+\# Displaying modal dbox "_schDBox", title "Question"
+\p  
+\a hiDBoxCancel(_schDBox)
+\r t
+\# Current Window: window(4)
+\a _hiSetCurrentWinNum(4)
+\r t
+\o Info (ccp): Virtuoso Framework License (111) was checked out successfully. Total checkout time was 10.16s.
+\o 
+\o Info (ccp): ccpDFIIChecker: Starting ...
+\o Info (ccp): ccpDFIIChecker: End running.
+\o Info (ccp): WARNING License '111' took more than 5.00 seconds (actual time was 10.16 seconds) to check out.
+\o 
+\o Loading mtv.cxt 
+\i ddsServOpen("cadence_tme1" "tb_amplificateur1" "schematic" "edit" nil)
+\# [14:07:53.022713] Periodic Lic check successful
+\# [14:07:53.547019] Feature usage summary:
+\# [14:07:53.547019] 111
+\# [14:07:53.547019] Virtuoso_ADE_Assembler
+\# [14:07:53.547019] Virtuoso_Adv_Node_Framework
+\# Current Window: window(6)
+\o Loading schematic.cxt 
+\o Loading vb.cxt 
+\o Loading nt.cxt 
+\o Loading oi.cxt 
+\o Loading see.cxt 
+\o Loading treeAssistant.cxt 
+\o Loading asst.cxt 
+\o Loading hsm.cxt 
+\o Loading hia.cxt 
+\o Loading dpt.cxt 
+\o Loading mpt.cxt 
+\o Loading layerProc.cxt 
+\a when(dwindow('oiAssistant1) hiMapWindow(dwindow('oiAssistant1)))
+\r t
+\a when(dwindow('treeAssistant1) hiMapWindow(dwindow('treeAssistant1)))
+\r t
+\a hiResizeWindow(swindow(3) list(3085:406 3985:1096))
+\r t
+\a hiResizeWindow(swindow(3) list(1920:0 4480:1387))
+\r t
+\a hiZoomOutAtMouse()
+\i -0.125:-1.6875
+\r t
+\a hiZoomInAtMouse()
+\i -2.8125:0
+\r t
+\a hiZoomInAtMouse()
+\i -2.8125:0
+\r t
+\a schSingleSelectPt()
+\i 0.1875:0
+\r t
+\a schHiDefaultAction()
+\i 0.125:0.0625
+\i 0.125:0.0625
+\p  
+\a hiiSetCurrentForm('schDescendForm)
+\r t
+\a hiFormCancel(schDescendForm)
+\r t
+\r t
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schInstPopUp)
+\r t
+\a schHiStretch()
+\p  
+\a schHiMousePopUp()
+\r t
+\a hiPopupDown(schInstPopUp)
+\r t
+\a schHiZoomToSelSet()
+\r t
+\a hiZoomOutAtMouse()
+\i 0.25:0.25
+\r t
+\a hiZoomInAtMouse()
+\i -0.5:-1.875
+\r t
+\a hiZoomOutAtMouse()
+\i -0.625:-1.5625
+\r t
+\a hiZoomInAtMouse()
+\i -0.5625:-0.8125
+\r t
+\a hiZoomOutAtMouse()
+\i -0.6875:-1
+\r t
+\a hiZoomInAtMouse()
+\i -0.6875:-1.375
+\r t
+\a mouseAddPt(t)
+\i -0.875:-0.78125
+\r t
+\a cancelEnterFun()
+\r t
+\r nil
+\a schSingleSelectPt()
+\i -2.1875:-0.375
+\r nil
+\a schDirectEdit(1)
+\i -2:-0.25
+\# Direct Edit. Area selection.
+\i -2:-0.25
+\p  
+\a addPoint(hiGetCommandPoint())
+\i -1.875:-0.5625
+\r t
+\r nil
+\a schDirectEdit(1)
+\i -1.875:0.375
+\# Direct Edit. Area selection.
+\i -1.875:0.375
+\p  
+\a addPoint(hiGetCommandPoint())
+\i -1.375:0.25
+\r t
+\r nil
+\a schDirectEdit(1)
+\i -1.625:0.25
+\# Direct Edit. Area selection.
+\i -1.625:0.25
+\p  
+\a addPoint(hiGetCommandPoint())
+\i -1.9375:0
+\r t
+\r nil
+\# Memory report: Maximum memory size now 151,330 MB at UTC 2026.11.30 13:25:33.233
+\a hiCloseWindow(swindow(1))
+\# [14:55:48.076201] Periodic Lic check successful
+\# [14:55:48.076225] Feature usage summary:
+\# [14:55:48.076225] 111
+\# [14:55:48.076225] Virtuoso_Schematic_Editor_XL
+\# [14:55:48.076226] Virtuoso_ADE_Assembler
+\# [14:55:48.076227] Virtuoso_Adv_Node_Framework
+\# ADE Explorer session 'fnxSession0' closed on Mon Nov 30 14:55:49 2026 
+\r t
+\a hiQuit()
+\# Displaying modal dbox "hiQuitDBox", title "Quit"
+\p  
+\# Thread usage report: 12 active threads, active load 1.40 at UTC 2026.11.30 13:55:53.232
+\a hiDBoxOK(hiQuitDBox)
+\r t
+\o 
+\# Lic Summary:
+\# [14:56:08.117387] Cdslmd servers: jetons
+\# [14:56:08.117395] Feature usage summary:
+\# [14:56:08.117395] 111
+\# [14:56:08.117400] Virtuoso_Schematic_Editor_XL
+\# [14:56:08.117400] Virtuoso_ADE_Assembler
+\# [14:56:08.117400] Virtuoso_Adv_Node_Framework
+\# Memory report: on exit            607 MB, process size 2,669 MB at UTC 2026.11.30 13:56:08.117
+\# Memory report: peak usage         607 MB, process size 2,673 MB

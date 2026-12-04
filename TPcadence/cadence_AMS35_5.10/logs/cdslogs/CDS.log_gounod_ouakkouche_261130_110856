@@ -1,0 +1,1629 @@
+\# Program start time:     UTC 2026.11.30 10:09:10.176
+\# Local time: GMT+01:00 (UTC+01:00) 2026.11.30 11:09:10.176
+\o Program:		@(#)$CDS: Virtuoso Studio version IC23.1-64b 01/14/2025 22:42 (cpgbld16) $
+\o Hierarchy:		/users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC23.1-64b.ISR12.37  (64-bit addresses)
+\# Command line:	/users/soft/opus/Linux/IC-23.10.120/tools.lnx86/dfII/bin/64bit/virtuoso -log /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/logs/cdslogs/CDS.log_gounod_ouakkouche_261130_110856
+\# Host name (type):	gounod (x86_64)
+\# Operating system:	Linux 5.14.0-687.49.1.el9_8.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Sep 21 11:19:19 EDT 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:2 (3840x1080)
+\# Available geometry:			TL(0:0) BR(1919:1079)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12401009)
+\# X resource pool:	base 0xa00000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        745 MB
+\# Available memory:	     54,681 MB
+\# System memory:	     64,386 MB
+\# Maximum memory size:	     63,819 MB
+\# Max mem available:	     54,859 MB
+\# Initial memory used:	        178 MB
+\#        process size:	      1,536 MB
+\# Thread usage limits (effective/default):	maxthreads 126206/126206 maxload 6.00/6.00
+\# Qt version:		5.15.9
+\# Window Manager:	GNOME Shell
+\# User Name:		ouakkouche
+\o Working Directory:	gounod:/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10
+\# Process Id:		3936408
+\o 
+\o COPYRIGHT (C) 1992-2025  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2025  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading im.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading pvsui.cxt
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading layers.cxt 
+\o Loading drv.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\o Loading sipLayout.cxt 
+\o Loading viva.cxt 
+\o Loading diagCenter.cxt 
+\o INFO (ELI-00333) License program mode is Virtuoso.
+\# [11:09:10.207714] Configured Lic search path (23.02-s006): 5280@siemens.cnfm.fr:30000@cadence.cnfm.fr
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 10.15s.
+\w WARNING License '111' took more than 5.00 seconds (actual time was 10.15 seconds) to check out.
+\# Memory report: using         308 MB, process size 1,736 MB at UTC 2026.11.30 10:09:48.396
+\o Loading... pdk .cdsinit from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.cdsinit
+\o ......................................................................................
+\o            
+\o          #    #     #  #####      #####   #####  ######     #    #     # 
+\o         # #   ##   ## #     #    #     # #     # #     #   # #   ##   ## 
+\o        #   #  # # # # #          #     # #       #     #  #   #  # # # # 
+\o       #     # #  #  #  #####     #     #  #####  ######  #     # #  #  # 
+\o       ####### #     #       #    #     #       # #   #   ####### #     # 
+\o       #     # #     # #     #    #     # #     # #    #  #     # #     # 
+\o       #     # #     #  #####      #####   #####  #     # #     # #     # 
+\o            
+\o ......................................................................................
+\o COPYRIGHT (c) 2025 EDA @ ams AG.  ALL RIGHTS RESERVED
+\o This pdk and attached documentation are confidential information and may 
+\o only be used as authorized by the pdk license agreement.
+\o ......................................................................................
+\o Loading generic ams-OSRAM PDK  skill context.
+\o Loading the environment file.
+\o Defining Technology Settings
+\o Defining Simulator Settings
+\o Checking what's new
+\# Current Window: window(2)
+\o Setting Special variables for Open Access
+\o Setting SOAC processes
+\o Setting the process option list
+\o Setting the default HIT-Kit options
+\o Loading simulator default settings.
+\o Loading Voltus Setup Files - "/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/voltusfi.cdsinit"
+\o Loading Voltus Setup Files - "/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/voltusfi/adexl2pgv.il"
+\o Using GDSII mapping file - "/users/soft/techno/dev/vienne/035.HK5.10.1/cds/HK_H35/TECH_H35B4/strmInOut.layertable"
+\o END OF DEFAULTS
+\o Loading process specific call-back routines.
+\o Loading all available p-cell functions.
+\o No mx check
+\o ROD pcell code loaded
+\o Loading default bindkeys.
+\o Setting the prompt.
+\o Loading simulator default settings.
+\o Loading Voltus Setup Files - "/users/soft/techno/dev/vienne/035.HK5.10.1/voltus/voltusfi.cdsinit"
+\o Selected Process Option: H35B4D3
+\o INFO: AMS_IP_POOL=/user/ip_release
+\# Available memory:         54,337 MB at UTC 2026.11.30 10:09:51.543
+\# Memory report: Maximum memory size now 54,669 MB at UTC 2026.11.30 10:09:51.543
+\# Thread usage report: 7 active threads, active load 1.40 at UTC 2026.11.30 10:09:51.544
+\o END OF SITE CUSTOMIZATION.
+\o Looking for the project's .cdsinit .
+\o Loading... .cdsinit from: ./.cdsinit
+\o Loading... Calibre from: /users/soft/mentor/Calibre2025.3_34/aok_cal_2025.3_34.23/
+\o //
+\o //  Calibre Skill Interface * (v2025.3_34.23) *
+\o //
+\o //                         Copyright Siemens 1996-2020     
+\o //                             All Rights Reserved.
+\o //         THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+\o //            WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION
+\o //              OR ITS LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+\o //
+\o //
+\p pdk: 035.HK5.10.1  Tech: h35b4d3  User: ouakkouche 
+\o Loading le.cxt 
+\w *WARNING* could not load font "-*-courier-medium-r-*-*-12-*", using font "fixed"
+\w *WARNING* could not load font "-*-helvetica-medium-r-*-*-12-*", using font "fixed"
+\w *WARNING* Font name -*-helvetica-medium-r-*-*-12-* is invalid 
+\w *WARNING* Font name -*-helvetica-medium-r-*-*-12-* is invalid 
+\w *WARNING* Font name -*-helvetica-medium-r-*-*-12-* is invalid 
+\o Loading tilp.cxt 
+\o Loading validator.cxt 
+\o Loading vrf.cxt 
+\o Loading multiTechPlugin.cxt 
+\o Loading exportDie.cxt 
+\o INFO: TECH_H35B4 mapped to /users/soft/techno/dev/vienne/035.HK5.10.1/cds/HK_H35/TECH_H35B4_VS 
+\# Loading perfDiag...
+\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
+\o The Health Monitor tool is installed. You can access it from CIW - Tools - Diagnostic Center or use the shell command 'cdsPerfDiag -p 3936408' to open it when Virtuoso freezes.
+\# INFO (PerfDiag): The private spectreVerilog.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# INFO (PerfDiag): The private spectre.opts environment variable 'compatible' is set to value '"spice2"' different than default value '""'.
+\# INFO (PerfDiag): The private spectre.envOpts environment variable 'useAltergroup' is set to value 'nil' different than default value 't'.
+\# INFO (PerfDiag): The private spectre.envOpts environment variable 'controlMode' is set to value '"batch"' different than default value '"interactive"'.
+\# INFO (PerfDiag): The private spectre.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# INFO (PerfDiag): The private hspiceD.envOpts environment variable 'modelFiles' is set to value '" "' different than default value '""'.
+\# INFO (PerfDiag): The private ams.opts environment variable 'compatible' is set to value '"spice2"' different than default value '""'.
+\# INFO (PerfDiag): The private ams.netlisterOpts environment variable 'useRunDirNetlistsOnly' is set to value 'nil' different than default value 't'.
+\# INFO (PerfDiag): The private ams.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# INFO (PerfDiag): The private adle environment variable 'initIOPinLayer' is set to value '"MET1 pin"' different than default value '""'.
+\# INFO (PerfDiag): The private adle environment variable 'mfactorSplit' is set to value 'nil' different than default value 't'.
+\# INFO (PerfDiag): The private UltraSimVerilog.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# INFO (PerfDiag): The private UltraSim.envOpts environment variable 'modelFiles' is set to value '"$AMS_MODELPATH/processOption.scs $AMS_MODELPATH/cmos53.scs;cmostm $AMS_MODELPATH/res.scs;restm $AMS_MODELPATH/cap.scs;captm $AMS_MODELPATH/bip.scs;biptm $AMS_MODELPATH/esddiode.scs;esddiodetm $AMS_MODELPATH/soac.scs"' different than default value '""'.
+\# (PerfDiag): Use backtrace from GLIBC.
+\# Thread usage report: 8 active threads, active load 1.40 at UTC 2026.11.30 10:10:01.545
+\o Loading oasis.cxt 
+\i ddsServOpen("cadence_tme1" "tb_amplificateur" "maestro" "edit" nil)
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading analog.cxt 
+\o Loading par.cxt 
+\o Loading asimenv.cxt 
+\# Memory report: using         411 MB, process size 1,841 MB at UTC 2026.11.30 10:11:36.117
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\o Loading vdsil.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p  
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\# [11:12:02.228203] Periodic Lic check successful
+\# [11:12:02.752584] Feature usage summary:
+\# [11:12:02.752586] 111
+\# [11:12:02.752586] Virtuoso_Adv_Node_Framework
+\r t
+\o ERROR (ADE-12512): Failed to connect to maeBroker at 'gounod:39475': failed to connect to all addresses
+\o ERROR (ADE-12511): Distributed Plot service is disabled. Failed to connect to maeBroker.
+\o Loading elec.cxt 
+\o Loading vqp.cxt 
+\# ADE Explorer session 'fnxSession0' started on Mon Nov 30 11:12:13 2026 
+\o Loading simui.cxt 
+\o Loading spectrei.cxt 
+\o WARNING (EXPLORER-11301): The values of following environment variables conflict with each other:
+\o 
+\o     spectre.envOpts controlMode 'batch'
+\o     maestro.simulation interactiveE t
+\o 
+\o Simulation will now be run in the interactive mode. To run the simulation in batch mode, set the 'maestro.simulation interactiveE' variable to nil.
+\# Current Window: window(3)
+\# Displaying modal dbox "axlOpenInRead0", title "ADE Explorer Open View"
+\w *WARNING* Couldn't get a write lock for "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/tb_amplificateur/maestro/maestro.sdb"
+\w     cls: Unable to connect to clsbd on host "pjiper".
+\w Check if clsbd is running on the host. If the host is not valid remove
+\w the ".cdslck" lock file. The connect timeout length can be set using
+\w the CLS_CLSBD_CONNECT_TIMEOUT environment variable.
+\w 
+\p  
+\a hiDBoxOK(axlOpenInRead0)
+\r t
+\w *WARNING* Can't determine the process status for the lock file
+\w /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/tb_amplificateur/maestro/maestro.sdb.cdslck.
+\w cls: Unable to connect to clsbd on host "pjiper".
+\w Check if clsbd is running on the host. If the host is not valid remove
+\w the ".cdslck" lock file. The connect timeout length can be set using
+\w the CLS_CLSBD_CONNECT_TIMEOUT environment variable.
+\w 
+\w *WARNING* Can't determine the process status for the lock file
+\w /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/tb_amplificateur/maestro/maestro.sdb.cdslck.
+\w cls: Unable to connect to clsbd on host "pjiper".
+\w Check if clsbd is running on the host. If the host is not valid remove
+\w the ".cdslck" lock file. The connect timeout length can be set using
+\w the CLS_CLSBD_CONNECT_TIMEOUT environment variable.
+\w 
+\# Memory report: using         544 MB, process size 2,529 MB at UTC 2026.11.30 10:12:25.081
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading msgHandler.cxt 
+\o Loading UltraSim.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\o WARNING (EXPLORER-1648): The 'cadence_tme1/tb_amplificateur/maestro' cellview has been opened in the read-only mode.
+\o        The setting for the number of history entries to be saved, specified using the
+\o        Save Options form or the adexl.simulation saveLastNHistoryEntries environment
+\o        variable, will be applied only to the histories created in this session.
+\o        Histories saved in the previous sessions will not be removed.
+\o WARNING (EXPLORER-11301): The values of following environment variables conflict with each other:
+\o 
+\o     spectre.envOpts controlMode 'batch'
+\o     maestro.simulation interactiveE t
+\o 
+\o Simulation will now be run in the interactive mode. To run the simulation in batch mode, set the 'maestro.simulation interactiveE' variable to nil.
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlTestFilterChanged(axlOutputsForm0->axlOutputsWidget0 "'(\"cadence_tme1_tb_amplificateur_1\")")
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\o Loading cdf.cxt 
+\# Current Window: window(4)
+\# Current Window: window(3)
+\a when(dwindow('axlExplorerRunSummaryessWindow0) hiMapWindow(dwindow('axlExplorerRunSummaryessWindow0)))
+\r t
+\a when(dwindow('axlExplorerSetupessWindow0) hiMapWindow(dwindow('axlExplorerSetupessWindow0)))
+\r t
+\a hiResizeWindow(swindow(1) list(1810:72 3210:872))
+\r t
+\a hiCloseWindow(window(2))
+\r t
+\# Thread usage report: 10 active threads, active load 1.40 at UTC 2026.11.30 10:12:33.544
+\a hiResizeWindow(swindow(1) list(-95:-93 1305:707))
+\r t
+\a hiResizeWindow(swindow(1) list(94:-34 1494:766))
+\r t
+\i ddsServOpen("cadence_tme1" "tb_amplificateur" "schematic" "edit" nil)
+\# Displaying modal dbox "_icLicLicenseQuestionDBox", title "Next License"
+\p  
+\a hiResizeWindow(window(1) list(1968:23 2763:216))
+\r t
+\a hiDBoxUser(_icLicLicenseQuestionDBox nil 1)
+\r t
+\# Current Window: window(5)
+\o INFO (DB-120011): Lock file /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/tb_amplificateur/schematic/sch.oa.cdslck: Unable to connect to OA Lock File Daemon(oaFSLockD) on host 'eccard'. Check if oaFSLockD is running on the host. If the host is invalid, remove the .cdslck lock file.
+\o The connect timeout length can be set as 'setenv CLS_CLSBD_CONNECT_TIMEOUT <an integer>' on the environment variable for using 'oaDMFileSys' file system.
+\# Displaying modal dbox "_schDBox", title "Question"
+\p  
+\a hiDBoxOK(_schDBox)
+\r t
+\o Loading schematic.cxt 
+\o Loading vb.cxt 
+\o Loading nt.cxt 
+\o Loading oi.cxt 
+\o Loading see.cxt 
+\o Loading treeAssistant.cxt 
+\o Loading asst.cxt 
+\o Loading hsm.cxt 
+\o Loading hia.cxt 
+\o Loading dpt.cxt 
+\o Loading mpt.cxt 
+\o Loading layerProc.cxt 
+\a when(dwindow('oiAssistant1) hiMapWindow(dwindow('oiAssistant1)))
+\r t
+\a when(dwindow('treeAssistant1) hiMapWindow(dwindow('treeAssistant1)))
+\r t
+\a schSingleSelectPt()
+\i -1.875:0.25
+\r nil
+\a schDirectEdit(1)
+\i -1.6875:0.5625
+\# Direct Edit. Area selection.
+\i -1.6875:0.5625
+\p  
+\a addPoint(hiGetCommandPoint())
+\i -1.5625:0.375
+\r t
+\r nil
+\a schHiCreateWire(0.0)
+\# Displaying modal dbox "_schDBox", title "Error"
+\p  
+\a hiDBoxOK(_schDBox)
+\r t
+\r nil
+\i ddsServOpen("cadence_tme1" "tb_amplificateur" "schematic" "edit" nil)
+\# Current Window: window(6)
+\o INFO (DB-120011): Lock file /users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/tb_amplificateur/schematic/sch.oa.cdslck: Unable to connect to OA Lock File Daemon(oaFSLockD) on host 'eccard'. Check if oaFSLockD is running on the host. If the host is invalid, remove the .cdslck lock file.
+\o The connect timeout length can be set as 'setenv CLS_CLSBD_CONNECT_TIMEOUT <an integer>' on the environment variable for using 'oaDMFileSys' file system.
+\# Displaying modal dbox "_schDBox", title "Question"
+\p  
+\a hiDBoxCancel(_schDBox)
+\r t
+\# Current Window: window(5) Window cellview: cadence_tme1:tb_amplificateur:schematic  Application: Schematics
+\a _hiSetCurrentWinNum(5)
+\r t
+\a hiCloseWindow(swindow(2))
+\# Current Window: window(4)
+\r t
+\a _hiSetCurrentWinNum(4)
+\r t
+\i ddsServOpen("cadence_tme1" "tb_amplificateur" "schematic" "edit" nil)
+\# Current Window: window(7)
+\a when(dwindow('oiAssistant2) hiMapWindow(dwindow('oiAssistant2)))
+\r t
+\a when(dwindow('treeAssistant2) hiMapWindow(dwindow('treeAssistant2)))
+\r t
+\a hiResizeWindow(swindow(1) list(144:74 1544:874))
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a (_axlElecOpenSetupDialog (axlGetWindowSession (hiGetCurrentWindow)))
+\a ElectricalSetupDialog_fnxSession0->mIdcCheckBox->value = t
+\r t
+\a ElectricalSetupDialog_fnxSession0->mIavgCheckBox->value = t
+\r t
+\a ElectricalSetupDialog_fnxSession0->mSaveTransient->value = t
+\r t
+\a ElectricalSetupDialog_fnxSession0->mSaveAllRadioBtn->value = t
+\r t
+\a ElectricalSetupDialog_fnxSession0->mUseHierLevelCheckBox->value = t
+\r t
+\a nrSetWindowVisibility(ElectricalSetupDialog_fnxSession0 "show")
+\r t
+\r t
+\a nrSetCurrentWindow(ElectricalSetupDialog_fnxSession0)
+\r t
+\a nrResizeWindow(ElectricalSetupDialog_fnxSession0 list(714 117 472 725))
+\r t
+\a (_axlElecOpenSetupDialog (axlGetWindowSession (hiGetCurrentWindow)))
+\r t
+\a nrSetCurrentWindow(ElectricalSetupDialog_fnxSession0)
+\r t
+\a nrResizeWindow(ElectricalSetupDialog_fnxSession0 list(714 138 472 725))
+\r t
+\a ElectricalSetupDialog_fnxSession0->QScrollBar2->value = "22"
+\r "22"
+\a ElectricalSetupDialog_fnxSession0->QScrollBar2->value = "0"
+\r "0"
+\a ElectricalSetupDialog_fnxSession0->mElectricalMode->value = t
+\r t
+\a ElectricalSetupDialog_fnxSession0->mElectricalMode->value = nil
+\r nil
+\a ElectricalSetupDialog_fnxSession0->mElectricalMode->value = t
+\r t
+\a ElectricalSetupDialog_fnxSession0->mElectricalMode->value = nil
+\r nil
+\a sevChooseSimulator('sevSession1)
+\p  
+\a hiiSetCurrentForm('sevXLSimulatorForm1)
+\r t
+\a hiFormCancel(sevXLSimulatorForm1) 
+\r t
+\r nil
+\a sevChooseSimulator('sevSession1)
+\p  
+\a hiFormDone(sevXLSimulatorForm1)
+\r t
+\r t
+\a _axlSevEditTestAnalysis('sevSession1)
+\p  
+\a _asii_spectre0_analysis_form->asiiAnalysisRadioField->value="dc"
+\r "dc"
+\a asiHiSetDefaults(_asii_spectre0_analysis_form)
+\r t
+\a _asii_spectre0_analysis_form->asiiAnalysisRadioField->value="dc"
+\r "dc"
+\a _asii_spectre0_analysis_form->dc_saveOppoint->value= t
+\r t
+\a hiFormApply(_asii_spectre0_analysis_form)
+\r t
+\a hiFormDone(_asii_spectre0_analysis_form)
+\r t
+\r t
+\a hiResizeWindow(swindow(4) list(951:161 1851:851))
+\r t
+\a hiSetCurrentWindow(window(7))
+\# Current Window: window(7) Window cellview: cadence_tme1:tb_amplificateur:schematic  Application: Schematics
+\r t
+\a schHiCheckAndSave()
+\o INFO (SCH-1170): Extracting "tb_amplificateur schematic"
+\o INFO (SCH-1426): Schematic check completed with no errors.
+\# Current Window: window(7) Window cellview: cadence_tme1:tb_amplificateur:schematic  Application: Schematics
+\o INFO (SCH-1181): "cadence_tme1 tb_amplificateur schematic" saved.
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a sevCopyCellViewVariables('sevSession1 ?copyCV t)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerItemDoubleClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSetDataString(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0 "Vindc" 2)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemDoubleClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerSetDataString(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1 "1.65" 2)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 0 )" 1)
+\r t
+\a _deUpdateMenu('maestroTools 3)
+\r t
+\a hiResizeWindow(window(1) list(2629:15 3424:208))
+\r t
+\a hiResizeWindow(window(1) list(1991:95 2786:288))
+\r t
+\a sevNetlistAndRun('sevSession1)
+\o WARNING (EXPLORER-1617): Following tests do not have any outputs selected for plotting:
+\o cadence_tme1_tb_amplificateur_1
+\o 
+\o Loading adpServer.cxt 
+\# Unzipping All /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/.tmpADEDir_ouakkouche/simulation/ExplorerRORun.0.RO
+\o Entering Optimize Single Point Run netlisting...
+\# Unzipping history /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::historyData.sdb
+\o WARNING (EXPLORER-5028): Could not find log file for Same Process Job 0. Log message for this job will be printed in the CDS log file.
+\o Loading hdlPkg.cxt 
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = cadence_tme1
+\o 	Cell         = tb_amplificateur
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_PROJECT_DIR/tb_amplificateur/cadence_tme1/simulation/test_states
+\o 	State Name   = ExplorerRORun.0.RO
+\o 	Results DB   = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO.rdb
+\o 	Results Dir  = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1
+\o 	Results Loc  = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro
+\o 	Project Dir  = /users/enseig/ouakkouche/simulation
+\o 	Setup DB loc = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro
+\o 	File Encoding = 0
+\o 
+\o 
+\# Unzipping history /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::historyData.sdb
+\# Memory report: using         652 MB, process size 2,839 MB at UTC 2026.11.30 10:24:28.011
+\o *Info*    The simulation mode in Spectre has been changed from
+\o           'interactive' to 'batch' mode because ICLP.
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var Vindc = "1.65"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o Loading monte.cxt 
+\o Reusing AHDL Data dir
+\o 
+\o *Info*    Data Directory    =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/psf/cadence_tme1_tb_amplificateur_1
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var Vindc = "1.65"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o Loading hnlInit.cxt 
+\o Loading seCore.cxt 
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 30 11:24:28 2026
+\o WARNING (OSSHNL-226): There are more design variables used in the current netlisting session as
+\o compared to the last session in the current run directory. The netlist(s)
+\o generated in the last netlisting session cannot be reused for incremental
+\o netlisting. Therefore re-netlisting the design.
+\o 
+\o Loading json.cxt 
+\o End netlisting Nov 30 11:24:28 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:    6
+\o 
+\o 	Elapsed time:          1.0s (6.00/s)
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o Optimize Single Point Run netlisting done. Simulation started...
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlSelectResultsTab(axlOutputsForm0->axlOutputsWidget0 0)
+\r t
+\a _axlTestFilterChanged(axlOutputsForm0->axlOutputsWidget0 "'(\"cadence_tme1_tb_amplificateur_1\")")
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\r 0
+\o Loading mmsimenv.cxt 
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\# Thread usage report: 13 active threads, active load 1.40 at UTC 2026.11.30 10:24:34.544
+\# Current Window: window(8)
+\o _axlToolDisplayTestPointOutputLog("fnxSession0" "cadence_tme1_tb_amplificateur_1" "/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf/spectre.out")
+\a hiResizeWindow(window(8) list(665:187 1180:887))
+\r t
+\a hiResizeWindow(window(8) list(719:91 1234:791))
+\r t
+\a hiResizeWindow(window(1) list(1991:95 2786:286))
+\r t
+\a hiResizeWindow(window(1) list(1920:0 2715:191))
+\r t
+\o Loading stats.cxt 
+\a hiResizeWindow(swindow(4) list(1740:193 2640:883))
+\r t
+\a hiSetCurrentWindow(window(7))
+\# Current Window: window(7) Window cellview: cadence_tme1:tb_amplificateur:schematic  Application: Schematics
+\r t
+\a hiResizeWindow(swindow(4) list(2686:130 3586:820))
+\r t
+\a hiResizeWindow(swindow(4) list(3074:86 3974:776))
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(2 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(1 )" 1)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(2 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(2 )" 1)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(1 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(2 )" 0)
+\r t
+\a _mspsStpMenuItemCB()
+\a _parStpPageSelect(_padSetupForm_s1->parSetupFormWidget "General")
+\r t
+\a _parStpSchviewSelect(_padSetupForm_s1->parSetupFormWidget "schematic")
+\r t
+\a _parStpCellSelect(_padSetupForm_s1->parSetupFormWidget "amplificateur")
+\r t
+\a _parStpLibrarySelect(_padSetupForm_s1->parSetupFormWidget "cadence_tme1")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLayviewSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLaycellSelect(_padSetupForm_s1->parSetupFormWidget "MOS_a2d")
+\r t
+\a _parStpLaylibSelect(_padSetupForm_s1->parSetupFormWidget "analogLib")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLayviewSelect(_padSetupForm_s1->parSetupFormWidget "layout")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLayviewSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLaycellSelect(_padSetupForm_s1->parSetupFormWidget "amplificateur")
+\r t
+\a _parStpLaylibSelect(_padSetupForm_s1->parSetupFormWidget "cadence_tme1")
+\r t
+\a _parStpExtviewSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpSetExpandSchDevices(_padSetupForm_s1->parSetupFormWidget "true")
+\r t
+\a _parStpSetIgnoreDummies(_padSetupForm_s1->parSetupFormWidget "true")
+\r t
+\a _parStpExtrSetupSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\r t
+\a hiiSetCurrentForm('_padSetupForm_s1)
+\r t
+\a hiFormDone(_padSetupForm_s1)
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(2 )" 1)
+\r t
+\r t
+\a _axlSevEditTestAnalysis('sevSession1)
+\p  
+\a hiFormDone(_asii_spectre0_analysis_form)
+\r t
+\r t
+\a sevNetlistAndRun('sevSession1)
+\o WARNING (EXPLORER-1617): Following tests do not have any outputs selected for plotting:
+\o cadence_tme1_tb_amplificateur_1
+\o 
+\a _axlSelectResultsTab(axlOutputsForm0->axlOutputsWidget0 -1)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\# Unzipping All /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/.tmpADEDir_ouakkouche/simulation/ExplorerRORun.0.RO
+\o Entering Optimize Single Point Run netlisting...
+\# Unzipping history /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::historyData.sdb
+\o *Warning* AXL Context Manager : job 0 is already registered. 
+\o 
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = cadence_tme1
+\o 	Cell         = tb_amplificateur
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_PROJECT_DIR/tb_amplificateur/cadence_tme1/simulation/test_states
+\o 	State Name   = ExplorerRORun.0.RO
+\o 	Results DB   = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO.rdb
+\o 	Results Dir  = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1
+\o 	Results Loc  = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro
+\o 	Project Dir  = /users/enseig/ouakkouche/simulation
+\o 	Setup DB loc = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro
+\o 	File Encoding = 0
+\o 
+\o 
+\# Unzipping history /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::historyData.sdb
+\o *Info*    The simulation mode in Spectre has been changed from
+\o           'interactive' to 'batch' mode because ICLP.
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var Vindc = "1.65"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o Reusing AHDL Data dir
+\o 
+\o *Info*    Data Directory    =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/psf/cadence_tme1_tb_amplificateur_1
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var Vindc = "1.65"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 30 11:29:53 2026
+\o End netlisting Nov 30 11:29:53 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\# Thread usage report: 14 active threads, active load 1.40 at UTC 2026.11.30 10:29:54.222
+\o Optimize Single Point Run netlisting done. Simulation started...
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlSelectResultsTab(axlOutputsForm0->axlOutputsWidget0 0)
+\r t
+\a _axlTestFilterChanged(axlOutputsForm0->axlOutputsWidget0 "'(\"cadence_tme1_tb_amplificateur_1\")")
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\r 1
+\a hiResizeWindow(swindow(4) list(2095:224 2995:914))
+\r t
+\o _axlToolCloseTestPointOutputLog("/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf/spectre.out")
+\# Current Window: window(9)
+\o _axlToolDisplayTestPointOutputLog("fnxSession0" "cadence_tme1_tb_amplificateur_1" "/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf/spectre.out")
+\a hiResizeWindow(window(9) list(894:0 1409:700))
+\r t
+\a hiResizeWindow(window(9) list(844:20 1359:720))
+\r t
+\a hiResizeWindow(window(9) list(831:39 1346:739))
+\r t
+\a hiResizeWindow(window(9) list(773:67 1288:767))
+\r t
+\a hiResizeWindow(window(9) list(762:99 1277:799))
+\r t
+\a hiResizeWindow(window(9) list(774:91 1289:791))
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemDoubleClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a hiResizeWindow(window(9) list(1056:98 1571:798))
+\r t
+\a hiSetCurrentWindow(window(9))
+\# Current Window: window(9)
+\r t
+\a _axlDataViewExplorerSetDataString(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1 "1.65" 2)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 0 )" 1)
+\r t
+\a hiResizeWindow(window(9) list(1427:176 1942:876))
+\r t
+\a hiResizeWindow(swindow(1) list(114:88 1514:888))
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a swindow(1)->hiToolbars->_parModeToolbar_1->_parModeToolbarCombo->value="Schematic Estimates (Parasitics)"
+\w *WARNING* (PARA-1027) Parasitic/LDE view (cadence_tme1.amplificateur:estimated) does not exist and is being created. Press Ctrl-C to stop. The view can be recreated later by selecting the Build Parasitic/LDE View icon in the Parasitic Mode toolbar or Parasitic Estimates assistant.
+\o 
+\o INFO: (PARA-1006) Parasitic/LDE view cadence_tme1.amplificateur:estimated has been created successfully. It contains:
+\o 
+\o   0 parasitic resistors,
+\o   0 parasitic coupled capacitors,
+\o   0 parasitic decoupled capacitors,
+\o   0 parasitic inductors and
+\o   0 mutual inductors.
+\w *WARNING* (PARA-1201) The switch view list for test cadence_tme1_tb_amplificateur_1 has been updated to include the estimated parasitic view. All occurrences of those cells that have a view of this name will now be bound to it. To only rebind the cell cadence_tme1.amplificateur you must recreate the test using a config.
+\o 
+\r "Schematic Estimates (Parasitics)"
+\a _parModeSetupCB()
+\a _parStpPageSelect(_padSetupForm_s1->parSetupFormWidget "Schematic Estimates")
+\r t
+\a _parStpSchviewSelect(_padSetupForm_s1->parSetupFormWidget "schematic")
+\r t
+\a _parStpSchviewSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpCellSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpSchviewSelect(_padSetupForm_s1->parSetupFormWidget "schematic")
+\r t
+\a _parStpSchviewSelect(_padSetupForm_s1->parSetupFormWidget "schematic")
+\r t
+\a _parStpCellSelect(_padSetupForm_s1->parSetupFormWidget "amplificateur")
+\r t
+\a _parStpLibrarySelect(_padSetupForm_s1->parSetupFormWidget "cadence_tme1")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLayviewSelect(_padSetupForm_s1->parSetupFormWidget "layout")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLayviewSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLaycellSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLayviewSelect(_padSetupForm_s1->parSetupFormWidget "layout")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLayviewSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLaycellSelect(_padSetupForm_s1->parSetupFormWidget "MOS_a2d")
+\r t
+\a _parStpLaylibSelect(_padSetupForm_s1->parSetupFormWidget "analogLib")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLayviewSelect(_padSetupForm_s1->parSetupFormWidget "layout")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpCornerSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLayviewSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpLaycellSelect(_padSetupForm_s1->parSetupFormWidget "amplificateur")
+\r t
+\a _parStpLaylibSelect(_padSetupForm_s1->parSetupFormWidget "cadence_tme1")
+\r t
+\a _parStpSetEstview(_padSetupForm_s1->parSetupFormWidget "estimated")
+\r t
+\a _parStpSetLaySimView(_padSetupForm_s1->parSetupFormWidget "estimated")
+\r t
+\a _parStpExtviewSelect(_padSetupForm_s1->parSetupFormWidget "<None>")
+\r t
+\a _parStpSetLaySimView(_padSetupForm_s1->parSetupFormWidget "netlist_layout")
+\r t
+\r t
+\a hiiSetCurrentForm('_padSetupForm_s1)
+\r t
+\a hiFormCancel(_padSetupForm_s1)
+\r t
+\a swindow(1)->hiToolbars->_parModeToolbar_1->_parModeToolbarCombo->value="No Parasitics/LDE"
+\r "No Parasitics/LDE"
+\a hiResizeWindow(swindow(4) list(3240:79 4140:769))
+\r t
+\a sevCopyCellViewVariables('sevSession1 ?copyCV t)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerItemDoubleClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSetDataString(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0 "Vindc" 2)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSetDataString(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 0 "Vindc" 2)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1)
+\r t
+\a _axlDataViewExplorerSetDataString(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(3 0 )" 1 "1.65" 2)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 0 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(3 0 )" 1)
+\r t
+\a _deUpdateWindowMenu('_axlWindowMenu_explorer3 3)
+\r t
+\a _deUpdateWindowMenu('_axlWindowMenu_explorer3 3)
+\r t
+\a _deUpdateMenu('maestroTools 3)
+\r t
+\a hiResizeWindow(swindow(4) list(2039:227 2939:917))
+\r t
+\a hiSetCurrentWindow(window(7))
+\# Current Window: window(7) Window cellview: cadence_tme1:tb_amplificateur:schematic  Application: Schematics
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a swindow(1)->hiToolbars->expRTT_1->rtt->checked=t
+\o WARNING (EXPLORER-9058): Cannot open Real Time Tuning assistant because either the specified test 'cadence_tme1_tb_amplificateur_1' does not contain any output, or no design variable or parameter is enabled for this test.
+\o To open this assistant, ensure that at least one output is specified, or at least one design variable or parameter is enabled.
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(1 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerItemDoubleClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\p  
+\a hiiSetCurrentForm('sevXLSimulatorForm1)
+\r t
+\a hiFormDone(sevXLSimulatorForm1)
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(1 )" 1)
+\r t
+\r t
+\a _axlOpenRunPreviewTab("fnxSession0")
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\r t
+\a sevNetlistAndRun('sevSession1)
+\o WARNING (EXPLORER-1617): Following tests do not have any outputs selected for plotting:
+\o cadence_tme1_tb_amplificateur_1
+\o 
+\a _axlSelectResultsTab(axlOutputsForm0->axlOutputsWidget0 -1)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\# Unzipping All /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/.tmpADEDir_ouakkouche/simulation/ExplorerRORun.0.RO
+\o Entering Optimize Single Point Run netlisting...
+\# Unzipping history /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::historyData.sdb
+\o *Warning* AXL Context Manager : job 0 is already registered. 
+\o 
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = cadence_tme1
+\o 	Cell         = tb_amplificateur
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_PROJECT_DIR/tb_amplificateur/cadence_tme1/simulation/test_states
+\o 	State Name   = ExplorerRORun.0.RO
+\o 	Results DB   = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO.rdb
+\o 	Results Dir  = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1
+\o 	Results Loc  = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro
+\o 	Project Dir  = /users/enseig/ouakkouche/simulation
+\o 	Setup DB loc = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro
+\o 	File Encoding = 0
+\o 
+\o 
+\# Unzipping history /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::historyData.sdb
+\o *Info*    The simulation mode in Spectre has been changed from
+\o           'interactive' to 'batch' mode because ICLP.
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var Vindc = "1.65"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o Reusing AHDL Data dir
+\o 
+\o *Info*    Data Directory    =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/psf/cadence_tme1_tb_amplificateur_1
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var Vindc = "1.65"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 30 11:33:56 2026
+\o End netlisting Nov 30 11:33:56 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o Optimize Single Point Run netlisting done. Simulation started...
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlSelectResultsTab(axlOutputsForm0->axlOutputsWidget0 0)
+\r t
+\a _axlTestFilterChanged(axlOutputsForm0->axlOutputsWidget0 "'(\"cadence_tme1_tb_amplificateur_1\")")
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\r 2
+\o _axlToolCloseTestPointOutputLog("/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf/spectre.out")
+\# Current Window: window(10)
+\o _axlToolDisplayTestPointOutputLog("fnxSession0" "cadence_tme1_tb_amplificateur_1" "/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf/spectre.out")
+\a hiResizeWindow(window(10) list(944:0 1459:700))
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a sevAnnotateResults('sevSession1 'netNames)
+\r t
+\a sevAnnotateResults('sevSession1 'componentParameters)
+\r t
+\a sevAnnotateResults('sevSession1 'defaults)
+\r t
+\a sevAnnotateResults('sevSession1 'netNames)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(1 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(2 )" 1)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(1 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerSetCurrent(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "add" "'(1 )" 1)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(2 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(2 )" 1)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerItemClicked(axlExplorerSetupForm0->axlExplorerSetupWidget0 "'(1 )" 0)
+\r t
+\a sevEditModels('sevSession1)
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 0 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 0 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 1 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 1 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 2 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 2 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 3 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 3 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 4 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 4 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 5 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 5 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 6 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 6 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 0 "true")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 8 0 "false")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "nil")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 8 0 "true")
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "'( (0 9))")
+\r t
+\r t
+\a hiiSetCurrentForm('editModelsForm)
+\r t
+\a sevModelSelectItems(editModelsForm->modelLibraryNative "'( (0 8))")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 8 0 "false")
+\r t
+\a sevModelItemChanged(editModelsForm->modelLibraryNative "Global Model Files" 7 0 "false")
+\r t
+\a _hiFormApplyCB(editModelsForm)
+\r t
+\a hiFormDone(editModelsForm)
+\r t
+\a sevNetlistAndRun('sevSession1)
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(1 )" 0)
+\r t
+\a _axlDataViewExplorerSelect(axlExplorerSetupForm0->axlExplorerSetupWidget0 1 "remove" "'(1 )" 1)
+\r t
+\o WARNING (EXPLORER-1617): Following tests do not have any outputs selected for plotting:
+\o cadence_tme1_tb_amplificateur_1
+\o 
+\a _axlSelectResultsTab(axlOutputsForm0->axlOutputsWidget0 -1)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\# Unzipping All /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/.tmpADEDir_ouakkouche/simulation/ExplorerRORun.0.RO
+\o Entering Optimize Single Point Run netlisting...
+\# Unzipping history /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::historyData.sdb
+\o *Warning* AXL Context Manager : job 0 is already registered. 
+\o 
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = cadence_tme1
+\o 	Cell         = tb_amplificateur
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_PROJECT_DIR/tb_amplificateur/cadence_tme1/simulation/test_states
+\o 	State Name   = ExplorerRORun.0.RO
+\o 	Results DB   = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO.rdb
+\o 	Results Dir  = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1
+\o 	Results Loc  = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro
+\o 	Project Dir  = /users/enseig/ouakkouche/simulation
+\o 	Setup DB loc = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro
+\o 	File Encoding = 0
+\o 
+\o 
+\# Unzipping history /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::historyData.sdb
+\o *Info*    The simulation mode in Spectre has been changed from
+\o           'interactive' to 'batch' mode because ICLP.
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var Vindc = "1.65"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o Reusing AHDL Data dir
+\o 
+\o *Info*    Data Directory    =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/psf/cadence_tme1_tb_amplificateur_1
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var Vindc = "1.65"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 30 11:36:20 2026
+\o End netlisting Nov 30 11:36:20 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o Optimize Single Point Run netlisting done. Simulation started...
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlSelectResultsTab(axlOutputsForm0->axlOutputsWidget0 0)
+\r t
+\a _axlTestFilterChanged(axlOutputsForm0->axlOutputsWidget0 "'(\"cadence_tme1_tb_amplificateur_1\")")
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\r 3
+\o _axlToolCloseTestPointOutputLog("/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf/spectre.out")
+\# Current Window: window(11)
+\o _axlToolDisplayTestPointOutputLog("fnxSession0" "cadence_tme1_tb_amplificateur_1" "/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf/spectre.out")
+\a hiResizeWindow(window(11) list(733:2 1248:702))
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a sevNetlistAndRun('sevSession1)
+\o ERROR (EXPLORER-3040): Cannot run a new simulation because another simulation run is currently in progress in ADE Explorer.
+\o To run multiple simulations simultaneously, move to ADE Assembler.
+\o 
+\# Displaying modal dbox "adexlMessageDialog", title "ADE Explorer Message 3040"
+\p  
+\a hiDBoxOK(adexlMessageDialog)
+\r t
+\e *Error* error: Cannot run a new simulation because another simulation run is currently in progress in ADE Explorer. - nil
+\r ERROR
+\a sevNetlistAndRun('sevSession1)
+\o ERROR (EXPLORER-3040): Cannot run a new simulation because another simulation run is currently in progress in ADE Explorer.
+\o To run multiple simulations simultaneously, move to ADE Assembler.
+\o 
+\# Displaying modal dbox "adexlMessageDialog", title "ADE Explorer Message 3040"
+\p  
+\# Memory report: Maximum memory size now 53,585 MB at UTC 2026.11.30 10:36:54.544
+\a hiDBoxOK(adexlMessageDialog)
+\r t
+\e *Error* error: Cannot run a new simulation because another simulation run is currently in progress in ADE Explorer. - nil
+\r ERROR
+\a hiSetCurrentWindow(window(11))
+\# Current Window: window(11)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a hiResizeWindow(window(11) list(728:52 1243:752))
+\r t
+\a hiCloseWindow(window(11))
+\# Current Window: window(7) Window cellview: cadence_tme1:tb_amplificateur:schematic  Application: Schematics
+\r t
+\a _hiSetCurrentWinNum(7)
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a sevNetlistAndRun('sevSession1)
+\o WARNING (EXPLORER-1617): Following tests do not have any outputs selected for plotting:
+\o cadence_tme1_tb_amplificateur_1
+\o 
+\a _axlSelectResultsTab(axlOutputsForm0->axlOutputsWidget0 -1)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\# Unzipping All /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/.tmpADEDir_ouakkouche/simulation/ExplorerRORun.0.RO
+\o Entering Optimize Single Point Run netlisting...
+\# Unzipping history /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::historyData.sdb
+\o *Warning* AXL Context Manager : job 0 is already registered. 
+\o 
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = cadence_tme1
+\o 	Cell         = tb_amplificateur
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_PROJECT_DIR/tb_amplificateur/cadence_tme1/simulation/test_states
+\o 	State Name   = ExplorerRORun.0.RO
+\o 	Results DB   = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO.rdb
+\o 	Results Dir  = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1
+\o 	Results Loc  = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro
+\o 	Project Dir  = /users/enseig/ouakkouche/simulation
+\o 	Setup DB loc = /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro
+\o 	File Encoding = 0
+\o 
+\o 
+\# Unzipping history /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/history/ExplorerRORun.0.RO.zip::historyData.sdb
+\o *Info*    The simulation mode in Spectre has been changed from
+\o           'interactive' to 'batch' mode because ICLP.
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var Vindc = "1.65"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o Reusing AHDL Data dir
+\o 
+\o *Info*    Data Directory    =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/psf/cadence_tme1_tb_amplificateur_1
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var Vindc = "1.65"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\o Loading global .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/localStartup 
+\o Loading... pdk .simrc from: /users/soft/techno/dev/vienne/035.HK5.10.1/start_up/.simrc
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 30 11:37:21 2026
+\o End netlisting Nov 30 11:37:21 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   1.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o WARNING (ADE-3080): Fast viewing extensions for PSF XL format (also known as RTSF) will be discontinued  
+\o        and Virtuoso Visualization and Analysis XL will not use RTSF data to plot waveforms from IC6.1.8 ISR7 onward. 
+\o        There will be no performance impact on data visualization due to this change.
+\o Optimize Single Point Run netlisting done. Simulation started...
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlSelectResultsTab(axlOutputsForm0->axlOutputsWidget0 0)
+\r t
+\a _axlTestFilterChanged(axlOutputsForm0->axlOutputsWidget0 "'(\"cadence_tme1_tb_amplificateur_1\")")
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\r 4
+\o _axlToolCloseTestPointOutputLog("/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf/spectre.out")
+\# Current Window: window(12)
+\o _axlToolDisplayTestPointOutputLog("fnxSession0" "cadence_tme1_tb_amplificateur_1" "/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf/spectre.out")
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a sevAnnotateResults('sevSession1 'dcOpPoints)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a sevAnnotateResults('sevSession1 'dcNodeVoltages)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a _axlShowHideOutputSetupNamedFilterItems(axlOutputsForm0->axlOutputsWidget0 nil)
+\r t
+\a sevOpenDRLBrowser()
+\# Current Window: window(13)
+\r dwindow:24
+\a hiResizeWindow(swindow(5) list(859:123 1859:923))
+\r t
+\a hiResizeWindow(swindow(5) list(731:141 1731:941))
+\r t
+\a hiResizeWindow(swindow(5) list(723:141 1723:941))
+\r t
+\a hiResizeWindow(swindow(5) list(600:137 1600:937))
+\r t
+\e ERROR (VIVA-1002):The directory ./dcOpInfo does not exist.
+\# Memory report: using         758 MB, process size 3,180 MB at UTC 2026.11.30 10:41:40.671
+\a _deUpdateWindowMenu('__vvWindowMenu13 13)
+\r t
+\a _deUpdateWindowMenu('__vvWindowMenu13 13)
+\r t
+\a hiUndockWindow(dwindow('browser))
+\a hiDockWindow(?window dwindow('browser) ?side 'left)
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "show" '(("pathList" "") ))
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "hide" )
+\r t
+\a hiResizeWindow(swindow(5) list(1002:116 2002:916))
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a hiResizeWindow(swindow(5) list(687:80 1687:880))
+\r t
+\a hiCloseWindow(swindow(5))
+\r t
+\a sevOpenDRLBrowser()
+\# Current Window: window(14)
+\# Current Window: window(15)
+\r dwindow:35
+\a hiResizeWindow(swindow(6) list(389:96 1389:896))
+\r t
+\a hiResizeWindow(swindow(6) list(597:54 1597:854))
+\r t
+\a hiResizeWindow(swindow(6) list(0:0 1920:1027))
+\r t
+\a vvExecuteAction("fitTrace")
+\r t
+\a _deUpdateWindowMenu('__vvWindowMenu15 15)
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "show" '(("pathList" "") ))
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "hide" )
+\r t
+\a hiResizeWindow(swindow(6) list(597:54 1597:854))
+\r t
+\a hiResizeWindow(swindow(6) list(734:40 1734:840))
+\r t
+\a hiResizeWindow(swindow(1) list(0:0 1400:800))
+\r t
+\a hiResizeWindow(swindow(6) list(701:92 1701:892))
+\r t
+\a hiResizeWindow(swindow(6) list(647:94 1647:894))
+\r t
+\a _vivaAddSubwindow("rectangular")
+\r 2
+\a _vivaCreateWindow("rectangular")
+\# Current Window: window(16)
+\r window:16
+\a hiSetCurrentWindow(window(15))
+\# Current Window: window(15)
+\r t
+\e ERROR (VIVA-1002):The directory ./dcOpInfo does not exist.
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "show" '(("pathList" "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10") ))
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "hide" )
+\r t
+\a vvExecuteAction("graphLoadState")
+\r t
+\a _deUpdateWindowMenu('__vvWindowMenu15 15)
+\r t
+\a hiResizeWindow(window(1) list(2049:100 2844:291))
+\r t
+\a hiResizeWindow(window(1) list(2011:44 2806:235))
+\r t
+\a hiResizeWindow(window(1) list(91:37 886:228))
+\r t
+\a hiResizeWindow(window(1) list(2011:45 2806:236))
+\r t
+\a hiResizeWindow(window(1) list(1920:0 2715:191))
+\r t
+\a _vivaGraphLayoutSubMenu->Auto->checked=nil
+\r nil
+\a rdbShowDialog("fnxSession0" "browser" "selectColor" "show" )
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "selectColor" "hide" )
+\r t
+\a rdbShowDialog(_vivaGetSessionName()  "browser" "findResults" "show" (list (list "pathlist" _vivaGetSessionRootDirectory())))
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "show" '(("pathlist" "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10/cadence_tme1/tb_amplificateur/maestro/results/maestro") ))
+\r t
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "hide" )
+\r t
+\a _deUpdateWindowMenu('__vvWindowMenu15 15)
+\r t
+\a _vvSetDataContext((car _rdbGetSelectedResults(_vivaGetSessionName())))
+\e *Error* simplifyFilename: argument #1 should be a string (type template = "tg") - nil
+\r ERROR
+\a rdbReloadResults(_vivaGetSessionName() _rdbGetSelectedResults(_vivaGetSessionName()))
+\r t
+\a _vivaGraphTraceMenu->\"setGraphSelectByFamily\"->checked=t
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "show" '(("pathList" "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10") ))
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "hide" )
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "show" '(("pathList" "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10") ))
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "hide" )
+\r t
+\a hiCloseWindow(swindow(6))
+\# Current Window: window(14)
+\# Current Window: window(12)
+\r t
+\a _hiSetCurrentWinNum(12)
+\r t
+\a _hiSetCurrentWinNum(12)
+\r t
+\a hiSetCurrentWindow(window(3))
+\# Current Window: window(3)
+\r t
+\a sevOpenDRLBrowser()
+\# Current Window: window(17)
+\# Current Window: window(18)
+\r dwindow:45
+\a hiSetCurrentWindow(window(17))
+\# Current Window: window(17)
+\r t
+\a hiUndockWindow(dwindow('browser))
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "show" '(("pathList" "") ))
+\r t
+\a rdbLoadResults("fnxSession0" "/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf")
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "hide" )
+\r t
+\a vvDisplayBrowser()
+\r dwindow:45
+\a rdbSetCurrentDirectory("fnxSession0" "/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf/dcOpInfo-info")
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "show" '(("pathList" "/users/enseig/ouakkouche/SESI-M1/ESA/TPcadence/cadence_AMS35_5.10") ))
+\r t
+\a rdbShowDialog("fnxSession0" "browser" "findResults" "hide" )
+\r t
+\a rdbSetCurrentDirectory("fnxSession0" "/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf/dcOpInfo-info/I0")
+\r t
+\a rdbSetCurrentDirectory("fnxSession0" "/users/enseig/ouakkouche/simulation/cadence_tme1/tb_amplificateur/maestro/results/maestro/ExplorerRORun.0.RO/1/cadence_tme1_tb_amplificateur_1/psf/dcOpInfo-info/I0/MN0")
+\r t
+\e ERROR (VIVA-1004):A scalar value has been selected, which cannot be plotted.
+\e ERROR (VIVA-1004):A scalar value has been selected, which cannot be plotted.
+\e ERROR (VIVA-1004):A scalar value has been selected, which cannot be plotted.
+\e ERROR (VIVA-1004):A scalar value has been selected, which cannot be plotted.
+\e ERROR (VIVA-1004):A scalar value has been selected, which cannot be plotted.
+\e ERROR (VIVA-1004):A scalar value has been selected, which cannot be plotted.
+\e ERROR (VIVA-1004):A scalar value has been selected, which cannot be plotted.
